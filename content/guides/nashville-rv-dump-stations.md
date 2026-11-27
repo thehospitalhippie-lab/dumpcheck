@@ -1,18 +1,18 @@
 ---
 title: RV dump stations near Nashville
-description: Verified RV dump stations around Nashville, Tennessee. Love's on I-65 at White House is open 24 hours. Cedars of Lebanon State Park and the Corps of Engineers campgrounds on J. Percy Priest Lake have dump stations too, but call first.
+description: Verified RV dump stations around Nashville, Tennessee. Love's on I-65 at White House is open 24 hours. Cedars of Lebanon State Park and four Corps of Engineers lake campgrounds (three on J. Percy Priest Lake, one on Cheatham Lake) have dump stations too, but call first.
 path: /guides/nashville-rv-dump-stations/
 kind: guide
 nav: Nashville
 eyebrow: Nashville area
-lede: One year-round truck stop, one state park and three seasonal lake campgrounds, all checked against official pages.
-summary: Love's at White House year-round, plus Cedars of Lebanon State Park and the Percy Priest Lake campgrounds.
-updated: 2026-11-07
+lede: One year-round truck stop, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
+summary: Love's at White House year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
+updated: 2026-11-27
 order: 4
 ---
 
 <div class="answer" markdown="1">
-**Year-round:** Love's Travel Stop #629 at I-65 Exit 108 in White House lists RV dump service and is open 24 hours. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal.
+**Year-round:** Love's Travel Stop #629 at I-65 Exit 108 in White House lists RV dump service and is open 24 hours. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal. So does Lock A Campground on Cheatham Lake, west of Ashland City, but Recreation.gov posts no dates for it.
 </div>
 
 ## Open year-round
@@ -29,11 +29,17 @@ Tennessee State Parks says the campground at Cedars of Lebanon has a dump statio
 
 ## Seasonal: J. Percy Priest Lake campgrounds
 
-These three U.S. Army Corps of Engineers campgrounds east and southeast of downtown each have a dump station, according to Recreation.gov. The Corps' Nashville District opens its campgrounds in stages starting in March and closes them as late as November.
+These three U.S. Army Corps of Engineers campgrounds east and southeast of downtown each have a dump station, according to Recreation.gov. A 2015 Corps news release said Nashville District campgrounds open in stages starting in March and close as late as November.
 
-The Corps hasn't posted 2026 dates. Its lake page still shows the 2024 seasons, which ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
+Recreation.gov doesn't post season dates for them (checked Nov 27, 2026), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
 
 {{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
+
+## Call first: Lock A on Cheatham Lake
+
+Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates, so call the campground before you drive out.
+
+{{ station('usace-lock-a') }}
 
 ## Not on this page yet
 
@@ -51,5 +57,7 @@ More state parks near Nashville and private RV parks are next on our list. We'll
 - Recreation.gov, *Poole Knobs*: <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
-- U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
+- U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS, April 2015): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
+- Recreation.gov, *Lock A* (Cheatham Lake): <https://www.recreation.gov/camping/campgrounds/232627>
+- Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/camping/gateways/384>
 </div>

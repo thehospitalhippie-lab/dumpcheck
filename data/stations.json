@@ -33,7 +33,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-27"
   },
   {
     "id": "grsm-sugarlands",
@@ -65,7 +65,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-27"
   },
   {
     "id": "grsm-cosby",
@@ -161,7 +161,7 @@
         "url": "https://recreation.gov/gateways/387"
       },
       {
-        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS): campgrounds open in stages from March and close as late as November",
+        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS), April 2015 news release: campgrounds open in stages from March and close as late as November",
         "url": "https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin"
       },
       {
@@ -201,7 +201,7 @@
         "url": "https://recreation.gov/gateways/387"
       },
       {
-        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS): campgrounds open in stages from March and close as late as November",
+        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS), April 2015 news release: campgrounds open in stages from March and close as late as November",
         "url": "https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin"
       },
       {
@@ -241,7 +241,7 @@
         "url": "https://recreation.gov/gateways/387"
       },
       {
-        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS): campgrounds open in stages from March and close as late as November",
+        "title": "U.S. Army Corps of Engineers, Nashville District (via DVIDS), April 2015 news release: campgrounds open in stages from March and close as late as November",
         "url": "https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin"
       },
       {
@@ -250,6 +250,250 @@
       }
     ],
     "last_checked": "2026-11-07"
+  },
+  {
+    "id": "usace-lock-a",
+    "name": "Lock A Campground dump station (Cheatham Lake)",
+    "region": "middle",
+    "area": "Nashville area",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Lock A Campground, Cheatham Lake, about 12 miles west of Ashland City",
+    "address": "1798 Cheatham Dam Road, Ashland City, TN 37015",
+    "highway": "",
+    "phone": "615-792-3715",
+    "website": "https://www.recreation.gov/camping/campgrounds/232627",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "Not stated on Recreation.gov.",
+    "notes": "Recreation.gov lists the dump station with the hot showers and boat launch. Sites have 50-amp electric hookups. From Ashland City, take Highway 12 west about 8 miles to Cheap Hill, then turn left on Cheatham Dam Road and go about 4 miles. Recreation.gov's number for the Corps at Cheatham Lock and Dam is 615-792-5697.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232627"
+      },
+      {
+        "title": "Recreation.gov: Cheatham Lock and Dam (managed by the U.S. Army Corps of Engineers; phone)",
+        "url": "https://recreation.gov/camping/gateways/384"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-salt-lick-creek",
+    "name": "Salt Lick Creek Campground dump station (Cordell Hull Lake)",
+    "region": "middle",
+    "area": "Cordell Hull Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Salt Lick Creek Campground, Cordell Hull Lake, about 10 miles from Gainesboro",
+    "address": "520 Salt Lick Park Lane, Gainesboro, TN 38562",
+    "highway": "",
+    "phone": "931-678-4718",
+    "website": "https://www.recreation.gov/camping/campgrounds/232697",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "Recreation.gov lists the dump station with flush toilets, showers and laundry. All 150 family sites have electric hookups. From Carthage, take Highway 25 west 4 miles, Highway 80 north, then Highway 85 east to Gladice, and turn right on Smith Bend Road. The Corps' Cordell Hull Lake office: 615-735-1034.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Salt Lick Creek campground page (dump station, drinking water, address, phone, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232697"
+      },
+      {
+        "title": "Recreation.gov: Cordell Hull Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
+        "url": "https://www.recreation.gov/camping/gateways/385"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-lillydale",
+    "name": "Lillydale Campground dump station (Dale Hollow Lake)",
+    "region": "middle",
+    "area": "Dale Hollow Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Lillydale Campground, Dale Hollow Lake, Allons",
+    "address": "985 Lillydale Road, Allons, TN 38541",
+    "highway": "",
+    "phone": "931-823-4155",
+    "website": "https://www.recreation.gov/camping/campgrounds/232623",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "Recreation.gov says the dump station was added in 2019. Most sites have water and electric hookups. From Byrdstown, take Highway 111 south about 13 miles, turn north on Willow Grove Road (294) at Big Springs Market, go about 13 miles, then turn right on Lillydale Road. The page warns not to rely on GPS alone. The Corps' Dale Hollow Lake office: 931-243-3136.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Lillydale Campground and Day Use (dump station, drinking water, gate hours, phones, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232623"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-obey-river",
+    "name": "Obey River Park campground dump station (Dale Hollow Lake)",
+    "region": "middle",
+    "area": "Dale Hollow Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Obey River Park, Dale Hollow Lake, beside Sunset Marina, Monroe",
+    "address": "100 Obey Park Road, Monroe, TN 38573",
+    "highway": "",
+    "phone": "931-864-6388",
+    "website": "https://www.recreation.gov/camping/campgrounds/232654",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "Recreation.gov lists the dump station with the campground's amenities and shows it in a photo. Many sites have water and electric hookups. From Byrdstown, take Highway 111 south 3 miles, cross the bridge, then turn right and follow the signs. From Livingston, take Highway 111 north about 15 miles. The Corps' Dale Hollow Lake office: 931-243-3136.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Obey River Park (dump station, drinking water, gate hours, phones, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232654"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-willow-grove",
+    "name": "Willow Grove Campground dump station (Dale Hollow Lake)",
+    "region": "middle",
+    "area": "Dale Hollow Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Willow Grove Campground, Dale Hollow Lake, Allons (just before Willow Grove Marina)",
+    "address": "10808 Willow Grove Hwy, Allons, TN 38541",
+    "highway": "",
+    "phone": "931-823-4285",
+    "website": "https://www.recreation.gov/camping/campgrounds/232747",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "The Loop 1 shower house is closed for maintenance (three others are open); the notice doesn't mention the dump station. Sites other than tent-only have water and 50-amp electric hookups. From Byrdstown, take Highway 111 south about 13 miles, turn north on Willow Grove Road (294) at Big Springs Market, and go about 16 miles. The Corps' Dale Hollow Lake office: 931-243-3136.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Willow Grove Campground (dump station, drinking water, gate hours, shower house notice, phones, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232747"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-bumpus-mills",
+    "name": "Bumpus Mills Campground dump station (Lake Barkley)",
+    "region": "middle",
+    "area": "Lake Barkley",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Bumpus Mills Campground, Lake Barkley, Bumpus Mills",
+    "address": "764 Forest Trail, Bumpus Mills, TN 37028",
+    "highway": "",
+    "phone": "931-232-8831",
+    "website": "https://www.recreation.gov/camping/campgrounds/232537",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "Not stated for the dump station. Campsites have water hookups.",
+    "notes": "A small campground: 15 sites with water and electric hookups, plus hot showers, a boat ramp and a marina. From Clarksville, take Highway 79 south 20 miles to Highway 120, follow it 10 miles to Bumpus Mills, then take Tobaccoport Road, Oak Hill Road and Forest Trail (Recreation.gov has the turns). The Corps' Lake Barkley office, in Kentucky: 270-362-4236.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232537"
+      },
+      {
+        "title": "Recreation.gov: Barkley Lake (managed by the U.S. Army Corps of Engineers)",
+        "url": "https://www.recreation.gov/camping/gateways/382"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-floating-mill",
+    "name": "Floating Mill Park campground dump station (Center Hill Lake)",
+    "region": "middle",
+    "area": "Center Hill Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Floating Mill Park, Center Hill Lake, Silver Point",
+    "address": "430 Floating Mill Lane, Silver Point, TN 38582",
+    "highway": "I-40 Exit 273",
+    "phone": "931-858-4845",
+    "website": "https://www.recreation.gov/camping/campgrounds/232589",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "Recreation.gov's photo of the dump station says it's before Site 77; the page text doesn't mention it. Most sites have water and electric hookups. From I-40 Exit 273, take Highway 56 south 3.5 miles to Floating Mill Road and follow the signs. The Corps' Center Hill Lake office: 931-858-3125.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Floating Mill Park campground page (dump station photo, drinking water, address, phone, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232589"
+      },
+      {
+        "title": "Recreation.gov: Center Hill Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
+        "url": "https://www.recreation.gov/camping/gateways/383"
+      }
+    ],
+    "last_checked": "2026-11-27"
+  },
+  {
+    "id": "usace-long-branch",
+    "name": "Long Branch Campground dump station (Center Hill Lake)",
+    "region": "middle",
+    "area": "Center Hill Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Long Branch Campground, Center Hill Lake, near Center Hill Dam, Lancaster",
+    "address": "478 Lancaster Road, Lancaster, TN 38569",
+    "highway": "I-40 Exit 268",
+    "phone": "615-548-8002",
+    "website": "https://www.recreation.gov/camping/campgrounds/232630",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "The campground has drinking water.",
+    "notes": "Recreation.gov shows the dump station in a photo but doesn't say where it is in the campground. The 60 sites have water and 50-amp electric hookups. From I-40 Exit 268, take Highway 96 west 5 miles to the end of Center Hill Dam, then turn right on Highway 141. The Corps' Center Hill Lake office: 931-858-3125.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Long Branch campground page (dump station photo, drinking water, address, phone, directions)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232630"
+      },
+      {
+        "title": "Recreation.gov: Center Hill Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
+        "url": "https://www.recreation.gov/camping/gateways/383"
+      }
+    ],
+    "last_checked": "2026-11-27"
   },
   {
     "id": "loves-white-house-629",
