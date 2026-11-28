@@ -25,5 +25,39 @@
       "url": "https://www.goodsam.com/",
       "affiliate": false
     }
-  ]
+  ],
+  "seo": {
+    "/": {
+      "title": "RV Dump Stations in Tennessee, Checked & Dated | DumpCheck",
+      "description": "Tennessee RV dump stations checked against official sources, with the date, season, fee and water. Closed stations marked. Don't drive to a dud."
+    },
+    "/tennessee/": {
+      "title": "Tennessee RV Dump Station List: Open Now? | DumpCheck",
+      "description": "Every Tennessee RV dump station we've checked: status, season, fee, water, phone and check date. Find an open one before you hit the road."
+    },
+    "/guides/nashville-rv-dump-stations/": {
+      "title": "RV Dump Stations Near Nashville, TN | DumpCheck",
+      "description": "Verified RV dump stations near Nashville, including a 24-hour Love's on I-65 at White House, plus state park and Corps lake options. Dump easy."
+    },
+    "/guides/tennessee-state-park-dump-stations/": {
+      "title": "Tennessee State Park RV Dump Stations: Open Now",
+      "description": "Which Tennessee State Parks have an RV dump, checked on each park's page. Rock Island and Old Stone Fort are open year-round. See the rest."
+    },
+    "/guides/corps-lake-dump-stations/": {
+      "title": "Corps Lake RV Dump Stations in Middle Tennessee",
+      "description": "11 RV dump stations at Corps of Engineers campgrounds on 6 Middle Tennessee lakes, from Percy Priest to Dale Hollow. Know before you call."
+    },
+    "/guides/smokies-rv-dump-stations/": {
+      "title": "Smoky Mountains RV Dump Stations: Open Now? | DumpCheck",
+      "description": "RV dump stations on the Tennessee side of the Smokies: Cades Cove, Sugarlands, Cosby and Look Rock, with Park Service seasons. Check before you go."
+    },
+    "/guides/tennessee-rest-area-dump-stations/": {
+      "title": "Tennessee Rest Area RV Dump Stations? No. Try These",
+      "description": "TDOT says no Tennessee rest area or Welcome Center has an RV dump. Here are verified interstate stops that do, so you're not caught full."
+    },
+    "/guides/how-to-use-an-rv-dump-station/": {
+      "title": "How to Use an RV Dump Station (Without the Mess)",
+      "description": "Step-by-step: empty your RV's black and gray tanks, what to keep in your kit, and dump-line etiquette. Get in, get clean, get going."
+    }
+  }
 }
