@@ -1,0 +1,104 @@
+---
+title: RV dump stations at Corps of Engineers lakes in Middle Tennessee
+description: RV dump stations at 11 U.S. Army Corps of Engineers campgrounds on 6 Middle Tennessee lakes, each confirmed on Recreation.gov, from J. Percy Priest near Nashville to Center Hill and Dale Hollow. None posts season dates, so call first.
+path: /guides/corps-lake-dump-stations/
+kind: guide
+nav: Corps lakes
+eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
+lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
+summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
+updated: 2026-11-28
+order: 5
+---
+
+<div class="answer" markdown="1">
+**Quick answer:** We've confirmed dump stations at 11 Corps of Engineers campgrounds on 6 Middle Tennessee lakes, each on its Recreation.gov page. **Call first at all of them:** none of their pages posts season dates or says whether you can dump if you aren't camping there. **Near I-40:** Seven Points (Exit 221B, in Hermitage), Long Branch (Exit 268) and Floating Mill (Exit 273). **Need a dump that's open year-round?** Try the 24-hour truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
+</div>
+
+## Why every Corps listing says "call first"
+
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+
+These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
+
+## J. Percy Priest Lake (Nashville)
+
+Seven Points, Anderson Road and Poole Knobs are east and southeast of downtown Nashville. Recreation.gov says each has drinking water and a dump station. Seven Points is closest to I-40 (Exit 221B). Anderson Road and Poole Knobs don't allow drive-throughs on Fridays, Saturdays and Sundays, so on a weekend, call before you pull in just to dump.
+
+When we last read the Corps' lake page, on Nov 10, it showed only the 2024 seasons. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Recreation.gov lists 615-889-1975 for the lake.
+
+{{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
+
+## Cheatham Lake: Lock A
+
+Lock A is off Cheatham Dam Road, west of Ashland City. Recreation.gov lists a dump station along with hot showers and a boat launch. Campsites must be reserved (no walk-ups), and the page doesn't mention drinking water.
+
+{{ station('usace-lock-a') }}
+
+## Cordell Hull Lake: Salt Lick Creek
+
+Salt Lick Creek, near Gainesboro, lists drinking water, showers, laundry and a dump station. Recreation.gov warns that cell service there is extremely limited, so call before you leave.
+
+{{ station('usace-salt-lick-creek') }}
+
+## Center Hill Lake: two campgrounds near I-40
+
+Long Branch is near Center Hill Dam: from I-40 Exit 268, take Highway 96 west 5 miles to the end of the dam, then turn right on Highway 141. For Floating Mill, take Exit 273 and go 3.5 miles south on Highway 56 to Floating Mill Road. Both list drinking water. On both pages, the dump station shows up only in Recreation.gov's photos. Floating Mill's photo says it's before Site 77; Long Branch's doesn't say where it is.
+
+{{ stations('usace-long-branch', 'usace-floating-mill') }}
+
+Edgar Evins State Park, also on Center Hill Lake, has a dump station too. When we checked its page on Nov 8, the park said about 20 campsites stay open all winter, but not whether the dump does. [See its card]({{ url('/tennessee/') }}#tsp-edgar-evins).
+
+## Dale Hollow Lake
+
+Lillydale, Obey River and Willow Grove each list drinking water and a dump station. Their gates are closed from 10 p.m. to 6 a.m., so plan to arrive between 6 a.m. and 10 p.m. A Recreation.gov photo says Lillydale's dump station was added in 2019. At Willow Grove, the Loop 1 shower house is closed for maintenance (three others are open); the notice doesn't mention the dump. The Corps' Dale Hollow Lake office: 931-243-3136.
+
+{{ stations('usace-lillydale', 'usace-obey-river', 'usace-willow-grove') }}
+
+## Lake Barkley: Bumpus Mills
+
+Bumpus Mills is a small campground: 15 sites with water and electric hookups. Recreation.gov lists a dump station along with hot showers, a boat ramp and a public marina. The Corps' Lake Barkley office is in Kentucky: 270-362-4236.
+
+{{ station('usace-bumpus-mills') }}
+
+## Checked, not listed
+
+- **Dale Hollow Damsite** (Celina): Recreation.gov lists a dump station, but says the campground is closed for the 2027 camping season for riverbank slide repairs and drainage improvements. A photo caption says the dump is outside the park area, but the page doesn't say whether it stays open during the work. We'll list it once the Corps says it's open.
+- **Defeated Creek Park** (Cordell Hull Lake, Carthage): its Recreation.gov page doesn't mention a dump station.
+- **Ragland Bottom** (Center Hill Lake, Sparta): its Recreation.gov page doesn't mention a dump station.
+
+## Still on our list
+
+Old Hickory Lake's campgrounds, Roaring River (Cordell Hull Lake), Hurricane Bridge (Center Hill Lake) and Pleasant Grove (Dale Hollow Lake). We'll add each one once an official page confirms a dump station.
+
+## Before you go
+
+- **Call the campground.** Ask if it's open, if the dump is working, if there's a fee and if you can use it when you aren't camping there. Each card has the number.
+- **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
+- **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round.
+- **Near Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour truck stop and Cedars of Lebanon State Park.
+- **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
+
+## Sources
+
+<div class="sources" markdown="1">
+- Recreation.gov, *Seven Points (TN)* (dump station, drinking water, I-40 Exit 221B directions): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
+- Recreation.gov, *Anderson Road Campground* (dump station, drinking water, no weekend drive-throughs): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
+- Recreation.gov, *Poole Knobs* (dump station, drinking water, no weekend drive-throughs): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *J Percy Priest Lake* (managed by the U.S. Army Corps of Engineers; lake phone): <https://recreation.gov/gateways/387>
+- U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
+- U.S. Army Corps of Engineers, Nashville District, *Vacationers invited to go camping in the Cumberland River basin* (April 3, 2015): <https://www.army.mil/article/145824/Vacationers_invited_to_go_camping_in_the_Cumberland_River_basin>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station, reservable sites only): <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
+- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station, drinking water, limited cell service): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 268 directions): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 273 directions): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
+- Tennessee State Parks, *Edgar Evins Camping* (dump station; about 20 sites open year-round; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
+- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019, drinking water, gate hours): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
+- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station, drinking water, gate hours): <https://www.recreation.gov/camping/campgrounds/232654>
+- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station, drinking water, gate hours, shower house notice): <https://www.recreation.gov/camping/campgrounds/232747>
+- Recreation.gov, *Dale Hollow Lake* (managed by the U.S. Army Corps of Engineers; lake office phone): <https://www.recreation.gov/camping/gateways/386>
+- Recreation.gov, *Bumpus Mills* (Lake Barkley; dump station, hookups, Lake Barkley office phone): <https://www.recreation.gov/camping/campgrounds/232537>
+- Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
+- Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
+- Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232684?tab=info>
+</div>

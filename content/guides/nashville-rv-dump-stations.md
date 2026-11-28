@@ -43,7 +43,7 @@ Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west 
 
 ## Not on this page yet
 
-More state parks near Nashville and private RV parks are next on our list. We'll add each one once the park's or business's own page confirms it. For state parks across Tennessee, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}).
+More state parks near Nashville and private RV parks are next on our list. We'll add each one once the park's or business's own page confirms it. For state parks across Tennessee, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}). For Corps of Engineers campgrounds farther out, on Center Hill, Cordell Hull, Dale Hollow and Barkley lakes, see our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
 
 ## Sources
 
