@@ -19,6 +19,8 @@ order: 4
 
 {{ station('loves-white-house-629') }}
 
+Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+
 ## State park: Cedars of Lebanon
 
 Tennessee State Parks says the campground at Cedars of Lebanon has a dump station for self-contained rigs. The park doesn't post the campground's dates or say whether non-campers can use the dump, so call the park office before you drive out.

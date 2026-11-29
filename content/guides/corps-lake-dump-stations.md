@@ -75,7 +75,7 @@ Old Hickory Lake's campgrounds, Roaring River (Cordell Hull Lake), Hurricane Bri
 
 - **Call the campground.** Ask if it's open, if the dump is working, if there's a fee and if you can use it when you aren't camping there. Each card has the number.
 - **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
-- **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round.
+- **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round, and our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) lists every station we've confirmed open all winter.
 - **Near Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour truck stop and Cedars of Lebanon State Park.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 

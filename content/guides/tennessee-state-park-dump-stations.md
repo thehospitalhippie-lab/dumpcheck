@@ -69,6 +69,7 @@ We list a park only when its own page confirms a dump station. Still on our list
 
 - **Call the park office.** Ask if the dump is open, if there's a fee, and if you can use it when you aren't camping there.
 - **Check your length.** Natchez Trace's Cub Lake Campground 1 has a strict 25-foot limit, and Edgar Evins's campground is designed for RVs up to 33 feet. Some cards list the park's posted limits.
+- **Traveling this winter?** Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) shows which of the stations we list are open all winter.
 - **On the interstate instead?** Tennessee rest areas don't have dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists truck stops that do.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 

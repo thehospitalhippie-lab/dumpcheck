@@ -1,0 +1,115 @@
+---
+title: Which Tennessee RV dump stations are open in winter?
+description: Tennessee RV dump stations that stay open from November through March, checked against official pages. Eight 24-hour Love's Travel Stops list RV dump service, and Cades Cove in the Smokies and Rock Island and Old Stone Fort state parks say they're open year-round. Here's which are closed for the season and which to call first.
+path: /guides/winter-rv-dump-stations-tennessee/
+kind: guide
+nav: Winter
+eyebrow: Tennessee · November to March
+lede: 11 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
+summary: 11 stations open all winter, 2 closed for the season, and which to call first.
+updated: 2026-11-29
+order: 0
+---
+
+<div class="answer" markdown="1">
+**Open all winter:** 11 stations. Eight are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81. The other three say they're open year-round: Cades Cove Campground in the Smokies, and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 29 stations we list don't post winter dates for their dumps. Standing Stone State Park's campground is closed for renovations.
+</div>
+
+## How we checked
+
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026. The Tennessee State Parks camping pages didn't load for us that night, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
+
+## Open all winter
+
+### East Tennessee
+
+Cades Cove is one of two Smokies campgrounds the Park Service keeps open year-round, and its dump station has potable water. (Smokemont, the other one, is on the North Carolina side.) In the off-season, only some Cades Cove sites are open, by reservation only. Recreation.gov says the campground office is staffed only part of the time from November through April, so call before you drive in. The park says its main roads, including Little River Road, Newfound Gap Road (US 441) and the Cades Cove Loop Road, stay open year-round, weather permitting.
+
+Four Love's stores in East Tennessee list RV Dump Service and are open 24 hours: Jasper (I-24 Exit 158), Loudon (I-75 Exit 72), Mosheim (I-81 Exit 30) and Newport (I-40 Exit 432). Jasper's page also says that store has limited services, but not which ones.
+
+{{ stations('grsm-cades-cove', 'loves-jasper-490', 'loves-loudon-861', 'loves-mosheim-787', 'loves-newport-796') }}
+
+### Middle Tennessee
+
+Love's at White House (I-65 Exit 108, north of Nashville) and Baxter (I-40 Exit 280, near Cookeville) list RV Dump Service and are open 24 hours.
+
+When we last read their camping pages, on Nov 9, Rock Island said its Main Campground, where the dump station is, is open year-round. Old Stone Fort said its dump station is open year-round, and that its showers close December through February. Call either park before you drive out.
+
+{{ stations('loves-white-house-629', 'loves-baxter-330', 'tsp-rock-island', 'tsp-old-stone-fort') }}
+
+### West Tennessee
+
+Two Love's stores on I-40 list RV Dump Service and are open 24 hours: Jackson (Exit 87) and Holladay (Exit 126). They're the only West Tennessee stations we can confirm for winter. The West Tennessee state parks we list don't post winter dates for their dumps.
+
+{{ stations('loves-jackson-244', 'loves-holladay-791') }}
+
+## Closed for the season
+
+Cosby and Look Rock are seasonal Smokies campgrounds. The Park Service expected their 2026 seasons to run May 8 to Oct 25 at Look Rock and May 15 to Oct 25 at Cosby. We haven't found 2027 dates on the Park Service's or Recreation.gov's pages yet, and we'll update these cards when they're posted.
+
+{{ stations('grsm-cosby', 'grsm-look-rock') }}
+
+## Call first: partly open or off-season
+
+At David Crockett and Edgar Evins, some campsites stay open year-round, but the park doesn't say whether the dump station does. Roan Mountain is in its off-season (Nov 1 to Apr 15), when most bathhouses are closed. Panther Creek's only "year-round" note is in a 2021 brochure. Each card has a phone number and the date we checked.
+
+{{ stations('tsp-david-crockett', 'tsp-edgar-evins', 'tsp-roan-mountain', 'tsp-panther-creek') }}
+
+## Seasonal, with no winter dates posted
+
+- **J. Percy Priest Lake, Nashville:** [Seven Points]({{ url('/tennessee/') }}#usace-seven-points), [Anderson Road]({{ url('/tennessee/') }}#usace-anderson-road) and [Poole Knobs]({{ url('/tennessee/') }}#usace-poole-knobs) are seasonal Corps of Engineers campgrounds. When we last read the Corps' lake page, on Nov 10, it showed only the 2024 seasons, which ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Recreation.gov posted no dates when we read it on Nov 28. Call before you go.
+- **Natchez Trace State Park, off I-40 at Wildersville:** [Cub Lake Campground 1]({{ url('/tennessee/') }}#tsp-natchez-trace-cub-lake) is open seasonally, and the park doesn't post its dates (checked Nov 8).
+
+## Call first: no season posted
+
+These stations' official pages confirm a dump station but give no season, so we can't tell you whether they're open this winter. Each name links to its card, with a phone number and the date we checked.
+
+- **East Tennessee:** the [Sugarlands station]({{ url('/tennessee/') }}#grsm-sugarlands) across from the Smokies' Sugarlands Visitor Center, and [Harrison Bay]({{ url('/tennessee/') }}#tsp-harrison-bay), [Indian Mountain]({{ url('/tennessee/') }}#tsp-indian-mountain) and [Warriors' Path]({{ url('/tennessee/') }}#tsp-warriors-path) state parks.
+- **Middle Tennessee, state parks:** [Cedars of Lebanon]({{ url('/tennessee/') }}#tsp-cedars-of-lebanon) and Tims Ford ([Main]({{ url('/tennessee/') }}#tsp-tims-ford-main) and [Fairview]({{ url('/tennessee/') }}#tsp-tims-ford-fairview) campgrounds).
+- **Middle Tennessee, Corps of Engineers lakes:** [Lock A]({{ url('/tennessee/') }}#usace-lock-a) on Cheatham Lake, [Salt Lick Creek]({{ url('/tennessee/') }}#usace-salt-lick-creek) on Cordell Hull Lake, [Long Branch]({{ url('/tennessee/') }}#usace-long-branch) and [Floating Mill]({{ url('/tennessee/') }}#usace-floating-mill) on Center Hill Lake, [Lillydale]({{ url('/tennessee/') }}#usace-lillydale), [Obey River]({{ url('/tennessee/') }}#usace-obey-river) and [Willow Grove]({{ url('/tennessee/') }}#usace-willow-grove) on Dale Hollow Lake (gates closed 10 p.m. to 6 a.m.), and [Bumpus Mills]({{ url('/tennessee/') }}#usace-bumpus-mills) on Lake Barkley. More in our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
+- **West Tennessee:** [Reelfoot Lake]({{ url('/tennessee/') }}#tsp-reelfoot-lake-south) (South Campground), [Meeman-Shelby Forest]({{ url('/tennessee/') }}#tsp-meeman-shelby), [T.O. Fuller]({{ url('/tennessee/') }}#tsp-t-o-fuller), [Chickasaw]({{ url('/tennessee/') }}#tsp-chickasaw), [Paris Landing]({{ url('/tennessee/') }}#tsp-paris-landing) and [Fort Pillow]({{ url('/tennessee/') }}#tsp-fort-pillow) state parks.
+
+## Closed
+
+[Standing Stone State Park]({{ url('/tennessee/') }}#tsp-standing-stone), near Livingston: the campground, where the dump station is, has been closed for renovations since July 7, 2025. When we last read the park's page, on Nov 9, it expected the work to last until late 2026. We'll update the listing as soon as the park says the campground has reopened.
+
+## Before you go
+
+- **Call ahead in a cold snap.** "Open year-round" doesn't promise the water is on in a hard freeze. None of the official pages we read says what happens to a station's water in freezing weather.
+- **Ask about the fee.** Love's doesn't post its dump price online, so ask at the register.
+- **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do.
+- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
+- **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
+
+## Sources
+
+<div class="sources" markdown="1">
+- National Park Service, *Frontcountry Camping* (dump stations with potable water; Cades Cove and Smokemont open year-round; Sugarlands station; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Seasonal Facility Schedule* (year-round campgrounds; main roads open year-round, weather permitting; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
+- Recreation.gov, *Cosby Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
+- Recreation.gov, *Look Rock Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
+- National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de; read Nov 29, 2026): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
+- Love's, store #490 (Jasper; read Nov 29, 2026): <https://loves.com/locations/490>
+- Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
+- Love's, store #787 (Mosheim; read Nov 29, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
+- Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
+- Love's, store #629 (White House; read Nov 29, 2026): <https://www.loves.com/locations/629>
+- Love's, store #330 (Baxter; read Nov 29, 2026): <https://www.loves.com/locations/330>
+- Love's, store #244 (Jackson; read Nov 29, 2026): <https://www.loves.com/locations/244>
+- Love's, store #791 (Holladay; read Nov 29, 2026): <https://www.loves.com/locations/791>
+- Tennessee State Parks, *Rock Island Camping* (dump station; Main Campground open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/rock-island/camping>
+- Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; off-season showers; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
+- Tennessee State Parks, *David Crockett Camping* (campground seasons; read Nov 8, 2026): <https://tnstateparks.com/parks/david-crockett/camping>
+- Tennessee State Parks, *Edgar Evins Camping* (sites open year-round; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
+- Tennessee State Parks, *Roan Mountain Camping* (off-season; read Nov 7, 2026): <https://tnstateparks.com/parks/roan-mountain/camping>
+- Tennessee State Parks, *Panther Creek State Park* brochure, printed September 2021 (campground open year-round): <https://tnstateparks.com/sites/default/files/2026-04/panther_creek_brochure_2021.pdf>
+- Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
+- Tennessee State Parks, *Standing Stone Camping* (renovation closure; read Nov 9, 2026): <https://tnstateparks.com/parks/standing-stone/camping>
+- U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
+- Recreation.gov, *Seven Points (TN)* (no season dates; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
+- Recreation.gov, *Anderson Road Campground* (no season dates; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
+- Recreation.gov, *Poole Knobs* (no season dates; read Nov 28, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, Dale Hollow Lake campgrounds (gate hours; read Nov 28, 2026): *Lillydale* <https://www.recreation.gov/camping/campgrounds/232623?tab=info>, *Obey River Park* <https://www.recreation.gov/camping/campgrounds/232654>, *Willow Grove* <https://www.recreation.gov/camping/campgrounds/232747>
+- Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+</div>

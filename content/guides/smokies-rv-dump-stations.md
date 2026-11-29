@@ -7,17 +7,21 @@ nav: Smokies
 eyebrow: Great Smoky Mountains · Tennessee side
 lede: The park has dump stations at five campgrounds, plus one near Sugarlands Visitor Center. Here's which ones you can use this time of year.
 summary: Cades Cove, Sugarlands, Cosby and Look Rock, and which are open in winter.
-updated: 2026-11-05
+updated: 2026-11-29
 order: 3
 ---
 
 <div class="answer" markdown="1">
-**Right now (November):** Cades Cove Campground is open year-round, and its dump station has potable water. The station across from **Sugarlands Visitor Center** is listed by the park, but with no season, so call first. **Cosby** and **Look Rock** are closed until spring.
+**This winter:** Cades Cove Campground is open year-round, and its dump station has potable water. The station across from **Sugarlands Visitor Center** is listed by the park, but with no season, so call first. **Cosby** and **Look Rock** are closed for the season, and we haven't found 2027 dates yet. Elsewhere in Tennessee, see [which dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 </div>
 
 ## Tennessee-side stations
 
 {{ stations('grsm-cades-cove', 'grsm-sugarlands', 'grsm-cosby', 'grsm-look-rock') }}
+
+## Winter at Cades Cove
+
+Cades Cove stays open all winter, but in the off-season only some sites are open, by reservation only. Recreation.gov says the campground office is staffed only part of the time from November through April, and it lists 865-448-4103 for general information. The park says its main roads, including Little River Road, Newfound Gap Road (US 441) and the Cades Cove Loop Road, stay open year-round, weather permitting.
 
 ## Camping at Elkmont?
 
@@ -36,7 +40,12 @@ Elkmont, the park's biggest campground, has no dump station of its own. The clos
 ## Sources
 
 <div class="sources" markdown="1">
-- National Park Service, *Frontcountry Camping* (dump station list): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Frontcountry Camping* (dump station list; Cades Cove and Smokemont open year-round): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Seasonal Facility Schedule* (year-round campgrounds; main roads open year-round, weather permitting): <https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm>
+- National Park Service, *Campground Regulations* (RV sewage only at a dump station): <https://www.nps.gov/grsm/planyourvisit/campregs.htm>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
+- Recreation.gov, *Cosby Campground* (dump station): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
+- Recreation.gov, *Look Rock Campground* (dump station; electric hookups at some sites): <https://www.recreation.gov/camping/campgrounds/10207636>
 - National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
 - Great Smoky Mountains National Park, *RV dump stations* map layer (ArcGIS service): <https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/GRSM_RV_DUMPSTATION1/FeatureServer>
 - Recreation.gov, Elkmont Campground site page (dump station 6 miles away): <https://www.recreation.gov/camping/campsites/3444>

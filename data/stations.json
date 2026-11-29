@@ -9,7 +9,7 @@
     "where": "Cades Cove Campground, Great Smoky Mountains National Park, near Townsend",
     "address": "",
     "highway": "",
-    "phone": "865-436-1200",
+    "phone": "865-448-4103",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "open",
     "status_note": "The campground is open year-round.",
@@ -18,11 +18,19 @@
     "access": "NPS doesn't say whether you have to be camping there.",
     "fee": "No fee listed by NPS.",
     "water": "Potable water at the station (NPS).",
-    "notes": "NPS doesn't say whether the water stays on in freezing weather. In a hard freeze, call first. The park number (865-436-1200) is a recorded information line.",
+    "notes": "The phone above is the campground's general information line on Recreation.gov. From November through April, the campground office is staffed only part of the time, and in the off-season only some sites are open, by reservation only. NPS doesn't say whether the water stays on in freezing weather, so in a hard freeze, call first. The park's main number (865-436-1200) is a recorded information line.",
     "sources": [
       {
         "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list)",
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
+      },
+      {
+        "title": "Recreation.gov: Cades Cove Campground (open year-round; off-season sites by reservation; office staffing; phone)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232488?tab=info"
+      },
+      {
+        "title": "National Park Service: Seasonal Facility Schedule, Great Smoky Mountains (Cades Cove and Smokemont open year-round; the other campgrounds close seasonally)",
+        "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       },
       {
         "title": "National Park Service: Smokies Guide, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de)",
@@ -33,7 +41,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "grsm-sugarlands",
@@ -65,7 +73,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "grsm-cosby",
@@ -93,11 +101,19 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
+        "title": "Recreation.gov: Cosby Campground (dump station, drinking water)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232479?tab=info"
+      },
+      {
         "title": "National Park Service: Smokies Guide, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de)",
         "url": "https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring"
+      },
+      {
+        "title": "National Park Service: Seasonal Facility Schedule, Great Smoky Mountains (Cades Cove and Smokemont open year-round; the other campgrounds close seasonally)",
+        "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "grsm-look-rock",
@@ -125,11 +141,19 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
+        "title": "Recreation.gov: Look Rock Campground (dump station, drinking water, electric hookups at some sites)",
+        "url": "https://www.recreation.gov/camping/campgrounds/10207636"
+      },
+      {
         "title": "National Park Service: Smokies Guide, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de)",
         "url": "https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring"
+      },
+      {
+        "title": "National Park Service: Seasonal Facility Schedule, Great Smoky Mountains (Cades Cove and Smokemont open year-round; the other campgrounds close seasonally)",
+        "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "usace-seven-points",
@@ -521,7 +545,7 @@
         "url": "https://www.loves.com/locations/629"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-jasper-490",
@@ -542,14 +566,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "",
+    "notes": "Love's page also says this location has limited services, but not which ones. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Store #490, Jasper, TN (amenities list)",
         "url": "https://loves.com/locations/490"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-loudon-861",
@@ -577,7 +601,7 @@
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-mosheim-787",
@@ -605,7 +629,7 @@
         "url": "https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-jackson-244",
@@ -633,7 +657,7 @@
         "url": "https://www.loves.com/locations/244"
       }
     ],
-    "last_checked": "2026-11-06"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-holladay-791",
@@ -661,7 +685,7 @@
         "url": "https://www.loves.com/locations/791"
       }
     ],
-    "last_checked": "2026-11-06"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-baxter-330",
@@ -682,14 +706,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We looked for a closure or construction notice on Love's page on Nov 6, 2026, and found none. If you're nearly full, call the store first.",
+    "notes": "We looked for a closure or construction notice on Love's page on Nov 29, 2026, and found none. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Store #330, Baxter, TN (amenities list)",
         "url": "https://www.loves.com/locations/330"
       }
     ],
-    "last_checked": "2026-11-06"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "loves-newport-796",
@@ -717,7 +741,7 @@
         "url": "https://www.loves.com/locations/796"
       }
     ],
-    "last_checked": "2026-11-06"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "tsp-rock-island",
