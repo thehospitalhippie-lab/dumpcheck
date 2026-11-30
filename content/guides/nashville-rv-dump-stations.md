@@ -19,7 +19,7 @@ order: 4
 
 {{ station('loves-white-house-629') }}
 
-Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit.
 
 ## State park: Cedars of Lebanon
 

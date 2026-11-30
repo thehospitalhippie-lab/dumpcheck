@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-11-28
+updated: 2026-11-30
 order: 5
 ---
 
@@ -66,10 +66,11 @@ Bumpus Mills is a small campground: 15 sites with water and electric hookups. Re
 - **Dale Hollow Damsite** (Celina): Recreation.gov lists a dump station, but says the campground is closed for the 2027 camping season for riverbank slide repairs and drainage improvements. A photo caption says the dump is outside the park area, but the page doesn't say whether it stays open during the work. We'll list it once the Corps says it's open.
 - **Defeated Creek Park** (Cordell Hull Lake, Carthage): its Recreation.gov page doesn't mention a dump station.
 - **Ragland Bottom** (Center Hill Lake, Sparta): its Recreation.gov page doesn't mention a dump station.
+- **Roaring River Park** (Cordell Hull Lake, Gainesboro), **Hurricane Bridge** (Center Hill Lake, Smithville) and **Pleasant Grove** (Dale Hollow Lake, Celina): Recreation.gov lists only a day-use group picnic shelter at each (Pleasant Grove's page says no camping), and none mentions a dump station (checked Nov 30, 2026).
 
 ## Still on our list
 
-Old Hickory Lake's campgrounds, Roaring River (Cordell Hull Lake), Hurricane Bridge (Center Hill Lake) and Pleasant Grove (Dale Hollow Lake). We'll add each one once an official page confirms a dump station.
+Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov pages don't mention a dump station, so we'll add each one only if another official page confirms one.
 
 ## Before you go
 
@@ -101,4 +102,7 @@ Old Hickory Lake's campgrounds, Roaring River (Cordell Hull Lake), Hurricane Bri
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
 - Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232684?tab=info>
+- Recreation.gov, *Roaring River Park* (Cordell Hull Lake; day-use group shelter, no dump station listed; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232693?tab=info>
+- Recreation.gov, *Hurricane Bridge* (Center Hill Lake; day-use picnic shelter, no dump station listed; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/234087?tab=info>
+- Recreation.gov, *Pleasant Grove Recreation Area* (Dale Hollow Lake; day use only, no camping; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232675>
 </div>
