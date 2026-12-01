@@ -1,23 +1,27 @@
 ---
 title: RV dump stations near Nashville
-description: Verified RV dump stations around Nashville, Tennessee. Love's on I-65 at White House is open 24 hours. Cedars of Lebanon State Park and four Corps of Engineers lake campgrounds (three on J. Percy Priest Lake, one on Cheatham Lake) have dump stations too, but call first.
+description: Verified RV dump stations around Nashville, Tennessee. Two 24-hour Love's Travel Stops list RV dump service, at White House on I-65 and Mt. Juliet on I-840. Cedars of Lebanon State Park and four Corps of Engineers lake campgrounds (three on J. Percy Priest Lake, one on Cheatham Lake) have dump stations too, but call first.
 path: /guides/nashville-rv-dump-stations/
 kind: guide
 nav: Nashville
 eyebrow: Nashville area
-lede: One year-round truck stop, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
-summary: Love's at White House year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-11-27
+lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
+summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
+updated: 2026-12-01
 order: 4
 ---
 
 <div class="answer" markdown="1">
-**Year-round:** Love's Travel Stop #629 at I-65 Exit 108 in White House lists RV dump service and is open 24 hours. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal. So does Lock A Campground on Cheatham Lake, west of Ashland City, but Recreation.gov posts no dates for it.
+**Year-round:** Two Love's Travel Stops list RV dump service and are open 24 hours: #629 at I-65 Exit 108 in White House, north of town, and #793 at I-840 Exit 67 (Couchville Pike) in Mt. Juliet, east of town. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal. So does Lock A Campground on Cheatham Lake, west of Ashland City, but Recreation.gov posts no dates for it.
 </div>
 
 ## Open year-round
 
-{{ station('loves-white-house-629') }}
+{{ stations('loves-white-house-629', 'loves-mt-juliet-793') }}
+
+Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump.
+
+{{ station('loves-columbia-346') }}
 
 Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit.
 
@@ -51,6 +55,9 @@ More state parks near Nashville and private RV parks are next on our list. We'll
 
 <div class="sources" markdown="1">
 - Love's, store #629 (White House): <https://www.loves.com/locations/629>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
+- Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1, 2026): <https://www.loves.com/locations/314>
 - Tennessee State Parks, *Cedars of Lebanon Camping*: <https://tnstateparks.com/parks/cedars-of-lebanon/camping>
 - Tennessee State Parks, *Cedars of Lebanon State Park* (address and park office phone): <https://tnstateparks.com/parks/cedars-of-lebanon>
 - Tennessee State Parks, *Montgomery Bell Camping* (renovation closure; no dump station listed): <https://tnstateparks.com/parks/montgomery-bell/camping>

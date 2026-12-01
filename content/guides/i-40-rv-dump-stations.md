@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-40
 lede: Four Love's Travel Stops on I-40 list RV dump service and are open 24 hours. Between them are two stretches of more than 150 miles where we found no truck-stop dump, so plan your stops.
 summary: Four 24-hour Love's stops, the Corps campgrounds a few miles off, and the truck stops with no dump.
-updated: 2026-11-30
+updated: 2026-12-01
 order: 2
 ---
 
@@ -29,20 +29,21 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 
 ## Middle Tennessee: the Tennessee River to Cookeville
 
-From Exit 126 to Exit 280, no truck stop on I-40 lists an RV dump that we've found. Three Corps of Engineers campgrounds a few miles off the interstate have dump stations, but none posts this season's dates or says whether you can dump if you aren't camping there, so call before you exit.
+From Exit 126 to Exit 280, no truck stop on I-40 lists an RV dump that we've found, though Love's in Mt. Juliet, on I-840, does. Three Corps of Engineers campgrounds a few miles off the interstate have dump stations, but none posts this season's dates or says whether you can dump if you aren't camping there, so call before you exit.
 
 - **Exit 143, Hurricane Mills:** Pilot #53 doesn't list an RV dump.
 - **Exit 163, Dickson:** Love's #369 doesn't list one, though its page lists RV oil changes and RV mechanical and tire service.
 - **Exit 172, Dickson:** Pilot #409 doesn't list one.
 - **Exit 182, Fairview:** Flying J #720 lists RV fuel lanes and RV parking, but no RV dump.
 - **Exit 221B, Hermitage:** Seven Points Campground on J. Percy Priest Lake has a dump station. It's seasonal, and when we last read the Corps' lake page, on Nov 10, it showed only the 2024 season, which ended Oct 31.
+- **Detour onto I-840, Mt. Juliet:** Love's #793, at I-840 Exit 67 (Couchville Pike), lists RV Dump Service and is open 24 hours. It's not on I-40, so check your route. Its page says the store has limited services; the only one it names is shorter Hardee's hours.
 - **Exit 238, Lebanon:** Pilot #411 lists RV fuel lanes, but no RV dump.
 - **Exit 258, Gordonsville:** Pilot #4597 doesn't list one.
 - **Exits 268 and 273, Center Hill Lake:** Long Branch and Floating Mill campgrounds each have a dump station, but Recreation.gov posts no season dates.
 - **Exit 280, Baxter:** Love's #330 lists RV Dump Service.
 - **Exit 287, Cookeville:** ONE9 #265 doesn't list one.
 
-{{ stations('usace-seven-points', 'usace-long-branch', 'usace-floating-mill', 'loves-baxter-330') }}
+{{ stations('usace-seven-points', 'loves-mt-juliet-793', 'usace-long-branch', 'usace-floating-mill', 'loves-baxter-330') }}
 
 Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour Love's on I-65 at White House and Cedars of Lebanon State Park.
 
@@ -51,6 +52,7 @@ Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-s
 From Exit 280 to Exit 432, no truck stop on I-40 lists an RV dump that we've found. Two detours onto other interstates have one.
 
 - **Exit 320, Crossville:** Pilot #114 doesn't list an RV dump.
+- **Exit 364, Lenoir City:** Love's #480 doesn't list one either. Its page lists RV-friendly parking, but no RV dump.
 - **Exits 369 and 374, Knoxville:** Pilot #722 (Watt Road) lists RV fuel lanes and RV parking, but no RV dump. Pilot #270 (Lovell Road) doesn't list one.
 - **Detour south on I-75:** Love's #861 in Loudon, at I-75 Exit 72, lists RV Dump Service and is open 24 hours. I-75 splits from I-40 just west of Knoxville.
 - **Exit 398, Knoxville:** Pilot #219 doesn't list one.
@@ -70,18 +72,20 @@ From Exit 280 to Exit 432, no truck stop on I-40 lists an RV dump that we've fou
 
 ## How we checked
 
-We read each truck stop's own page on Love's and Pilot Company's websites. Pilot's store pages show only the first few amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Pilot calls the amenity "RV Dump Station." We read the Pilot pages and two Love's pages (Memphis and Dickson) on Nov 30, 2026, and the other Love's pages on Nov 29. We haven't checked TA or Petro stops yet. The campground notes come from Recreation.gov (Nov 28), the Corps' lake page (Nov 10) and the Natchez Trace camping page (Nov 8).
+We read each truck stop's own page on Love's and Pilot Company's websites. Pilot's store pages show only the first few amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Pilot calls the amenity "RV Dump Station." We read the Pilot pages and two Love's pages (Memphis and Dickson) on Nov 30, 2026, and the other Love's pages on Nov 29. On Dec 1 we added Love's in Lenoir City and Mt. Juliet and re-read Love's in Baxter and Pilot's two White Pine stores; nothing had changed. We haven't checked TA or Petro stops yet. The campground notes come from Recreation.gov (Nov 28), the Corps' lake page (Nov 10) and the Natchez Trace camping page (Nov 8).
 
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #244 (Jackson; read Nov 29, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Nov 29, 2026): <https://www.loves.com/locations/791>
-- Love's, store #330 (Baxter; read Nov 29, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
 - Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
 - Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Nov 30, 2026): <https://www.loves.com/locations/344>
 - Love's, store #369 (Dickson; no RV dump listed; read Nov 30, 2026): <https://loves.com/locations/369>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #480 (Lenoir City, I-40 Exit 364; no RV dump listed; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
 - Pilot Company store pages, read Nov 30, 2026. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #366, Jackson (lists #1490 Mason, #1366 Holladay, #53 Hurricane Mills): <https://pilotcompany.com/locations/us/tn/jackson/30-sand-pebble-dr>
     - ONE9 #1366, Holladay (lists #53, #366, #409): <https://pilotcompany.com/locations/us/tn/holladay/15060-us-641-s>

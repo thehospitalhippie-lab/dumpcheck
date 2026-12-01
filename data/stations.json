@@ -566,14 +566,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also says this location has limited services, but not which ones. If you're nearly full, call the store first.",
+    "notes": "Love's page also says this location has limited services. The only one it names is the Subway's hours (7 a.m. to 11 p.m.); it doesn't say the RV dump is affected. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Store #490, Jasper, TN (amenities list)",
         "url": "https://loves.com/locations/490"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-01"
   },
   {
     "id": "loves-loudon-861",
@@ -706,14 +706,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We looked for a closure or construction notice on Love's page on Nov 29, 2026, and found none. If you're nearly full, call the store first.",
+    "notes": "We looked for a closure or construction notice on Love's page on Dec 1, 2026, and found none. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Store #330, Baxter, TN (amenities list)",
         "url": "https://www.loves.com/locations/330"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-01"
   },
   {
     "id": "loves-newport-796",
@@ -772,6 +772,118 @@
     "last_checked": "2026-11-30"
   },
   {
+    "id": "loves-mt-juliet-793",
+    "name": "Love's Travel Stop #793 (Mt. Juliet)",
+    "region": "middle",
+    "area": "Nashville area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-840 Exit 67 (Couchville Pike), Mt. Juliet",
+    "address": "150 Couchville Industrial Blvd, Mt. Juliet, TN 37122",
+    "highway": "I-840 Exit 67",
+    "phone": "615-583-3461",
+    "website": "https://www.loves.com/locations/793",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "It's on I-840, not I-40. Love's page says this location has limited services. The only one it names is shorter Hardee's hours (5 a.m. to 10 p.m.), so if you're nearly full, call the store first. Love's page also lists RV-friendly parking and RV oil changes.",
+    "sources": [
+      {
+        "title": "Love's: Store #793, Mt. Juliet, TN (amenities list, I-840 Exit 67, phone, limited-services notice)",
+        "url": "https://www.loves.com/locations/793"
+      }
+    ],
+    "last_checked": "2026-12-01"
+  },
+  {
+    "id": "loves-columbia-346",
+    "name": "Love's Travel Stop #346 (Columbia)",
+    "region": "middle",
+    "area": "Columbia area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-65 Exit 46, Columbia",
+    "address": "1624 Bear Creek Pike, Columbia, TN 38401",
+    "highway": "I-65 Exit 46",
+    "phone": "931-388-1217",
+    "website": "https://www.loves.com/locations/346",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV motorhome mechanical and tire service.",
+    "sources": [
+      {
+        "title": "Love's: Store #346, Columbia, TN (amenities list, I-65 Exit 46, phone)",
+        "url": "https://www.loves.com/locations/346"
+      }
+    ],
+    "last_checked": "2026-12-01"
+  },
+  {
+    "id": "loves-charleston-364",
+    "name": "Love's Travel Stop #364 (Charleston)",
+    "region": "east",
+    "area": "Cleveland area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-75 Exit 33, Charleston",
+    "address": "200 Lower River Road NW, Charleston, TN 37310",
+    "highway": "I-75 Exit 33",
+    "phone": "423-780-9171",
+    "website": "https://www.loves.com/locations/364",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV-friendly parking and RV motorhome mechanical and tire service.",
+    "sources": [
+      {
+        "title": "Love's: Store #364, Charleston, TN (amenities list, I-75 Exit 33, phone)",
+        "url": "https://www.loves.com/locations/364"
+      }
+    ],
+    "last_checked": "2026-12-01"
+  },
+  {
+    "id": "loves-dyersburg-641",
+    "name": "Love's Travel Stop #641 (Dyersburg)",
+    "region": "west",
+    "area": "Dyersburg area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-155 Exit 13 (Highway 78), Dyersburg",
+    "address": "3070 Lake Road, Dyersburg, TN 38024",
+    "highway": "I-155 Exit 13",
+    "phone": "731-287-0941",
+    "website": "https://www.loves.com/locations/641",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "It's on I-155, not I-40. Love's page also lists RV hookups and four back-in RV parking spaces.",
+    "sources": [
+      {
+        "title": "Love's: Store #641, Dyersburg, TN (amenities list, I-155 Exit 13, phone)",
+        "url": "https://www.loves.com/locations/641"
+      }
+    ],
+    "last_checked": "2026-12-01"
+  },
+  {
     "id": "pilot-white-pine-412",
     "name": "Pilot Travel Center #412 (White Pine)",
     "region": "east",
@@ -805,7 +917,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy"
       }
     ],
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-01"
   },
   {
     "id": "tsp-rock-island",

@@ -1,23 +1,23 @@
 ---
 title: Which Tennessee RV dump stations are open in winter?
-description: Tennessee RV dump stations that stay open from November through March, checked against official pages. Nine 24-hour Love's Travel Stops list RV dump service, and Cades Cove in the Smokies and Rock Island and Old Stone Fort state parks say they're open year-round. Here's which are closed for the season and which to call first.
+description: Tennessee RV dump stations that stay open from November through March, checked against official pages. Thirteen 24-hour Love's Travel Stops list RV dump service, and Cades Cove in the Smokies and Rock Island and Old Stone Fort state parks say they're open year-round. Here's which are closed for the season and which to call first.
 path: /guides/winter-rv-dump-stations-tennessee/
 kind: guide
 nav: Winter
 eyebrow: Tennessee · November to March
-lede: 12 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
-summary: 12 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-11-30
+lede: 16 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
+summary: 16 stations open all winter, 2 closed for the season, and which to call first.
+updated: 2026-12-01
 order: 0
 ---
 
 <div class="answer" markdown="1">
-**Open all winter:** 12 stations. Nine are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75, I-81 and I-240. The other three say they're open year-round: Cades Cove Campground in the Smokies, and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 30 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
+**Open all winter:** 16 stations. Thirteen are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81, plus I-155, I-240 and I-840. The other three say they're open year-round: Cades Cove Campground in the Smokies, and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 30 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
 </div>
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. The Tennessee State Parks camping pages didn't load for us on Nov 29 (and Standing Stone's still didn't on Nov 30), so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. The Tennessee State Parks camping pages didn't load for us on Nov 29, and Standing Stone's, Rock Island's and Old Stone Fort's still didn't on Dec 1, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
 
 ## Open all winter
 
@@ -25,23 +25,23 @@ We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29
 
 Cades Cove is one of two Smokies campgrounds the Park Service keeps open year-round, and its dump station has potable water. (Smokemont, the other one, is on the North Carolina side.) In the off-season, only some Cades Cove sites are open, by reservation only. Recreation.gov says the campground office is staffed only part of the time from November through April, so call before you drive in. The park says its main roads, including Little River Road, Newfound Gap Road (US 441) and the Cades Cove Loop Road, stay open year-round, weather permitting.
 
-Four Love's stores in East Tennessee list RV Dump Service and are open 24 hours: Jasper (I-24 Exit 158), Loudon (I-75 Exit 72), Mosheim (I-81 Exit 30) and Newport (I-40 Exit 432). Jasper's page also says that store has limited services, but not which ones.
+Five Love's stores in East Tennessee list RV Dump Service and are open 24 hours: Jasper (I-24 Exit 158), Charleston (I-75 Exit 33), Loudon (I-75 Exit 72), Mosheim (I-81 Exit 30) and Newport (I-40 Exit 432). Jasper's page also says that store has limited services; the only one it names is the Subway's hours.
 
-{{ stations('grsm-cades-cove', 'loves-jasper-490', 'loves-loudon-861', 'loves-mosheim-787', 'loves-newport-796') }}
+{{ stations('grsm-cades-cove', 'loves-jasper-490', 'loves-charleston-364', 'loves-loudon-861', 'loves-mosheim-787', 'loves-newport-796') }}
 
 ### Middle Tennessee
 
-Love's at White House (I-65 Exit 108, north of Nashville) and Baxter (I-40 Exit 280, near Cookeville) list RV Dump Service and are open 24 hours.
+Four Love's stores list RV Dump Service and are open 24 hours: White House (I-65 Exit 108, north of Nashville), Mt. Juliet (I-840 Exit 67, east of Nashville), Columbia (I-65 Exit 46, south of Nashville) and Baxter (I-40 Exit 280, near Cookeville). Mt. Juliet's page says that store has limited services; the only one it names is shorter Hardee's hours.
 
 When we last read their camping pages, on Nov 9, Rock Island said its Main Campground, where the dump station is, is open year-round. Old Stone Fort said its dump station is open year-round, and that its showers close December through February. Call either park before you drive out.
 
-{{ stations('loves-white-house-629', 'loves-baxter-330', 'tsp-rock-island', 'tsp-old-stone-fort') }}
+{{ stations('loves-white-house-629', 'loves-mt-juliet-793', 'loves-columbia-346', 'loves-baxter-330', 'tsp-rock-island', 'tsp-old-stone-fort') }}
 
 ### West Tennessee
 
-Three Love's stores list RV Dump Service and are open 24 hours: Memphis (I-240 Exit 21), Jackson (I-40 Exit 87) and Holladay (I-40 Exit 126). They're the only West Tennessee stations we can confirm for winter. The West Tennessee state parks we list don't post winter dates for their dumps.
+Four Love's stores list RV Dump Service and are open 24 hours: Memphis (I-240 Exit 21), Dyersburg (I-155 Exit 13), Jackson (I-40 Exit 87) and Holladay (I-40 Exit 126). They're the only West Tennessee stations we can confirm for winter. The West Tennessee state parks we list don't post winter dates for their dumps.
 
-{{ stations('loves-memphis-344', 'loves-jackson-244', 'loves-holladay-791') }}
+{{ stations('loves-memphis-344', 'loves-dyersburg-641', 'loves-jackson-244', 'loves-holladay-791') }}
 
 ## Closed for the season
 
@@ -90,17 +90,22 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Recreation.gov, *Cosby Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
 - Recreation.gov, *Look Rock Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de; read Nov 29, 2026): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
-- Love's, store #490 (Jasper; read Nov 29, 2026): <https://loves.com/locations/490>
+- Love's, store #490 (Jasper; limited-services notice; read Dec 1, 2026): <https://loves.com/locations/490>
+- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 1, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
 - Love's, store #787 (Mosheim; read Nov 29, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
 - Love's, store #629 (White House; read Nov 29, 2026): <https://www.loves.com/locations/629>
-- Love's, store #330 (Baxter; read Nov 29, 2026): <https://www.loves.com/locations/330>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
+- Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
 - Love's, store #244 (Jackson; read Nov 29, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Nov 29, 2026): <https://www.loves.com/locations/791>
 - Love's, store #344 (Memphis; read Nov 30, 2026): <https://www.loves.com/locations/344>
-- Pilot Company, Pilot Travel Center #412 (White Pine; open 24 hours; store work notice; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 1, 2026): <https://www.loves.com/locations/641>
+- Pilot Company, Pilot Travel Center #412 (White Pine; open 24 hours; store work notice; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, ONE9 Travel Center #226 (Dandridge; its Nearby Locations list gives #412's services, including RV Dump Station; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/dandridge/505-patriot-dr>
+- Pilot Company, Pilot Travel Center #4596 (White Pine; its Nearby Locations list gives #412's services, including RV Dump Station; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
 - Tennessee State Parks, *Rock Island Camping* (dump station; Main Campground open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/rock-island/camping>
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; off-season showers; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
 - Tennessee State Parks, *David Crockett Camping* (campground seasons; read Nov 8, 2026): <https://tnstateparks.com/parks/david-crockett/camping>
