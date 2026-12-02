@@ -156,6 +156,74 @@
     "last_checked": "2026-11-29"
   },
   {
+    "id": "biso-bandy-creek",
+    "name": "Bandy Creek Campground dump station (Big South Fork)",
+    "region": "east",
+    "area": "Big South Fork",
+    "operator": "National Park Service",
+    "kind": "national-park",
+    "where": "Near the registration kiosk, Bandy Creek Campground, Big South Fork National River and Recreation Area, off Highway 297 about 15 miles west of Oneida",
+    "address": "4564 Leatherwood Road, Oneida, TN 37841",
+    "highway": "Highway 297",
+    "phone": "423-569-9778",
+    "website": "https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm",
+    "status": "open",
+    "status_note": "NPS says the campground is open year-round, by reservation, and its dump station is near the registration kiosk.",
+    "season": "Campground open year-round",
+    "hours": "",
+    "access": "NPS doesn't say whether you have to be camping there.",
+    "fee": "No dump fee listed by NPS.",
+    "water": "Not stated for the dump station. Trailer sites have water and electric hookups, but no sewer.",
+    "notes": "The phone above is the park's main line; Recreation.gov lists 423-286-7275 for the campground. Recreation.gov warns that the Highway 297 route in has a 13% downhill grade and winding curves, and suggests Highway 154 to Bandy Creek Road instead. NPS doesn't say whether the water stays on in a hard freeze, so call first in a cold snap.",
+    "sources": [
+      {
+        "title": "National Park Service: Bandy Creek Campground, Big South Fork (dump station near the registration kiosk; open year-round on the reservation system; no sewer hookups; park phone)",
+        "url": "https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm"
+      },
+      {
+        "title": "Recreation.gov: Bandy Creek (campground phone; address; Highway 297 grade warning)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232506"
+      }
+    ],
+    "last_checked": "2026-12-02"
+  },
+  {
+    "id": "biso-station-camp",
+    "name": "Station Camp Campground dump station (Big South Fork)",
+    "region": "east",
+    "area": "Big South Fork",
+    "operator": "National Park Service",
+    "kind": "national-park",
+    "where": "Station Camp Campground, a horse camp open to all campers, on Station Camp Road off Highway 297, west of Oneida, Big South Fork National River and Recreation Area",
+    "address": "",
+    "highway": "Highway 297",
+    "phone": "423-569-9778",
+    "website": "https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm",
+    "status": "open",
+    "status_note": "NPS says Station Camp is open year-round and lists a dump station there.",
+    "season": "Open year-round",
+    "hours": "",
+    "access": "NPS doesn't say whether you have to be camping there. The campground takes campers with or without horses.",
+    "fee": "No dump fee listed by NPS. Campsites are $30 a night.",
+    "water": "Not stated for the dump station. Each campsite has water and electricity.",
+    "notes": "A 24-site horse camp, now run by the National Park Service. Recreation.gov says the campground is unstaffed and lists 423-286-7275 for it; the phone above is the park's main line. The park's 2024 campground rules say gray water goes to the bathhouse or the dump station, not on the ground.",
+    "sources": [
+      {
+        "title": "National Park Service: Station Camp Campground, Big South Fork (dump station; open year-round; operated by NPS; 24 sites with water and electricity; $30 a night)",
+        "url": "https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm"
+      },
+      {
+        "title": "National Park Service: Station Camp Campground Map and Regs, 2024 (gray water to the bathhouse or dump station; open year-round)",
+        "url": "https://www.nps.gov/biso/planyourvisit/upload/Station-Camp-Campground-Map-and-Regs-2024.pdf"
+      },
+      {
+        "title": "Recreation.gov: Station Camp Campground (Tennessee side of the park; unstaffed; phones)",
+        "url": "https://www.recreation.gov/camping/campgrounds/10004358?tab=info"
+      }
+    ],
+    "last_checked": "2026-12-02"
+  },
+  {
     "id": "usace-seven-points",
     "name": "Seven Points Campground dump station (J. Percy Priest Lake)",
     "region": "middle",
@@ -918,6 +986,42 @@
       }
     ],
     "last_checked": "2026-12-01"
+  },
+  {
+    "id": "petro-knoxville-312",
+    "name": "Petro Knoxville #0312 (Watt Road)",
+    "region": "east",
+    "area": "Knoxville area",
+    "operator": "TravelCenters of America (Petro)",
+    "kind": "truck-stop",
+    "where": "I-40/I-75 Exit 369 (Watt Road), Knoxville",
+    "address": "722 Watt Road, Knoxville, TN 37934",
+    "highway": "I-40/I-75 Exit 369",
+    "phone": "865-693-6542",
+    "website": "https://www.ta-petro.com/location/tn/petro-knoxville/",
+    "status": "open",
+    "status_note": "Petro's store page lists an RV dump, with no notices, and says it sells fuel 24/7.",
+    "season": "Year-round",
+    "hours": "Store hours not posted. The page says fuel is sold 24/7.",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Petro's page.",
+    "notes": "I-40 and I-75 share the road here. The TA (#0269) and the Pilot (#722) at the same exit don't list an RV dump.",
+    "sources": [
+      {
+        "title": "TravelCenters of America: Petro Knoxville #0312 (amenities list includes RV Dump; address; I-40 & I-75 Exit 369; phone; fuel 24/7)",
+        "url": "https://www.ta-petro.com/location/tn/petro-knoxville/"
+      },
+      {
+        "title": "TravelCenters of America: TA Knoxville West #0269 (same exit; no RV dump listed)",
+        "url": "https://www.ta-petro.com/location/tn/ta-knoxville-west/"
+      },
+      {
+        "title": "Pilot Company: Pilot #4598 store page, Niota (its Nearby Locations list gives Pilot #722's services at Exit 369, with no RV dump station)",
+        "url": "https://pilotcompany.com/locations/us/tn/niota/507-hwy-309"
+      }
+    ],
+    "last_checked": "2026-12-02"
   },
   {
     "id": "tsp-rock-island",

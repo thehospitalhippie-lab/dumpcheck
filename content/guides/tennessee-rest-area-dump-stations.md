@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-01
+updated: 2026-12-02
 order: 1
 ---
 
@@ -18,11 +18,13 @@ Rest areas also have a **two-hour parking limit** and **no overnight parking**, 
 
 ## Interstate stops we've verified
 
-Each of these Love's Travel Stops lists **RV Dump Service** on its official store page, and each store is open 24 hours.
+Each of these Love's Travel Stops lists **RV Dump Service** on its official store page, and each store is open 24 hours. On I-40 in Knoxville, a Petro lists an **RV Dump** too.
 
 ### I-40, west to east
 
-{{ stations('loves-jackson-244', 'loves-holladay-791', 'loves-baxter-330', 'loves-newport-796') }}
+The Petro at Exit 369 (Watt Road, where I-75 shares the road) says it sells fuel 24/7 but doesn't post store hours.
+
+{{ stations('loves-jackson-244', 'loves-holladay-791', 'loves-baxter-330', 'petro-knoxville-312', 'loves-newport-796') }}
 
 Driving across the state? Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit, with the truck stops that don't have a dump and the campgrounds a few miles off.
 
@@ -50,11 +52,11 @@ Three U.S. Army Corps of Engineers campgrounds near I-40 list dump stations on R
 
 ## Not every truck stop has one
 
-Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Lenoir City** (I-40 Exit 364) don't list RV dump service on their store pages, and neither does **Love's #314 at Christiana** (I-24 Exit 89). On Nov 30, 2026, we checked 14 Pilot, Flying J and ONE9 stores on I-40 in Tennessee, from Mason (Exit 42) to Dandridge (Exit 417), and none lists an RV dump. On I-75, Pilot #481 at McDonald (Exit 20) doesn't list one either (checked Dec 1). Heading west from Nashville on I-40? The first dump we've verified is Love's at Holladay, Exit 126. Heading east, the first one on I-40 is Love's at Baxter, Exit 280. Closer to town, Love's in Mt. Juliet (I-840 Exit 67) has one, and so do the Corps campgrounds above, but call the campgrounds first. The [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) lists every stop we checked.
+Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Lenoir City** (I-40 Exit 364) don't list RV dump service on their store pages, and neither does **Love's #314 at Christiana** (I-24 Exit 89). On Nov 30, 2026, we checked 14 Pilot, Flying J and ONE9 stores on I-40 in Tennessee, from Mason (Exit 42) to Dandridge (Exit 417), and none lists an RV dump. On I-75, Pilot #481 at McDonald (Exit 20) doesn't list one either (checked Dec 1). On Dec 2, we read every TA and Petro page in Tennessee, and only the Petro at Knoxville's Watt Road exit lists an RV dump. On I-40, the TA stops at Denmark, Cookeville and Watt Road and the Petro at Kingston Springs don't list one, and neither do the TA stops at Antioch (I-24 Exit 62), Franklin (I-65 Exit 61), Pioneer near Caryville (I-75 Exit 141) and Greeneville (I-81 Exit 36). Heading west from Nashville on I-40? The first dump we've verified is Love's at Holladay, Exit 126. Heading east, the first one on I-40 is Love's at Baxter, Exit 280. Closer to town, Love's in Mt. Juliet (I-840 Exit 67) has one, and so do the Corps campgrounds above, but call the campgrounds first. The [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) lists every stop we checked.
 
 ## Before you pull in
 
-- **Ask about the fee first.** Love's doesn't post its dump price online, so ask at the register before you pull up.
+- **Ask about the fee first.** Love's and Petro don't post dump prices online, so ask at the register before you pull up.
 - **Call ahead if you're nearly full.** A truck-stop dump station can be closed for repairs, and a quick call saves a wasted exit.
 - **Traveling in winter?** See [which Tennessee dump stations stay open November through March]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Have a backup.** Campgrounds with dump stations are another option. See our [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}), [Corps lakes]({{ url('/guides/corps-lake-dump-stations/') }}), [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}) and [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}) guides.
@@ -83,6 +85,8 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - Pilot Company, Pilot Travel Center #412 (White Pine; store work notice; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, ONE9 Travel Center #226 (Dandridge; its Nearby Locations list gives #412's services, including RV Dump Station; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/dandridge/505-patriot-dr>
 - Pilot, Flying J and ONE9 stores on I-40 (no RV dump listed; read Nov 30, 2026): every store page is listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 2, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, TA and Petro stops with no RV dump listed (read Dec 2, 2026): TA Antioch #0117 (I-24 Exit 62) <https://www.ta-petro.com/location/tn/ta-antioch/>, TA Franklin #0544 (I-65 Exit 61) <https://www.ta-petro.com/location/tn/ta-franklin/>, TA Caryville #0255 (Pioneer, I-75 Exit 141) <https://www.ta-petro.com/location/tn/ta-caryville/>, TA Davy Crockett Travel Center #0201 (Greeneville, I-81 Exit 36) <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>; the I-40 stops are listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
 - Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
 - Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
