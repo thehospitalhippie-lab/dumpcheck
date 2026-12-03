@@ -634,14 +634,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also says this location has limited services. The only one it names is the Subway's hours (7 a.m. to 11 p.m.); it doesn't say the RV dump is affected. If you're nearly full, call the store first.",
+    "notes": "Love's page also lists RV-friendly parking, RV oil changes and RV motorhome mechanical and tire service.",
     "sources": [
       {
-        "title": "Love's: Store #490, Jasper, TN (amenities list)",
+        "title": "Love's: Store #490, Jasper, TN (amenities list, I-24 Exit 158, phone)",
         "url": "https://loves.com/locations/490"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "loves-loudon-861",
@@ -669,7 +669,7 @@
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "loves-mosheim-787",
@@ -921,7 +921,7 @@
         "url": "https://www.loves.com/locations/364"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "loves-dyersburg-641",
@@ -1021,7 +1021,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/niota/507-hwy-309"
       }
     ],
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "tsp-rock-island",
@@ -1666,5 +1666,41 @@
       }
     ],
     "last_checked": "2026-11-10"
+  },
+  {
+    "id": "hamilton-chester-frost",
+    "name": "Chester Frost Park campground dump stations",
+    "region": "east",
+    "area": "Chattanooga area",
+    "operator": "Hamilton County Parks",
+    "kind": "county-park",
+    "where": "Chester Frost Park campground, on Chickamauga Lake, Hixson",
+    "address": "7872 Causeway Road, Hixson, TN 37343",
+    "highway": "",
+    "phone": "423-209-6894",
+    "website": "https://parks.hamiltontn.gov/180/Campground-Information",
+    "status": "open",
+    "status_note": "Hamilton County says the campground is open year-round and its dump stations are for campers only.",
+    "season": "Campground open year-round",
+    "hours": "Dump hours not stated. The campground gate closes at 10 p.m., and the Ranger Station clerk is in 10 a.m. to 5 p.m. daily.",
+    "access": "Campers only. The county says the dump stations are for campers to use during their stay.",
+    "fee": "No separate dump fee posted.",
+    "water": "Not stated for the dump stations.",
+    "notes": "The county lists 228 campsites with no sewer hookups and says to see its campground map for where the dump stations are. Camping check-in is 2 to 5 p.m. The phone above is the Ranger Station.",
+    "sources": [
+      {
+        "title": "Hamilton County Parks: Campground Information, Chester Frost Park (dump stations available for campers only; year-round camping; 228 sites; no sewer hookups; address; Ranger Station phone)",
+        "url": "https://parks.hamiltontn.gov/180/Campground-Information"
+      },
+      {
+        "title": "Hamilton County Parks: Park Amenities (Chester Frost Park dump stations, available to campers only)",
+        "url": "https://parks.hamiltontn.gov/301/Park-Amenities"
+      },
+      {
+        "title": "Hamilton County Parks: Chester Frost Park FAQs (campground open all year; dump stations for campers during their stay; gate closes at 10 p.m.; Ranger Station hours; check-in times)",
+        "url": "https://parks.hamiltontn.gov/faq.aspx?TID=37"
+      }
+    ],
+    "last_checked": "2026-12-03"
   }
 ]

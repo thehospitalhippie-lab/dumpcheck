@@ -9,7 +9,7 @@ lede: A dump-station list you can trust when your black tank is full.
 
 ## Why this exists
 
-Most dump-station lists are crowd-sourced and rarely cleaned up, so they're full of stations that closed years ago. DumpCheck lists a station only when an **official source** confirms it: the National Park Service, the U.S. Army Corps of Engineers, a state agency or the business itself. Every station shows the date we checked it and a plain status: open, call first, closed for the season or closed.
+Most dump-station lists are crowd-sourced and rarely cleaned up, so they're full of stations that closed years ago. DumpCheck lists a station only when an **official source** confirms it: the National Park Service, the U.S. Army Corps of Engineers, a state agency, a city or county, or the business itself. Every station shows the date we checked it and a plain status: open, call first, closed for the season or closed.
 
 It starts with Tennessee and grows one verified station at a time.
 

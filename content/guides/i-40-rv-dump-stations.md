@@ -58,7 +58,7 @@ Between Exit 280 and Exit 432, the one truck stop on I-40 we've found with an RV
 - **Exit 364, Lenoir City:** Love's #480 doesn't list one either. Its page lists RV-friendly parking, but no RV dump.
 - **Exit 369, Knoxville (Watt Road):** Petro #0312 lists an RV dump. Its page says it sells fuel 24/7 but doesn't post store hours or a dump fee, so ask inside. At the same exit, TA #0269 doesn't list one, and Pilot #722 lists RV fuel lanes and RV parking, but no RV dump.
 - **Exit 374, Knoxville (Lovell Road):** Pilot #270 doesn't list one.
-- **Detour south on I-75:** Love's #861 in Loudon, at I-75 Exit 72, lists RV Dump Service and is open 24 hours. I-75 splits from I-40 just west of Knoxville.
+- **Detour south on I-75:** Love's #861 in Loudon, at I-75 Exit 72, lists RV Dump Service and is open 24 hours. I-75 splits from I-40 just west of Knoxville. Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit.
 - **Exit 398, Knoxville:** Pilot #219 doesn't list one.
 - **Exit 417, Dandridge:** ONE9 #226 doesn't list one.
 - **Detour north on I-81:** Pilot #412, at I-81 Exit 4 in White Pine, lists an RV dump station. Its page says store and fuel work is underway and some amenities are temporarily unavailable, without saying which, so call first. Pilot #4596, at the same exit, doesn't list one.
