@@ -641,7 +641,7 @@
         "url": "https://loves.com/locations/490"
       }
     ],
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "id": "loves-loudon-861",
@@ -921,7 +921,7 @@
         "url": "https://www.loves.com/locations/364"
       }
     ],
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "id": "loves-dyersburg-641",
@@ -1701,6 +1701,42 @@
         "url": "https://parks.hamiltontn.gov/faq.aspx?TID=37"
       }
     ],
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
+  },
+  {
+    "id": "eastridge-camp-jordan",
+    "name": "Camp Jordan Park RV campground dump station",
+    "region": "east",
+    "area": "Chattanooga area",
+    "operator": "City of East Ridge Parks and Recreation",
+    "kind": "city-park",
+    "where": "RV campground at Camp Jordan Park, East Ridge",
+    "address": "323 Camp Jordan Parkway, East Ridge, TN 37412",
+    "highway": "",
+    "phone": "423-490-0078",
+    "website": "https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39",
+    "status": "check",
+    "status_note": "The City of East Ridge's booking site says the RV campground has a sewer dump station, but it doesn't post a season, dump hours or who can use it. Call first.",
+    "season": "Not stated by the city",
+    "hours": "",
+    "access": "The city doesn't say whether you can use it if you aren't camping there.",
+    "fee": "Not stated by the city.",
+    "water": "Not stated for the dump station. The city says its RV spaces have water and 30-amp power (one spot has power only).",
+    "notes": "The city rents RV spaces at Camp Jordan through its online booking site, and the campground's picnic pavilion has restrooms with showers. The phone above is the Parks and Recreation office at Camp Jordan Arena.",
+    "sources": [
+      {
+        "title": "City of East Ridge Parks and Recreation (booking site): RV Camping Lot, Camp Jordan Park (sewer dump station on site; water and 30-amp hookups; pavilion restrooms and showers; address)",
+        "url": "https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39"
+      },
+      {
+        "title": "City of East Ridge Parks and Recreation (booking site): RV Spot #47 (sewer dump station on site; power-only spot; run by the City of East Ridge Parks and Recreation Department)",
+        "url": "https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=152"
+      },
+      {
+        "title": "City of East Ridge: City Directory (Parks and Recreation office at Camp Jordan Arena, 323 Camp Jordan Parkway; office phone)",
+        "url": "https://www.eastridgetn.gov/city_directory.html"
+      }
+    ],
+    "last_checked": "2026-12-04"
   }
 ]

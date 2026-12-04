@@ -19,7 +19,7 @@ order: 4
 
 {{ stations('loves-white-house-629', 'loves-mt-juliet-793') }}
 
-Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump.
+Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump. The first truck-stop dump we've found that way is Love's in Jasper (Exit 158), near Chattanooga; our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}) has the stops in between.
 
 {{ station('loves-columbia-346') }}
 
@@ -58,6 +58,7 @@ More state parks near Nashville and private RV parks are next on our list. We'll
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1, 2026): <https://www.loves.com/locations/314>
+- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; read Dec 4, 2026): <https://loves.com/locations/490>
 - Tennessee State Parks, *Cedars of Lebanon Camping*: <https://tnstateparks.com/parks/cedars-of-lebanon/camping>
 - Tennessee State Parks, *Cedars of Lebanon State Park* (address and park office phone): <https://tnstateparks.com/parks/cedars-of-lebanon>
 - Tennessee State Parks, *Montgomery Bell Camping* (renovation closure; no dump station listed): <https://tnstateparks.com/parks/montgomery-bell/camping>

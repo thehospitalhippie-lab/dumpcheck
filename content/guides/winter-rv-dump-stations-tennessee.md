@@ -7,17 +7,17 @@ nav: Winter
 eyebrow: Tennessee · November to March
 lede: 20 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
 summary: 20 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-12-03
+updated: 2026-12-04
 order: 0
 ---
 
 <div class="answer" markdown="1">
-**Open all winter:** 20 stations. Thirteen are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81, plus I-155, I-240 and I-840, and one is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which sells fuel 24/7. The other six say they're open year-round: Cades Cove Campground in the Smokies, Bandy Creek and Station Camp campgrounds in Big South Fork, Hamilton County's Chester Frost Park near Chattanooga (its dumps are for campers only), and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 30 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
+**Open all winter:** 20 stations. Thirteen are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81, plus I-155, I-240 and I-840, and one is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which sells fuel 24/7. The other six say they're open year-round: Cades Cove Campground in the Smokies, Bandy Creek and Station Camp campgrounds in Big South Fork, Hamilton County's Chester Frost Park near Chattanooga (its dumps are for campers only), and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 31 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
 </div>
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. The Tennessee State Parks camping pages didn't load for us on Nov 29, Standing Stone's, Rock Island's and Old Stone Fort's still didn't on Dec 1, Standing Stone's didn't on Dec 2, and Standing Stone's and Rock Island's didn't on Dec 3, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 4, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
 
 ## Open all winter
 
@@ -68,7 +68,7 @@ At David Crockett and Edgar Evins, some campsites stay open year-round, but the 
 
 These stations' official pages confirm a dump station but give no season, so we can't tell you whether they're open this winter. Each name links to its card, with a phone number and the date we checked.
 
-- **East Tennessee:** the [Sugarlands station]({{ url('/tennessee/') }}#grsm-sugarlands) across from the Smokies' Sugarlands Visitor Center, and [Harrison Bay]({{ url('/tennessee/') }}#tsp-harrison-bay), [Indian Mountain]({{ url('/tennessee/') }}#tsp-indian-mountain) and [Warriors' Path]({{ url('/tennessee/') }}#tsp-warriors-path) state parks.
+- **East Tennessee:** the [Sugarlands station]({{ url('/tennessee/') }}#grsm-sugarlands) across from the Smokies' Sugarlands Visitor Center, the City of East Ridge's [Camp Jordan Park]({{ url('/tennessee/') }}#eastridge-camp-jordan) near Chattanooga, and [Harrison Bay]({{ url('/tennessee/') }}#tsp-harrison-bay), [Indian Mountain]({{ url('/tennessee/') }}#tsp-indian-mountain) and [Warriors' Path]({{ url('/tennessee/') }}#tsp-warriors-path) state parks.
 - **Middle Tennessee, state parks:** [Cedars of Lebanon]({{ url('/tennessee/') }}#tsp-cedars-of-lebanon) and Tims Ford ([Main]({{ url('/tennessee/') }}#tsp-tims-ford-main) and [Fairview]({{ url('/tennessee/') }}#tsp-tims-ford-fairview) campgrounds).
 - **Middle Tennessee, Corps of Engineers lakes:** [Lock A]({{ url('/tennessee/') }}#usace-lock-a) on Cheatham Lake, [Salt Lick Creek]({{ url('/tennessee/') }}#usace-salt-lick-creek) on Cordell Hull Lake, [Long Branch]({{ url('/tennessee/') }}#usace-long-branch) and [Floating Mill]({{ url('/tennessee/') }}#usace-floating-mill) on Center Hill Lake, [Lillydale]({{ url('/tennessee/') }}#usace-lillydale), [Obey River]({{ url('/tennessee/') }}#usace-obey-river) and [Willow Grove]({{ url('/tennessee/') }}#usace-willow-grove) on Dale Hollow Lake (gates closed 10 p.m. to 6 a.m.), and [Bumpus Mills]({{ url('/tennessee/') }}#usace-bumpus-mills) on Lake Barkley. More in our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
 - **West Tennessee:** [Reelfoot Lake]({{ url('/tennessee/') }}#tsp-reelfoot-lake-south) (South Campground), [Meeman-Shelby Forest]({{ url('/tennessee/') }}#tsp-meeman-shelby), [T.O. Fuller]({{ url('/tennessee/') }}#tsp-t-o-fuller), [Chickasaw]({{ url('/tennessee/') }}#tsp-chickasaw), [Paris Landing]({{ url('/tennessee/') }}#tsp-paris-landing) and [Fort Pillow]({{ url('/tennessee/') }}#tsp-fort-pillow) state parks.
@@ -82,7 +82,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - **Call ahead in a cold snap.** "Open year-round" doesn't promise the water is on in a hard freeze. None of the official pages we read says what happens to a station's water in freezing weather.
 - **Ask about the fee.** Love's and Petro don't post dump prices online, so ask at the register. The Park Service lists no dump fee at Cades Cove or Big South Fork, and Hamilton County posts no separate dump fee at Chester Frost Park.
 - **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do, and our [I-40]({{ url('/guides/i-40-rv-dump-stations/') }}) and [I-75]({{ url('/guides/i-75-rv-dump-stations/') }}) guides go exit by exit.
-- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
+- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## Sources
@@ -97,11 +97,13 @@ These stations' official pages confirm a dump station but give no season, so we 
 - National Park Service, *Bandy Creek Campground*, Big South Fork (dump station near the registration kiosk; open year-round on the reservation system; park phone; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm>
 - Recreation.gov, *Bandy Creek* (Highway 297 grade warning; read Dec 2, 2026): <https://www.recreation.gov/camping/campgrounds/232506>
 - National Park Service, *Station Camp Campground*, Big South Fork (dump station; open year-round; campers with or without horses; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm>
-- Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; read twice Dec 3, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
+- Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; read twice Dec 3 and again Dec 4, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
 - Hamilton County Parks, Chester Frost Park FAQs (campground open all year; gate closes at 10 p.m.; read Dec 3, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
+- City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; no season posted; read twice Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
+- City of East Ridge, *City Directory* (Parks and Recreation office phone; read Dec 4, 2026): <https://www.eastridgetn.gov/city_directory.html>
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
-- Love's, store #490 (Jasper; read Dec 3, 2026): <https://loves.com/locations/490>
-- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 3, 2026): <https://www.loves.com/locations/364>
+- Love's, store #490 (Jasper; read Dec 4, 2026): <https://loves.com/locations/490>
+- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon; read Dec 3, 2026): <https://www.loves.com/locations/861>
 - Love's, store #787 (Mosheim; read Nov 29, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>

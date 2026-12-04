@@ -5,8 +5,8 @@ path: /guides/i-75-rv-dump-stations/
 kind: guide
 eyebrow: Tennessee · I-75
 lede: Three truck stops on I-75 in Tennessee list an RV dump: 24-hour Love's stops at Charleston and Loudon, and the Petro at Knoxville's Watt Road exit. North of Knoxville, none of the truck stops we checked has one, so dump before you head for Kentucky.
-summary: Three truck stops with a dump (two 24-hour Love's and a Petro), two campgrounds near Chattanooga, and the stretch north of Knoxville with none.
-updated: 2026-12-03
+summary: Three truck stops with a dump (two 24-hour Love's and a Petro), three campgrounds near Chattanooga, and the stretch north of Knoxville with none.
+updated: 2026-12-04
 order: 2
 ---
 
@@ -18,14 +18,14 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 
 ## Chattanooga to Knoxville
 
-- **Chattanooga:** we haven't found a truck stop on I-75 in the city that lists an RV dump. The closest dump stations are at two campgrounds: Harrison Bay State Park in Harrison, northeast of town (call first; checked Nov 10), and Hamilton County's Chester Frost Park in Hixson, on Chickamauga Lake, where the county says the dump stations are for campers only.
+- **Chattanooga:** we haven't found a truck stop on I-75 in the city that lists an RV dump. The closest dump stations are at three campgrounds: the City of East Ridge's Camp Jordan Park (call first), Harrison Bay State Park in Harrison, northeast of town (call first; checked Nov 10), and Hamilton County's Chester Frost Park in Hixson, on Chickamauga Lake, where the county says the dump stations are for campers only. Our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}) has more.
 - **Detour west on I-24:** Love's #490, at I-24 Exit 158 in Jasper, lists RV Dump Service and is open 24 hours.
 - **Exit 20, McDonald (near Cleveland):** Pilot #481 doesn't list an RV dump.
 - **Exit 33, Charleston:** Love's #364 lists RV Dump Service and is open 24 hours.
 - **Exit 56, Niota:** Pilot #4598's page shows only its first eight amenities, and an RV dump isn't one of them. We couldn't find its full list on any other Pilot page, so ask inside before you count on it.
 - **Exit 72, Loudon:** Love's #861 lists RV Dump Service and is open 24 hours. Its page lists RV hookups too.
 
-{{ stations('tsp-harrison-bay', 'hamilton-chester-frost', 'loves-jasper-490', 'loves-charleston-364', 'loves-loudon-861') }}
+{{ stations('eastridge-camp-jordan', 'tsp-harrison-bay', 'hamilton-chester-frost', 'loves-jasper-490', 'loves-charleston-364', 'loves-loudon-861') }}
 
 ## Knoxville, where I-75 shares I-40
 
@@ -52,14 +52,14 @@ None of the truck stops we checked on this stretch lists an RV dump, so dump at 
 ## Before you pull off
 
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
-- **Ask about the fee.** Love's and Petro don't post dump prices online, so ask inside before you pull up. Chester Frost Park posts no separate dump fee, but you have to be camping there.
-- **Driving in winter?** The Love's stops are open 24 hours, all year, the Petro sells fuel 24/7, and Hamilton County says Chester Frost Park's campground is open year-round. Harrison Bay and Indian Mountain don't post campground dates, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Ask about the fee.** Love's and Petro don't post dump prices online, so ask inside before you pull up. Chester Frost Park posts no separate dump fee, but you have to be camping there. East Ridge doesn't post one for Camp Jordan.
+- **Driving in winter?** The Love's stops are open 24 hours, all year, the Petro sells fuel 24/7, and Hamilton County says Chester Frost Park's campground is open year-round. Camp Jordan, Harrison Bay and Indian Mountain don't post dates, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted exit.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## How we checked
 
-We read each truck stop's own page on the Love's, Pilot Company and TravelCenters of America (TA and Petro) websites on Dec 3, 2026. Love's calls the amenity "RV Dump Service," Pilot "RV Dump Station" and Petro "RV Dump." Pilot's store pages show only the first eight amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Each page names three nearby stores, and following those lists from McDonald to the Kentucky line turned up six Pilot, Flying J and ONE9 stores on I-75 in Tennessee. We read the full lists for five of them, and the ones for Pioneer and Heiskell twice. Pilot #4598 at Niota wasn't on any neighbor's list we read, so we saw only the eight amenities its own page shows. On Dec 2 we read all 11 Tennessee pages on TA and Petro's website; on I-75, only the Petro at Watt Road lists an RV dump, and we re-read it and the TA pages at Watt Road and Pioneer on Dec 3. We read Hamilton County's Chester Frost Park pages twice on Dec 3. The state park notes come from our last reads of each park's page, on Nov 9 and 10, because the Tennessee State Parks website didn't load for us on Dec 3. The exit numbers for Caryville and Jellico come from Campbell County's visitor page.
+We read each truck stop's own page on the Love's, Pilot Company and TravelCenters of America (TA and Petro) websites on Dec 3, 2026. Love's calls the amenity "RV Dump Service," Pilot "RV Dump Station" and Petro "RV Dump." Pilot's store pages show only the first eight amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Each page names three nearby stores, and following those lists from McDonald to the Kentucky line turned up six Pilot, Flying J and ONE9 stores on I-75 in Tennessee. We read the full lists for five of them, and the ones for Pioneer and Heiskell twice. Pilot #4598 at Niota wasn't on any neighbor's list we read, so we saw only the eight amenities its own page shows. On Dec 2 we read all 11 Tennessee pages on TA and Petro's website; on I-75, only the Petro at Watt Road lists an RV dump, and we re-read it and the TA pages at Watt Road and Pioneer on Dec 3. We read Hamilton County's Chester Frost Park pages twice on Dec 3. On Dec 4 we added the City of East Ridge's Camp Jordan Park, from the city's parks booking pages (the RV Camping Lot page read twice) and its city directory. The state park notes come from our last reads of each park's page, on Nov 9 and 10, because the Tennessee State Parks website didn't load for us on Dec 3. The exit numbers for Caryville and Jellico come from Campbell County's visitor page.
 
 ## Sources
 
@@ -80,6 +80,8 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; address; Ranger Station phone; read twice Dec 3, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
 - Hamilton County Parks, *Park Amenities* (Chester Frost Park dump stations, available to campers only; read Dec 3, 2026): <https://parks.hamiltontn.gov/301/Park-Amenities>
 - Hamilton County Parks, Chester Frost Park FAQs (campground open all year; dump stations for campers during their stay; gate closes at 10 p.m.; read Dec 3, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
+- City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; read twice Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
+- City of East Ridge, *City Directory* (Parks and Recreation office phone; read Dec 4, 2026): <https://www.eastridgetn.gov/city_directory.html>
 - Tennessee State Parks, *Harrison Bay Camping* (one central dump station in the Main Campground; read Nov 10, 2026): <https://tnstateparks.com/parks/harrison-bay/camping>
 - Tennessee State Parks, *Indian Mountain Camping* (dump station in the Main Campground; read Nov 10, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/indian-mountain>
 - Tennessee State Parks, *Cove Lake State Park* (renovated campground opening in 2027; read Nov 9, 2026): <https://tnstateparks.com/parks/cove-lake>
