@@ -709,7 +709,7 @@
     "where": "I-40 Exit 87 (US 70), Jackson",
     "address": "2050 Highway 70 E, Jackson, TN 38305",
     "highway": "I-40 Exit 87",
-    "phone": "",
+    "phone": "731-422-0901",
     "website": "https://www.loves.com/locations/244",
     "status": "open",
     "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
@@ -718,14 +718,14 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page doesn't show a phone number for this store.",
+    "notes": "Love's page also lists RV-friendly parking and RV motorhome mechanical and tire service.",
     "sources": [
       {
-        "title": "Love's: Store #244, Jackson, TN (amenities list)",
+        "title": "Love's: Store #244, Jackson, TN (amenities list, I-40 Exit 87, phone)",
         "url": "https://www.loves.com/locations/244"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-05"
   },
   {
     "id": "loves-holladay-791",
@@ -753,7 +753,7 @@
         "url": "https://www.loves.com/locations/791"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-05"
   },
   {
     "id": "loves-baxter-330",
@@ -837,7 +837,7 @@
         "url": "https://www.loves.com/locations/344"
       }
     ],
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-05"
   },
   {
     "id": "loves-mt-juliet-793",
@@ -949,7 +949,7 @@
         "url": "https://www.loves.com/locations/641"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-05"
   },
   {
     "id": "pilot-white-pine-412",

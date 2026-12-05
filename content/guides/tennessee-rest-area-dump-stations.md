@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-04
+updated: 2026-12-05
 order: 1
 ---
 
@@ -36,7 +36,7 @@ On I-75, our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit
 
 ### I-155, I-240 and I-840
 
-These three are on I-155 at Dyersburg, I-240 in Memphis and I-840 at Mt. Juliet, east of Nashville.
+These three are on I-155 at Dyersburg, I-240 in Memphis and I-840 at Mt. Juliet, east of Nashville. Our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}) has the West Tennessee stops.
 
 {{ stations('loves-dyersburg-641', 'loves-memphis-344', 'loves-mt-juliet-793') }}
 
@@ -61,24 +61,24 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - **Ask about the fee first.** Love's and Petro don't post dump prices online, so ask at the register before you pull up.
 - **Call ahead if you're nearly full.** A truck-stop dump station can be closed for repairs, and a quick call saves a wasted exit.
 - **Traveling in winter?** See [which Tennessee dump stations stay open November through March]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
-- **Have a backup.** Campgrounds with dump stations are another option. See our [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}), [Corps lakes]({{ url('/guides/corps-lake-dump-stations/') }}), [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}) and [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}) guides.
+- **Have a backup.** Campgrounds with dump stations are another option. See our [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}), [Corps lakes]({{ url('/guides/corps-lake-dump-stations/') }}), [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}) and [Memphis]({{ url('/guides/memphis-rv-dump-stations/') }}) guides.
 
 ## Sources
 
 <div class="sources" markdown="1">
-- Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; read Dec 5, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
 - Love's, store #629 (White House): <https://www.loves.com/locations/629>
 - Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
 - Love's, store #490 (Jasper, I-24 Exit 158; read Dec 4, 2026): <https://loves.com/locations/490>
 - Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
 - Love's, store #787 (Mosheim): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
-- Love's, store #244 (Jackson): <https://www.loves.com/locations/244>
-- Love's, store #791 (Holladay): <https://www.loves.com/locations/791>
+- Love's, store #244 (Jackson, I-40 Exit 87; read Dec 5, 2026): <https://www.loves.com/locations/244>
+- Love's, store #791 (Holladay, I-40 Exit 126; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
 - Love's, store #796 (Newport): <https://www.loves.com/locations/796>
-- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 1, 2026): <https://www.loves.com/locations/641>
-- Love's, store #344 (Memphis, I-240 Exit 21; read Nov 30, 2026): <https://www.loves.com/locations/344>
+- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, 2026): <https://www.loves.com/locations/641>
+- Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; read Dec 1, 2026): <https://www.loves.com/locations/793>
 - Love's, store #369 (Dickson; no RV dump listed; read Nov 30, 2026): <https://loves.com/locations/369>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; no RV dump listed; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>

@@ -1,0 +1,133 @@
+---
+title: RV dump stations near Memphis and in West Tennessee
+description: Verified RV dump stations in and around Memphis and across West Tennessee. Love's Travel Stops in Memphis (I-240 Exit 21), Jackson (I-40 Exit 87), Holladay (I-40 Exit 126) and Dyersburg (I-155 Exit 13) list RV dump service and are open 24 hours. T.O. Fuller and Meeman-Shelby Forest state parks near Memphis, and five more West Tennessee state parks, have dump stations too, but call first.
+path: /guides/memphis-rv-dump-stations/
+kind: guide
+nav: Memphis
+eyebrow: Memphis and West Tennessee
+lede: Four 24-hour Love's stops and seven state park campgrounds, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240.
+summary: Love's in Memphis, Jackson, Holladay and Dyersburg around the clock, plus T.O. Fuller, Meeman-Shelby and five more state parks.
+updated: 2026-12-05
+order: 5
+---
+
+<div class="answer" markdown="1">
+**Quick answer:** In Memphis, the dump we've verified that's open around the clock is **Love's #344** on I-240 at Exit 21 (Lamar Avenue). It lists RV Dump Service and is open 24 hours. Two state parks near the city have campground dump stations: **T.O. Fuller** in southwest Memphis and **Meeman-Shelby Forest**, north of town near Millington. Neither posts campground dates or says whether you can dump if you aren't camping there, so call first. Farther out, Love's stops in **Jackson** (I-40 Exit 87), **Holladay** (I-40 Exit 126) and **Dyersburg** (I-155 Exit 13) list RV Dump Service and are open 24 hours too.
+</div>
+
+## Open around the clock: four Love's stops
+
+We read all four store pages on Dec 5, 2026. Each one lists RV Dump Service, says the store is open 24 hours and posts no notice about limited services.
+
+- **Memphis, I-240 Exit 21 (Lamar Avenue, Highway 78):** Love's #344. It's on I-240, not I-40, so check your route. Its page also lists RV motorhome mechanical and tire service.
+- **Jackson, I-40 Exit 87 (Highway 70):** Love's #244. Its page also lists RV-friendly parking and RV motorhome mechanical and tire service.
+- **Holladay, I-40 Exit 126 (Highway 641):** Love's #791, near the Tennessee River. Its page also lists RV hookups and RV oil changes.
+- **Dyersburg, I-155 Exit 13 (Highway 78):** Love's #641, in northwest Tennessee. Its page also lists RV hookups.
+
+Love's doesn't post dump prices online, so ask inside before you pull up to the dump.
+
+{{ stations('loves-memphis-344', 'loves-jackson-244', 'loves-holladay-791', 'loves-dyersburg-641') }}
+
+## State parks near Memphis: call first
+
+The Tennessee State Parks website didn't load for us on Dec 5, so these notes come from our last reads of each park's camping page, on Nov 8. Call the park office before you drive out.
+
+### T.O. Fuller State Park, southwest Memphis
+
+The park says its dump station is near the campground entrance, and some campsites fit RVs up to 85 feet. It doesn't post campground dates or say whether you can dump if you aren't camping there. When we read the page, it said I-55 bridge work had closed Exit 7 (Third Street/Highway 61). It said to use Exit 8 (New Horn Lake Road) for Mitchell Road or Exit 9 (Mallory Avenue) for Plant Road.
+
+{{ station('tsp-t-o-fuller') }}
+
+### Meeman-Shelby Forest State Park, near Millington
+
+North of the city, Meeman-Shelby Forest's dump station serves the campsites that don't have sewer hookups, the park says. On Nov 8, its camping page said the one-way road past the campground was closed because of erosion. That notice didn't mention the dump station. On Dec 5, the park's reservation site said all 49 campsites have RV hookups; it doesn't mention the dump.
+
+{{ station('tsp-meeman-shelby') }}
+
+## Around Jackson
+
+Love's #244 at I-40 Exit 87 is the 24-hour choice. Next door at Exit 85, Pilot #366 doesn't list an RV dump, and neither does TA #0245 at Denmark (Exit 68). Two state parks nearby have campground dump stations, but call first (checked Nov 8):
+
+- **Chickasaw State Park, near Henderson, south of Jackson:** the dump station is in the Main Campground. Its sites have water and sewer hookups, and some fit rigs up to 94 feet. The park's tent and wrangler (horse) campgrounds are closed for renovations; the notice doesn't mention the Main Campground.
+- **Natchez Trace State Park, Wildersville, off I-40 on Highway 114:** Cub Lake Campground 1 has a dump station. It's open seasonally, the park doesn't post its dates, and it has a strict 25-foot RV limit. The park's other two dump stations, at Cub Lake Campground 2 and the Wrangler Campground, are in campgrounds closed for renovations.
+
+{{ stations('tsp-chickasaw', 'tsp-natchez-trace-cub-lake') }}
+
+## Northwest Tennessee: Dyersburg, Fort Pillow and Reelfoot Lake
+
+Love's #641 in Dyersburg (I-155 Exit 13) is open 24 hours. Two state parks in the northwest have campground dump stations, but call first:
+
+- **Fort Pillow State Historic Park, near Henning:** the dump station and a dumpster are at the campground entrance, and some RV sites fit rigs up to 60 feet. The park office is open Monday to Friday, 8 a.m. to 4:30 p.m. (checked Nov 10).
+- **Reelfoot Lake State Park, near Tiptonville:** there's a dump station at the entrance to the South Campground and another near the Airpark North Campground (checked Nov 7).
+
+{{ stations('tsp-fort-pillow', 'tsp-reelfoot-lake-south') }}
+
+## Kentucky Lake: Paris Landing
+
+Paris Landing State Park, on Kentucky Lake near Buchanan, has a dump station in its Main Campground. The park says RV sites fit rigs up to 38 feet, and one of the campground's two bathhouses may close for the season (checked Nov 8). Call first. Of the four 24-hour Love's stops above, the closest is Holladay, at I-40 Exit 126.
+
+{{ station('tsp-paris-landing') }}
+
+## Coming in on I-40 from Nashville
+
+West of Nashville, the first truck-stop dump we've found on I-40 is Love's at Holladay (Exit 126), and the last one before Memphis is Love's at Jackson (Exit 87). In Memphis, the Love's is on I-240.
+
+- **Exit 126, Holladay:** Love's #791 lists RV Dump Service and is open 24 hours. The ONE9 at the same exit (#1366) doesn't list one.
+- **Highway 114, Natchez Trace State Park:** Cub Lake Campground 1 has a dump station, but it's seasonal and the park posts no dates, so call first.
+- **Exit 87, Jackson:** Love's #244 lists RV Dump Service and is open 24 hours.
+- **Exit 85, Jackson:** Pilot #366 doesn't list an RV dump.
+- **Exit 68, Denmark:** TA #0245 doesn't list one.
+- **Exit 42, Mason:** Pilot #1490 doesn't list one.
+- **Memphis:** Love's #344 is at I-240 Exit 21 (Lamar Avenue), not on I-40.
+
+Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit across the state, and our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has the dumps around Nashville.
+
+## Not open right now, or no dump
+
+- **Pickwick Landing State Park:** the camping page lists a dump station in the Main Campground, but the park said that campground was still closed after weather damage, with renovations coming, and posted no reopening date. The Bruton Branch Campground was open, but the park doesn't list a dump station there (checked Nov 10).
+- **Nathan Bedford Forrest State Park:** the dump station is at the Happy Hollow Campground, which is closed for structural renovations. The park expected to reopen it in early 2027 (checked Nov 10).
+- **Big Hill Pond State Park:** the camping page says the campground has no dump station, and the campground is closed for renovations (checked Nov 10).
+
+We'll add Pickwick Landing's and Nathan Bedford Forrest's dump stations when the parks say those campgrounds have reopened. Private RV parks in and around Memphis are on our list too. We'll add each one once the park's own page confirms its dump station and who can use it.
+
+## Before you go
+
+- **Rest areas won't help.** The Tennessee Department of Transportation says none of its Welcome Centers or rest areas has a dump station. That includes the two Welcome Centers in Memphis, on I-40 at Riverside Drive and on I-55 northbound near the Mississippi line. TDOT also limits parking there to two hours, with no overnight parking. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
+- **Ask about the fee.** Love's doesn't post dump prices online, and Tennessee State Parks didn't post a dump fee for any of these parks when we last read their pages.
+- **Traveling in winter?** The four Love's stops are open 24 hours, all year. The West Tennessee state parks didn't post winter dates for their dumps when we last read their pages, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
+- **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}). For every park we list across the state, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}).
+
+## How we checked
+
+We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on Dec 5, 2026. Jackson's page now shows the store's phone number, so we read it twice. Pilot's store pages show only their first eight amenities, so for Pilot stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page, read Dec 5: Jackson's page for Mason and the Holladay ONE9, and the Holladay ONE9's page for Jackson. Pilot's store in West Memphis, Ark. (#429), names two Flying J stores outside Tennessee and Pilot #1490 at Mason as its nearby locations, so Pilot's lists turned up no Pilot, Flying J or ONE9 in Memphis itself. TA's Denmark page, read Dec 5, lists no RV dump, and TA and Petro's list of 11 Tennessee locations (read Dec 4) has none in Memphis. Of the 16 Tennessee Love's stores we've found, #344 is the only one in Memphis.
+
+The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27, so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
+
+## Sources
+
+<div class="sources" markdown="1">
+- Love's, store #344 (Memphis, I-240 Exit 21; RV Dump Service; open 24 hours; read Dec 5, 2026): <https://www.loves.com/locations/344>
+- Love's, store #244 (Jackson, I-40 Exit 87; RV Dump Service; open 24 hours; phone; read twice Dec 5, 2026): <https://www.loves.com/locations/244>
+- Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; open 24 hours; read Dec 5, 2026): <https://www.loves.com/locations/791>
+- Love's, store #641 (Dyersburg, I-155 Exit 13; RV Dump Service; open 24 hours; read Dec 5, 2026): <https://www.loves.com/locations/641>
+- Pilot Company store pages, read Dec 5, 2026. Each page's Nearby Locations section lists the full services of three other stores:
+    - Pilot #366, Jackson, I-40 Exit 85 (lists #1366 Holladay, #1490 Mason and #53 Hurricane Mills, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/jackson/30-sand-pebble-dr>
+    - ONE9 #1366, Holladay, I-40 Exit 126 (lists #366 Jackson, #53 Hurricane Mills and #409 Dickson, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/holladay/15060-us-641-s>
+    - Pilot #429, West Memphis, Arkansas, I-40 Exit 280/I-55 Exit 4 (lists two Flying J stores outside Tennessee and #1490 Mason, which has no RV dump station): <https://pilotcompany.com/locations/us/ar/west-memphis/1100-martin-luther-king-jr-dr>
+- TravelCenters of America, *TA Denmark #0245* (I-40 Exit 68; no RV dump listed; read Dec 5, 2026): <https://ta-petro.com/location/tn/ta-denmark>
+- TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/>
+- Tennessee State Parks, *T.O. Fuller Camping* (dump station near the campground entrance; I-55 detour; read Nov 8, 2026): <https://tnstateparks.com/parks/t-o-fuller/camping>
+- Tennessee State Parks, *Meeman-Shelby Camping* (dump station; road closed due to erosion; read Nov 8, 2026): <https://tnstateparks.com/parks/meeman-shelby/camping>
+- Tennessee State Parks reservations, *Meeman-Shelby Forest* campsites (49 campsites with RV hookups; read Dec 5, 2026): <https://reserve.tnstateparks.com/meeman-shelby-forest/campsites>
+- Tennessee State Parks, *Chickasaw Camping* (dump station in the Main Campground; renovation closures; read Nov 8, 2026): <https://tnstateparks.com/parks/chickasaw/camping>
+- Tennessee State Parks, *Natchez Trace Camping* (dump stations; Cub Lake Campground 1 open seasonally; renovation closures; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
+- Tennessee State Parks, *Fort Pillow Camping* (dump station at the campground entrance; read Nov 10, 2026): <https://tnstateparks.com/parks/fort-pillow/camping>
+- Tennessee State Parks, *Fort Pillow State Historic Park* (park office hours; read Nov 10, 2026): <https://tnstateparks.com/parks/fort-pillow>
+- Tennessee State Parks, *Reelfoot Lake Camping* (dump stations at the South Campground and near Airpark North; read Nov 7, 2026): <https://tnstateparks.com/parks/campground/reelfoot-lake>
+- Tennessee State Parks, *Paris Landing Camping* (dump station in the Main Campground; read Nov 8, 2026): <https://tnstateparks.com/parks/paris-landing/camping>
+- Tennessee State Parks, *Pickwick Landing Camping* (Main Campground closed after weather damage; read Nov 10, 2026, at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/pickwick-landing>
+- Tennessee State Parks, *Nathan Bedford Forrest Camping* (Happy Hollow Campground closed for renovations; read Nov 10, 2026): <https://tnstateparks.com/parks/nathan-bedford-forrest/camping>
+- Tennessee State Parks, *Big Hill Pond Camping* (no dump station; campground closed for renovations; read Nov 10, 2026): <https://tnstateparks.com/parks/big-hill-pond/camping>
+- Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; Memphis Welcome Centers; two-hour limit; read Dec 5, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+</div>

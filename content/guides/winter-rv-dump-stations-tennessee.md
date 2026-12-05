@@ -7,7 +7,7 @@ nav: Winter
 eyebrow: Tennessee · November to March
 lede: 20 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
 summary: 20 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-12-04
+updated: 2026-12-05
 order: 0
 ---
 
@@ -17,7 +17,7 @@ order: 0
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 4, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 5, so the state park notes below come from our last reads of each park's page, and each one gives that date. Corps of Engineers campground pages were last read on Nov 28.
 
 ## Open all winter
 
@@ -43,7 +43,7 @@ When we last read their camping pages, on Nov 9, Rock Island said its Main Campg
 
 ### West Tennessee
 
-Four Love's stores list RV Dump Service and are open 24 hours: Memphis (I-240 Exit 21), Dyersburg (I-155 Exit 13), Jackson (I-40 Exit 87) and Holladay (I-40 Exit 126). They're the only West Tennessee stations we can confirm for winter. The West Tennessee state parks we list don't post winter dates for their dumps.
+Four Love's stores list RV Dump Service and are open 24 hours: Memphis (I-240 Exit 21), Dyersburg (I-155 Exit 13), Jackson (I-40 Exit 87) and Holladay (I-40 Exit 126). They're the only West Tennessee stations we can confirm for winter. The West Tennessee state parks we list don't post winter dates for their dumps. Our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}) has all of them.
 
 {{ stations('loves-memphis-344', 'loves-dyersburg-641', 'loves-jackson-244', 'loves-holladay-791') }}
 
@@ -82,7 +82,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - **Call ahead in a cold snap.** "Open year-round" doesn't promise the water is on in a hard freeze. None of the official pages we read says what happens to a station's water in freezing weather.
 - **Ask about the fee.** Love's and Petro don't post dump prices online, so ask at the register. The Park Service lists no dump fee at Cades Cove or Big South Fork, and Hamilton County posts no separate dump fee at Chester Frost Park.
 - **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do, and our [I-40]({{ url('/guides/i-40-rv-dump-stations/') }}) and [I-75]({{ url('/guides/i-75-rv-dump-stations/') }}) guides go exit by exit.
-- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
+- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}), [Memphis]({{ url('/guides/memphis-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## Sources
@@ -111,10 +111,10 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
 - Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
-- Love's, store #244 (Jackson; read Nov 29, 2026): <https://www.loves.com/locations/244>
-- Love's, store #791 (Holladay; read Nov 29, 2026): <https://www.loves.com/locations/791>
-- Love's, store #344 (Memphis; read Nov 30, 2026): <https://www.loves.com/locations/344>
-- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 1, 2026): <https://www.loves.com/locations/641>
+- Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
+- Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
+- Love's, store #344 (Memphis; read Dec 5, 2026): <https://www.loves.com/locations/344>
+- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, 2026): <https://www.loves.com/locations/641>
 - Pilot Company, Pilot Travel Center #412 (White Pine; open 24 hours; store work notice; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, ONE9 Travel Center #226 (Dandridge; its Nearby Locations list gives #412's services, including RV Dump Station; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/dandridge/505-patriot-dr>
 - Pilot Company, Pilot Travel Center #4596 (White Pine; its Nearby Locations list gives #412's services, including RV Dump Station; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>

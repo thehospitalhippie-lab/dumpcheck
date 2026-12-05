@@ -35,6 +35,8 @@ Most of these parks' pages mention the dump station and little else. Few post ca
 
 ## West Tennessee: call first
 
+Our [Memphis and West Tennessee guide]({{ url('/guides/memphis-rv-dump-stations/') }}) pairs these parks with the 24-hour Love's stops nearby.
+
 {{ stations('tsp-reelfoot-lake-south', 'tsp-meeman-shelby', 'tsp-t-o-fuller', 'tsp-chickasaw', 'tsp-natchez-trace-cub-lake', 'tsp-paris-landing', 'tsp-fort-pillow') }}
 
 ## Closed for renovations or repairs

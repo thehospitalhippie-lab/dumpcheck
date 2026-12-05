@@ -23,7 +23,7 @@ Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service a
 
 {{ station('loves-columbia-346') }}
 
-Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit.
+Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit. Heading on to Memphis? See our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}).
 
 ## State park: Cedars of Lebanon
 
