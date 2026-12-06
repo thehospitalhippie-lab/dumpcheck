@@ -19,7 +19,7 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 ## Chattanooga to Knoxville
 
 - **Chattanooga:** we haven't found a truck stop on I-75 in the city that lists an RV dump. The closest dump stations are at three campgrounds: the City of East Ridge's Camp Jordan Park (call first), Harrison Bay State Park in Harrison, northeast of town (call first; checked Nov 10), and Hamilton County's Chester Frost Park in Hixson, on Chickamauga Lake, where the county says the dump stations are for campers only. Our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}) has more.
-- **Detour west on I-24:** Love's #490, at I-24 Exit 158 in Jasper, lists RV Dump Service and is open 24 hours.
+- **Detour west on I-24:** Love's #490, at I-24 Exit 158 in Jasper, lists RV Dump Service and is open 24 hours. Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit toward Nashville.
 - **Exit 20, McDonald (near Cleveland):** Pilot #481 doesn't list an RV dump.
 - **Exit 33, Charleston:** Love's #364 lists RV Dump Service and is open 24 hours.
 - **Exit 56, Niota:** Pilot #4598's page shows only its first eight amenities, and an RV dump isn't one of them. We couldn't find its full list on any other Pilot page, so ask inside before you count on it.

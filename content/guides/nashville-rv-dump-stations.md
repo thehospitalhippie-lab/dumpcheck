@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-01
+updated: 2026-12-06
 order: 4
 ---
 
@@ -19,9 +19,9 @@ order: 4
 
 {{ stations('loves-white-house-629', 'loves-mt-juliet-793') }}
 
-Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump. The first truck-stop dump we've found that way is Love's in Jasper (Exit 158), near Chattanooga; our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}) has the stops in between.
+Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump. The first truck-stop dump we've found that way is Love's #764 in Hillsboro (Exit 117), between Manchester and Monteagle, and it's open 24 hours. Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit, from Clarksville to Chattanooga. In town, Love's #429 on Trinity Lane (I-65 Exit 87) is open 24 hours, but its page doesn't list an RV dump.
 
-{{ station('loves-columbia-346') }}
+{{ stations('loves-columbia-346', 'loves-hillsboro-764') }}
 
 Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit. Heading on to Memphis? See our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}).
 
@@ -37,13 +37,13 @@ Tennessee State Parks says the campground at Cedars of Lebanon has a dump statio
 
 These three U.S. Army Corps of Engineers campgrounds east and southeast of downtown each have a dump station, according to Recreation.gov. A 2015 Corps news release said Nashville District campgrounds open in stages starting in March and close as late as November.
 
-Recreation.gov doesn't post season dates for them (checked Nov 27, 2026), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
+Recreation.gov doesn't post season dates for them (checked Dec 6, 2026), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
 
 {{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
 
 ## Call first: Lock A on Cheatham Lake
 
-Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates, so call the campground before you drive out.
+Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 6, 2026), so call the campground before you drive out.
 
 {{ station('usace-lock-a') }}
 
@@ -58,16 +58,17 @@ More state parks near Nashville and private RV parks are next on our list. We'll
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1, 2026): <https://www.loves.com/locations/314>
-- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; read Dec 4, 2026): <https://loves.com/locations/490>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Tennessee State Parks, *Cedars of Lebanon Camping*: <https://tnstateparks.com/parks/cedars-of-lebanon/camping>
 - Tennessee State Parks, *Cedars of Lebanon State Park* (address and park office phone): <https://tnstateparks.com/parks/cedars-of-lebanon>
 - Tennessee State Parks, *Montgomery Bell Camping* (renovation closure; no dump station listed): <https://tnstateparks.com/parks/montgomery-bell/camping>
-- Recreation.gov, *Seven Points (TN)*: <https://recreation.gov/camping/campgrounds/232702>
-- Recreation.gov, *Anderson Road Campground*: <https://recreation.gov/camping/campgrounds/232515>
-- Recreation.gov, *Poole Knobs*: <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Seven Points (TN)* (dump station; no season dates; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232702>
+- Recreation.gov, *Anderson Road Campground* (dump station; no season dates; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232515>
+- Recreation.gov, *Poole Knobs* (dump station; no season dates; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS, April 2015): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
-- Recreation.gov, *Lock A* (Cheatham Lake): <https://www.recreation.gov/camping/campgrounds/232627>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 6, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/camping/gateways/384>
 </div>

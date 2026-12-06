@@ -7,7 +7,7 @@ nav: Memphis
 eyebrow: Memphis and West Tennessee
 lede: Four 24-hour Love's stops and seven state park campgrounds, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240.
 summary: Love's in Memphis, Jackson, Holladay and Dyersburg around the clock, plus T.O. Fuller, Meeman-Shelby and five more state parks.
-updated: 2026-12-05
+updated: 2026-12-06
 order: 5
 ---
 
@@ -46,7 +46,7 @@ North of the city, Meeman-Shelby Forest's dump station serves the campsites that
 
 ## Around Jackson
 
-Love's #244 at I-40 Exit 87 is the 24-hour choice. Next door at Exit 85, Pilot #366 doesn't list an RV dump, and neither does TA #0245 at Denmark (Exit 68). Two state parks nearby have campground dump stations, but call first (checked Nov 8):
+Love's #244 at I-40 Exit 87 is the 24-hour choice. Next door at Exit 85, Pilot #366 doesn't list an RV dump, and neither does TA #0245 at Denmark (Exit 68). South of Jackson on US-45, Love's #694 at Highway 57 in Eastview is open 24 hours, but its page doesn't list RV dump service either. Two state parks nearby have campground dump stations, but call first (checked Nov 8):
 
 - **Chickasaw State Park, near Henderson, south of Jackson:** the dump station is in the Main Campground. Its sites have water and sewer hookups, and some fit rigs up to 94 feet. The park's tent and wrangler (horse) campgrounds are closed for renovations; the notice doesn't mention the Main Campground.
 - **Natchez Trace State Park, Wildersville, off I-40 on Highway 114:** Cub Lake Campground 1 has a dump station. It's open seasonally, the park doesn't post its dates, and it has a strict 25-foot RV limit. The park's other two dump stations, at Cub Lake Campground 2 and the Wrangler Campground, are in campgrounds closed for renovations.
@@ -100,7 +100,7 @@ We'll add Pickwick Landing's and Nathan Bedford Forrest's dump stations when the
 
 ## How we checked
 
-We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on Dec 5, 2026. Jackson's page now shows the store's phone number, so we read it twice. Pilot's store pages show only their first eight amenities, so for Pilot stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page, read Dec 5: Jackson's page for Mason and the Holladay ONE9, and the Holladay ONE9's page for Jackson. Pilot's store in West Memphis, Ark. (#429), names two Flying J stores outside Tennessee and Pilot #1490 at Mason as its nearby locations, so Pilot's lists turned up no Pilot, Flying J or ONE9 in Memphis itself. TA's Denmark page, read Dec 5, lists no RV dump, and TA and Petro's list of 11 Tennessee locations (read Dec 4) has none in Memphis. Of the 16 Tennessee Love's stores we've found, #344 is the only one in Memphis.
+We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on Dec 5, 2026. Jackson's page now shows the store's phone number, so we read it twice. Pilot's store pages show only their first eight amenities, so for Pilot stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page, read Dec 5: Jackson's page for Mason and the Holladay ONE9, and the Holladay ONE9's page for Jackson. Pilot's store in West Memphis, Ark. (#429), names two Flying J stores outside Tennessee and Pilot #1490 at Mason as its nearby locations, so Pilot's lists turned up no Pilot, Flying J or ONE9 in Memphis itself. TA's Denmark page, read Dec 5, lists no RV dump, and TA and Petro's list of 11 Tennessee locations (read Dec 4) has none in Memphis. Love's own list of its locations, read Dec 6, names 19 travel stops in Tennessee, and #344 is the only one in Memphis. That list also led us to Love's #694 in Eastview, which we read twice on Dec 6.
 
 The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27, so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
 
@@ -111,6 +111,8 @@ The Tennessee State Parks website didn't load for us on Dec 5, or on any night w
 - Love's, store #244 (Jackson, I-40 Exit 87; RV Dump Service; open 24 hours; phone; read twice Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; open 24 hours; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #641 (Dyersburg, I-155 Exit 13; RV Dump Service; open 24 hours; read Dec 5, 2026): <https://www.loves.com/locations/641>
+- Love's, store #694 (Eastview, on US-45 at Highway 57; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/ramer/loves-travel-stop-ramer-694>
+- Love's, *All Locations* (19 Tennessee travel stops, one in Memphis; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages, read Dec 5, 2026. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #366, Jackson, I-40 Exit 85 (lists #1366 Holladay, #1490 Mason and #53 Hurricane Mills, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/jackson/30-sand-pebble-dr>
     - ONE9 #1366, Holladay, I-40 Exit 126 (lists #366 Jackson, #53 Hurricane Mills and #409 Dickson, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/holladay/15060-us-641-s>

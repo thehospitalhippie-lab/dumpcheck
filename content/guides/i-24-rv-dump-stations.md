@@ -1,0 +1,100 @@
+---
+title: RV dump stations on I-24 in Tennessee, exit by exit
+description: Where to dump your RV tanks on I-24 in Tennessee, from Clarksville to Chattanooga. Two 24-hour Love's Travel Stops list RV dump service, at Exit 117 (Hillsboro) and Exit 158 (Jasper). From the Kentucky line through Clarksville and Nashville, none of the truck stops we checked lists one, so plan a detour or a campground.
+path: /guides/i-24-rv-dump-stations/
+kind: guide
+eyebrow: Tennessee · I-24
+lede: Two truck stops on I-24 in Tennessee list an RV dump, both 24-hour Love's stops between Manchester and Chattanooga. From the Kentucky line to Hillsboro, about 117 miles through Clarksville and Nashville, none of the truck stops we checked has one.
+summary: Two 24-hour Love's with a dump (Hillsboro and Jasper), none from Kentucky through Nashville, and the detours and campgrounds in between.
+updated: 2026-12-06
+order: 2
+---
+
+<div class="answer" markdown="1">
+**Quick answer:** Plan your dumps around two 24-hour Love's Travel Stops that list RV Dump Service: **#764 at Exit 117** (Hillsboro, between Manchester and Monteagle) and **#490 at Exit 158** (Jasper, west of Chattanooga). From the Kentucky line through Clarksville and Nashville to Hillsboro, none of the truck stops we checked lists one. Near Nashville, the closest 24-hour dumps are off I-24: Love's in White House (I-65 Exit 108) and Mt. Juliet (I-840 Exit 67). Tennessee's rest areas and Welcome Centers don't have dump stations.
+</div>
+
+Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. I-24 comes into Tennessee at Clarksville and runs southeast through Nashville and Murfreesboro to Chattanooga, where it ends at I-75.
+
+## Kentucky line to Nashville: no truck-stop dump
+
+We haven't found a truck stop on this stretch that lists an RV dump. Love's and TA's own lists of their Tennessee locations show no store on I-24 between the Kentucky line and Nashville, and Pilot's lists turned up no Pilot, Flying J or ONE9 store there either.
+
+The nearest dump stations we've verified are at two U.S. Army Corps of Engineers campgrounds, both a drive off the interstate. Recreation.gov lists a dump station at each, but it posts no season dates and doesn't say whether you can dump if you aren't camping there, so call first.
+
+- **Bumpus Mills Campground, Lake Barkley:** from Clarksville, Recreation.gov says to take Highway 79 south 20 miles to Highway 120, then follow it 10 miles to Bumpus Mills.
+- **Lock A Campground, Cheatham Lake:** about 12 miles west of Ashland City, by Highway 12 and Cheatham Dam Road.
+
+{{ stations('usace-bumpus-mills', 'usace-lock-a') }}
+
+Private RV parks around Clarksville are on our list too. We'll add one once the park's own page clearly confirms who can dump there and what it costs.
+
+## Through Nashville
+
+- **I-65 Exit 87 (Trinity Lane), north of downtown:** Love's #429 is open 24 hours, but its page doesn't list RV dump service.
+- **Detour north on I-65, Exit 108 (White House):** Love's #629 lists RV Dump Service and is open 24 hours.
+- **Detour east on I-840, Exit 67 (Mt. Juliet):** Love's #793 lists RV Dump Service and is open 24 hours. Its page says the store has limited services; the only one it names is shorter Hardee's hours.
+- **Exit 62, Antioch:** TA #0117 doesn't list an RV dump.
+- **Exit 64, La Vergne:** Pilot #52 doesn't list one.
+- **Exit 66B, Sam Ridley Parkway:** Poole Knobs Campground, a Corps of Engineers campground on J. Percy Priest Lake, has a dump station. It's seasonal, and Recreation.gov posts no dates. Recreation.gov also says no drive-throughs are allowed Friday through Sunday. Call first.
+
+{{ stations('loves-white-house-629', 'loves-mt-juliet-793', 'usace-poole-knobs') }}
+
+Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has more around town, including two more Percy Priest campgrounds and Cedars of Lebanon State Park.
+
+## Nashville to Chattanooga
+
+- **Exit 81, Murfreesboro:** Pilot #404 doesn't list an RV dump.
+- **Exit 89, Christiana:** Love's #314 doesn't list RV dump service.
+- **Manchester:** Old Stone Fort State Archaeological Park has a campground dump station. When we last read its page, on Nov 9, the park said the dump is open year-round. Call the park before you exit.
+- **Exit 117, Hillsboro:** Love's #764 lists RV Dump Service and is open 24 hours. It's the first truck-stop dump we've found on I-24 coming from Kentucky, about 55 miles past Antioch. Its page also lists RV-friendly parking, a dog park, RV oil changes and RV mechanical and tire service.
+- **Exit 135, Monteagle:** Pilot #4599 doesn't list an RV dump.
+- **Exit 158, Jasper:** Love's #490 lists RV Dump Service and is open 24 hours, 41 miles past Hillsboro.
+
+{{ stations('tsp-old-stone-fort', 'loves-hillsboro-764', 'loves-jasper-490') }}
+
+## Chattanooga
+
+We haven't found a truck stop on I-24 in Chattanooga that lists an RV dump. Three campgrounds near the city have dump stations: the City of East Ridge's Camp Jordan Park and Harrison Bay State Park (call both first), and Hamilton County's Chester Frost Park, where the county says the dump stations are for campers only. Our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}) has the details, and our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) picks up where I-24 ends.
+
+## Before you pull off
+
+- **Rest areas won't help.** The Tennessee Department of Transportation says none of its Welcome Centers or rest areas has a dump station. On I-24, that includes the Welcome Centers just south of the Kentucky line, at mile 160 in Marion County and near the Georgia line, and the rest areas at mile 133.6 in Grundy County and mile 160. TDOT also limits parking at them to two hours, with no overnight parking. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
+- **Ask about the fee.** Love's doesn't post dump prices online, so ask inside before you pull up. Recreation.gov posts no dump fee for the Corps campgrounds, though Poole Knobs charges guests of campers $5 per vehicle.
+- **Driving in winter?** The Love's stops are open 24 hours, all year. The Corps campgrounds are seasonal or post no dates, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted exit.
+- **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
+
+## How we checked
+
+On Dec 6, 2026, we read Love's own list of all its locations. It names 19 Love's travel stops in Tennessee, and three of them were new to us: Hillsboro, Nashville and Eastview (in West Tennessee). We read all three store pages twice that night, and Jasper's once. Hillsboro lists RV Dump Service; Nashville and Eastview don't.
+
+Pilot's store pages show only their first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page. On Dec 6, the Flying J and Pilot pages at Oak Grove, Ky., just over the state line, named each other, a third Oak Grove store and a store in Madisonville, Ky., as their nearby locations, and on Dec 4 La Vergne's page named Murfreesboro, Lebanon and Fairview. So Pilot's lists turned up no Pilot, Flying J or ONE9 on I-24 between the Kentucky line and La Vergne. TA and Petro's list of 11 Tennessee locations, read Dec 4, has only TA Antioch on I-24.
+
+We read the La Vergne, Murfreesboro, Monteagle, Christiana and Antioch pages on Dec 4 for our Chattanooga guide, and re-read Murfreesboro's on Dec 6. On Dec 6 we also re-read the Recreation.gov pages for Poole Knobs, Bumpus Mills and Lock A, and TDOT's rest-area page. The Tennessee State Parks website didn't load for us on Dec 6, so the Old Stone Fort note comes from our last read of the park's page, on Nov 9.
+
+## Sources
+
+<div class="sources" markdown="1">
+- Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 6, 2026): <https://loves.com/locations/490>
+- Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
+- Love's, store #629 (White House, I-65 Exit 108; read Nov 29, 2026): <https://www.loves.com/locations/629>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
+- Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
+    - Flying J #662, Oak Grove, Kentucky, I-24 Exit 86 (lists Pilot #439 and #49 in Oak Grove and #156 in Madisonville, Ky.; read Dec 6, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/18750-herndon-oak-grove-rd>
+    - Pilot #439, Oak Grove, Kentucky, I-24 Exit 86 (lists Flying J #662, Pilot #49 and #156; read Dec 6, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/12900-fort-campbell-blvd>
+    - Pilot #52, La Vergne, I-24 Exit 64 (lists #404, #411 and #720; read Dec 4, 2026): <https://pilotcompany.com/locations/us/tn/la-vergne/535-waldron-rd>
+    - Pilot #404, Murfreesboro, I-24 Exit 81 (lists #52, #411 and #4597, none with an RV dump station; read Dec 4 and Dec 6, 2026): <https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st>
+    - ONE9 #254, Wildwood, Georgia, I-24/59 Exit 169 (lists #4599 Monteagle, #481 McDonald and a Georgia store; read Dec 4, 2026): <https://pilotcompany.com/locations/us/ga/wildwood/650-ga-299>
+- Pilot Flying J, Pilot Travel Center #4599 (Monteagle, I-24 Exit 135; full amenities list, no RV dump; read twice Dec 4, 2026): <https://locations.pilotflyingj.com/us/tn/monteagle/640-dixie-lee-avenue>
+- TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; no RV dump listed; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
+- TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/>
+- Recreation.gov, *Poole Knobs* (dump station; drinking water; I-24 Exit 66B directions; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Bumpus Mills* (dump station; directions from Clarksville; read Dec 6, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
+- Recreation.gov, *Lock A* (dump station; directions from Ashland City; read Dec 6, 2026): <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
+- Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas* (no dump stations at any Welcome Center or rest area; I-24 locations by mile; two-hour limit; no overnight parking; page updated May 28, 2026; read Dec 6, 2026): <https://www.tn.gov/tdot/engineering-operations-division/welcome-center-rest-areas.html>
+</div>

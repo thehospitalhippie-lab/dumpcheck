@@ -7,7 +7,7 @@ nav: Chattanooga
 eyebrow: Chattanooga area
 lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-04
+updated: 2026-12-06
 order: 5
 ---
 
@@ -48,19 +48,20 @@ Tennessee State Parks says the Main Campground at Harrison Bay, northeast of tow
 
 ## Coming in on I-24 from Nashville
 
-Love's in Jasper is the only truck stop we've found on I-24 between Nashville and Chattanooga that lists an RV dump. Tennessee numbers its exits by mile, so it's about 96 miles from Antioch (Exit 62) to Jasper (Exit 158).
+Two truck stops on I-24 between Nashville and Chattanooga list an RV dump, both 24-hour Love's stops: Hillsboro (Exit 117) and Jasper (Exit 158). Tennessee numbers its exits by mile, so it's about 55 miles from Antioch (Exit 62) to Hillsboro, and 41 more to Jasper.
 
 - **Exit 62, Antioch:** TA #0117 doesn't list an RV dump.
 - **Exit 64, La Vergne:** Pilot #52 doesn't list one.
 - **Exit 81, Murfreesboro:** Pilot #404 doesn't list one.
 - **Exit 89, Christiana:** Love's #314 doesn't list RV dump service.
 - **Manchester:** Old Stone Fort State Archaeological Park has a campground dump station, and when we last read its page, on Nov 9, the park said the dump is open year-round. Call the park before you exit.
+- **Exit 117, Hillsboro:** Love's #764 lists RV Dump Service and is open 24 hours.
 - **Exit 135, Monteagle:** Pilot #4599 doesn't list an RV dump.
 - **Exit 158, Jasper:** Love's #490 lists RV Dump Service and is open 24 hours.
 
-{{ station('tsp-old-stone-fort') }}
+{{ stations('tsp-old-stone-fort', 'loves-hillsboro-764') }}
 
-Starting from Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has the dumps around town, including Love's in Mt. Juliet on I-840.
+Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit from the Kentucky line. Starting from Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has the dumps around town, including Love's in Mt. Juliet on I-840.
 
 ## Coming in on I-75
 
@@ -79,14 +80,16 @@ Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit 
 
 ## How we checked
 
-We read the Love's store pages for Jasper, Charleston and Christiana on Dec 4, 2026. Pilot's store pages show only their first eight amenities, so for Pilot stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page: La Vergne's page for Murfreesboro, Murfreesboro's for La Vergne, and the page for the ONE9 at Wildwood, Ga., for Monteagle and McDonald. Monteagle's older page on Pilot's other website lists its amenities with no RV dump, too (read twice). Wildwood's page names Monteagle, McDonald and a Georgia store as its nearby locations, and Monteagle's older page names only Wildwood and McDonald, so Pilot's lists turned up no Pilot, Flying J or ONE9 in Chattanooga or on I-24 between Monteagle and the city. TA and Petro's list of 11 Tennessee locations has none in the Chattanooga area, and we re-read TA Antioch's page on Dec 4. None of the 16 Tennessee Love's stores we've found is in Chattanooga itself.
+We read the Love's store pages for Jasper, Charleston and Christiana on Dec 4, 2026. Pilot's store pages show only their first eight amenities, so for Pilot stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page: La Vergne's page for Murfreesboro, Murfreesboro's for La Vergne, and the page for the ONE9 at Wildwood, Ga., for Monteagle and McDonald. Monteagle's older page on Pilot's other website lists its amenities with no RV dump, too (read twice). Wildwood's page names Monteagle, McDonald and a Georgia store as its nearby locations, and Monteagle's older page names only Wildwood and McDonald, so Pilot's lists turned up no Pilot, Flying J or ONE9 in Chattanooga or on I-24 between Monteagle and the city. TA and Petro's list of 11 Tennessee locations has none in the Chattanooga area, and we re-read TA Antioch's page on Dec 4. On Dec 6 we read Love's own list of its locations: none of its 19 Tennessee travel stops is in Chattanooga itself. That list also showed us a store we'd missed, Love's #764 at Hillsboro (I-24 Exit 117), which lists RV Dump Service (read twice Dec 6), and we re-read Jasper's page that night.
 
 On Dec 4 we also read Hamilton County's Chester Frost Park pages, the City of East Ridge's Camp Jordan booking pages (the RV Camping Lot page twice) and the city's directory. The Tennessee State Parks website didn't load for us on Dec 4, so the Harrison Bay and Old Stone Fort notes come from our last reads of each park's page, on Nov 10 and Nov 9. The Loudon and Niota notes come from our Dec 3 reads for the I-75 guide.
 
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4, 2026): <https://loves.com/locations/490>
+- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4 and Dec 6, 2026): <https://loves.com/locations/490>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4, 2026): <https://www.loves.com/locations/364>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
