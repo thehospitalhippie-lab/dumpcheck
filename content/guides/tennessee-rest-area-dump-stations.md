@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-06
+updated: 2026-12-07
 order: 1
 ---
 
@@ -32,7 +32,7 @@ Driving across the state? Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations
 
 {{ stations('loves-white-house-629', 'loves-columbia-346', 'loves-hillsboro-764', 'loves-jasper-490', 'loves-charleston-364', 'loves-loudon-861', 'loves-mosheim-787') }}
 
-On I-24, our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit from Clarksville to Chattanooga, including the stretch from Kentucky through Nashville with no truck-stop dump. On I-75, our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit from Georgia to Kentucky, including the long stretch north of Knoxville with no truck-stop dump.
+On I-24, our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit from Clarksville to Chattanooga, including the stretch from Kentucky through Nashville with no truck-stop dump. On I-75, our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit from Georgia to Kentucky, including the long stretch north of Knoxville with no truck-stop dump. On I-81, our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) goes exit by exit from I-40 to Virginia, including the 45 miles past Mosheim with no truck-stop dump we could find.
 
 ### I-155, I-240 and I-840
 
@@ -54,7 +54,7 @@ Three U.S. Army Corps of Engineers campgrounds near I-40 list dump stations on R
 
 ## Not every truck stop has one
 
-Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Lenoir City** (I-40 Exit 364) don't list RV dump service on their store pages, and neither do **Love's #314 at Christiana** (I-24 Exit 89), **#429 in Nashville** (I-65 Exit 87) and **#694 in Eastview** (US-45, south of Jackson). Love's own list of its locations, read Dec 6, 2026, names 19 travel stops in Tennessee, and 14 of them list RV Dump Service on their store pages. On Nov 30, 2026, we checked 14 Pilot, Flying J and ONE9 stores on I-40 in Tennessee, from Mason (Exit 42) to Dandridge (Exit 417), and none lists an RV dump. On Dec 3, we checked the six Pilot, Flying J and ONE9 stores we found on I-75 in Tennessee: none of the five whose full lists we could read lists an RV dump, and the page for the sixth, at Niota (Exit 56), shows only part of its list. On Dec 4, Pilot's lists showed no RV dump at its I-24 stores in La Vergne (Exit 64), Murfreesboro (Exit 81) and Monteagle (Exit 135), so between Nashville and Chattanooga the truck-stop dumps we've found are the two Love's at Hillsboro (Exit 117) and Jasper (Exit 158). On Dec 6, Pilot's lists turned up no Pilot, Flying J or ONE9 on I-24 between the Kentucky line and La Vergne; our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) has every stop. On Dec 2, we read every TA and Petro page in Tennessee, and only the Petro at Knoxville's Watt Road exit lists an RV dump. On I-40, the TA stops at Denmark, Cookeville and Watt Road and the Petro at Kingston Springs don't list one, and neither do the TA stops at Antioch (I-24 Exit 62), Franklin (I-65 Exit 61), Pioneer near Caryville (I-75 Exit 141) and Greeneville (I-81 Exit 36). Heading west from Nashville on I-40? The first dump we've verified is Love's at Holladay, Exit 126. Heading east, the first one on I-40 is Love's at Baxter, Exit 280. Closer to town, Love's in Mt. Juliet (I-840 Exit 67) has one, and so do the Corps campgrounds above, but call the campgrounds first. The [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) lists every stop we checked.
+Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Lenoir City** (I-40 Exit 364) don't list RV dump service on their store pages, and neither do **Love's #314 at Christiana** (I-24 Exit 89), **#429 in Nashville** (I-65 Exit 87) and **#694 in Eastview** (US-45, south of Jackson). Love's own list of its locations, read Dec 6, 2026, names 19 travel stops in Tennessee, and 14 of them list RV Dump Service on their store pages. On Nov 30, 2026, we checked 14 Pilot, Flying J and ONE9 stores on I-40 in Tennessee, from Mason (Exit 42) to Dandridge (Exit 417), and none lists an RV dump. On Dec 3, we checked the six Pilot, Flying J and ONE9 stores we found on I-75 in Tennessee: none of the five whose full lists we could read lists an RV dump, and the page for the sixth, at Niota (Exit 56), shows only part of its list. On Dec 4, Pilot's lists showed no RV dump at its I-24 stores in La Vergne (Exit 64), Murfreesboro (Exit 81) and Monteagle (Exit 135), so between Nashville and Chattanooga the truck-stop dumps we've found are the two Love's at Hillsboro (Exit 117) and Jasper (Exit 158). On Dec 6, Pilot's lists turned up no Pilot, Flying J or ONE9 on I-24 between the Kentucky line and La Vergne; our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) has every stop. On Dec 7, we found three Pilot stores on I-81: #412 at White Pine (Exit 4) lists an RV dump station, #4596 at the same exit doesn't, and the page for #51 at Greeneville (Exit 36) shows only part of its list, with no RV dump among the items shown. On Dec 2, we read every TA and Petro page in Tennessee, and only the Petro at Knoxville's Watt Road exit lists an RV dump. On I-40, the TA stops at Denmark, Cookeville and Watt Road and the Petro at Kingston Springs don't list one, and neither do the TA stops at Antioch (I-24 Exit 62), Franklin (I-65 Exit 61), Pioneer near Caryville (I-75 Exit 141) and Greeneville (I-81 Exit 36). Heading west from Nashville on I-40? The first dump we've verified is Love's at Holladay, Exit 126. Heading east, the first one on I-40 is Love's at Baxter, Exit 280. Closer to town, Love's in Mt. Juliet (I-840 Exit 67) has one, and so do the Corps campgrounds above, but call the campgrounds first. The [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) lists every stop we checked.
 
 ## Before you pull in
 
@@ -67,17 +67,18 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 
 <div class="sources" markdown="1">
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; read Dec 5, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas* (same statement and limits, with every Welcome Center and rest area by route and mile; page updated May 28, 2026; read Dec 7, 2026): <https://www.tn.gov/tdot/central-services/welcome-centers---rest-areas.html>
 - Love's, store #629 (White House): <https://www.loves.com/locations/629>
 - Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #490 (Jasper, I-24 Exit 158; read Dec 6, 2026): <https://loves.com/locations/490>
 - Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
-- Love's, store #787 (Mosheim): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
+- Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 7, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #244 (Jackson, I-40 Exit 87; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay, I-40 Exit 126; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
-- Love's, store #796 (Newport): <https://www.loves.com/locations/796>
+- Love's, store #796 (Newport, I-40 Exit 432; read Dec 7, 2026): <https://www.loves.com/locations/796>
 - Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, 2026): <https://www.loves.com/locations/641>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; read Dec 1, 2026): <https://www.loves.com/locations/793>
@@ -91,8 +92,9 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - Pilot Company, Pilot Travel Center #4598 (Niota, I-75 Exit 56; its page shows eight amenities, none an RV dump; its Nearby Locations list gives the services of Pilot #481 at McDonald, I-75 Exit 20, with no RV dump; read Dec 3, 2026): <https://pilotcompany.com/locations/us/tn/niota/507-hwy-309>
 - Pilot, Flying J and ONE9 stores on I-75 (no RV dump listed; read Dec 3, 2026): every store page is listed in the sources of our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}).
 - Pilot stores on I-24 (La Vergne #52, Murfreesboro #404 and Monteagle #4599; no RV dump listed; read Dec 4, 2026): every store page is listed in the sources of our [Chattanooga guide]({{ url('/guides/chattanooga-rv-dump-stations/') }}).
-- Pilot Company, Pilot Travel Center #412 (White Pine; store work notice; read Dec 1, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+- Pilot Company, Pilot Travel Center #412 (White Pine; store work notice; read Dec 7, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, ONE9 Travel Center #226 (Dandridge; its Nearby Locations list gives #412's services, including RV Dump Station; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/dandridge/505-patriot-dr>
+- Pilot stores on I-81 (#412 and #4596 at White Pine, #51 at Greeneville; their Nearby Locations lists give #412's RV Dump Station; read Dec 7, 2026): every store page is listed in the sources of our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}).
 - Pilot, Flying J and ONE9 stores on I-40 (no RV dump listed; read Nov 30, 2026): every store page is listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - TravelCenters of America, TA and Petro stops with no RV dump listed (read Dec 2, 2026): TA Antioch #0117 (I-24 Exit 62) <https://www.ta-petro.com/location/tn/ta-antioch/>, TA Franklin #0544 (I-65 Exit 61) <https://www.ta-petro.com/location/tn/ta-franklin/>, TA Caryville #0255 (Pioneer, I-75 Exit 141) <https://www.ta-petro.com/location/tn/ta-caryville/>, TA Davy Crockett Travel Center #0201 (Greeneville, I-81 Exit 36) <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>; the I-40 stops are listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).

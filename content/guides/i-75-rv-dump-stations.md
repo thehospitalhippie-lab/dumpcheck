@@ -36,7 +36,7 @@ Through west Knoxville, I-75 and I-40 share the road, and the exits there use I-
 
 {{ station('petro-knoxville-312') }}
 
-Heading east on I-40 instead? Love's in Newport (I-40 Exit 432) and Pilot #412, a few miles up I-81 at White Pine, list dumps too. Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit.
+Heading east on I-40 instead? Love's in Newport (I-40 Exit 432) and Pilot #412, a few miles up I-81 at White Pine, list dumps too. Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit, and our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) covers I-81 to Virginia.
 
 ## North of Knoxville to Kentucky
 
