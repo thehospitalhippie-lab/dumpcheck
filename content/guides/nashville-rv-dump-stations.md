@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-06
+updated: 2026-12-08
 order: 4
 ---
 
@@ -19,7 +19,7 @@ order: 4
 
 {{ stations('loves-white-house-629', 'loves-mt-juliet-793') }}
 
-Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump. The first truck-stop dump we've found that way is Love's #764 in Hillsboro (Exit 117), between Manchester and Monteagle, and it's open 24 hours. Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit, from Clarksville to Chattanooga. In town, Love's #429 on Trinity Lane (I-65 Exit 87) is open 24 hours, but its page doesn't list an RV dump.
+Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service and is open 24 hours too. It's 62 miles from the White House Love's, and none of the truck stops we checked in between lists a dump; our [I-65 guide]({{ url('/guides/i-65-rv-dump-stations/') }}) goes exit by exit from Alabama to Kentucky. Heading southeast on I-24, don't count on the Love's at Christiana (Exit 89): its page doesn't list an RV dump. The first truck-stop dump we've found that way is Love's #764 in Hillsboro (Exit 117), between Manchester and Monteagle, and it's open 24 hours. Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit, from Clarksville to Chattanooga. In town, Love's #429 on Trinity Lane (I-65 Exit 87) is open 24 hours, but its page doesn't list an RV dump.
 
 {{ stations('loves-columbia-346', 'loves-hillsboro-764') }}
 
@@ -54,9 +54,9 @@ More state parks near Nashville and private RV parks are next on our list. We'll
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #629 (White House): <https://www.loves.com/locations/629>
+- Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
-- Love's, store #346 (Columbia, I-65 Exit 46; read Dec 1, 2026): <https://www.loves.com/locations/346>
+- Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1, 2026): <https://www.loves.com/locations/314>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>

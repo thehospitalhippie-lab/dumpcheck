@@ -606,14 +606,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "",
+    "notes": "Love's page also lists RV-friendly parking, RV oil changes and RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 8, 2026, and found none.",
     "sources": [
       {
-        "title": "Love's: Store #629, White House, TN (amenities list)",
+        "title": "Love's: Store #629, White House, TN (amenities list, I-65 Exit 108 at Highway 76, store open 24 hours, phone, no notice; read twice Dec 8, 2026)",
+        "url": "https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629"
+      },
+      {
+        "title": "Love's: Store #629, White House, TN (short link to the same store page)",
         "url": "https://www.loves.com/locations/629"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "loves-jasper-490",
@@ -890,14 +894,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also lists RV motorhome mechanical and tire service.",
+    "notes": "Love's page also lists RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 8, 2026, and found none.",
     "sources": [
       {
-        "title": "Love's: Store #346, Columbia, TN (amenities list, I-65 Exit 46, phone)",
+        "title": "Love's: Store #346, Columbia, TN (amenities list, I-65 Exit 46, store open 24 hours, phone, no notice; read Dec 8, 2026)",
         "url": "https://www.loves.com/locations/346"
+      },
+      {
+        "title": "Love's: Store #346, Columbia, TN (same store page, long link; read again Dec 8, 2026)",
+        "url": "https://www.loves.com/locations/tn/columbia/loves-travel-stop-columbia-346"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "loves-charleston-364",

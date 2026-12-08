@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-40
 lede: Five truck stops on I-40 list an RV dump: four 24-hour Love's Travel Stops and the Petro at Knoxville's Watt Road exit. The longest stretch with none is 154 miles, from Holladay to Baxter, so plan your stops.
 summary: Five truck stops with a dump (four 24-hour Love's and a Petro), the Corps campgrounds a few miles off, and the stops with none.
-updated: 2026-12-05
+updated: 2026-12-08
 order: 2
 ---
 
@@ -48,7 +48,7 @@ From Exit 126 to Exit 280, no truck stop on I-40 lists an RV dump that we've fou
 
 {{ stations('usace-seven-points', 'loves-mt-juliet-793', 'usace-long-branch', 'usace-floating-mill', 'loves-baxter-330') }}
 
-Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour Love's on I-65 at White House and Cedars of Lebanon State Park.
+Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour Love's on I-65 at White House and Cedars of Lebanon State Park, and our [I-65 guide]({{ url('/guides/i-65-rv-dump-stations/') }}) goes exit by exit north and south of town.
 
 ## East Tennessee: Cookeville to North Carolina
 
