@@ -36,7 +36,7 @@ On I-24, our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit
 
 ### I-155, I-240 and I-840
 
-These three are on I-155 at Dyersburg, I-240 in Memphis and I-840 at Mt. Juliet, east of Nashville. Our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}) has the West Tennessee stops.
+These three are on I-155 at Dyersburg, I-240 in Memphis and I-840 at Mt. Juliet, east of Nashville. Our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}) has the West Tennessee stops, and our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) goes exit by exit around Nashville's loop, where Mt. Juliet's Love's is the only truck-stop dump we found.
 
 {{ stations('loves-dyersburg-641', 'loves-memphis-344', 'loves-mt-juliet-793') }}
 
@@ -81,7 +81,7 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - Love's, store #796 (Newport, I-40 Exit 432; read Dec 7, 2026): <https://www.loves.com/locations/796>
 - Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, 2026): <https://www.loves.com/locations/641>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Love's, store #369 (Dickson; no RV dump listed; read Nov 30, 2026): <https://loves.com/locations/369>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; no RV dump listed; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>

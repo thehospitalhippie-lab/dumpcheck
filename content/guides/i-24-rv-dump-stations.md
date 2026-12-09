@@ -33,7 +33,7 @@ Private RV parks around Clarksville are on our list too. We'll add one once the 
 
 - **I-65 Exit 87 (Trinity Lane), north of downtown:** Love's #429 is open 24 hours, but its page doesn't list RV dump service.
 - **Detour north on I-65, Exit 108 (White House):** Love's #629 lists RV Dump Service and is open 24 hours. Our [I-65 guide]({{ url('/guides/i-65-rv-dump-stations/') }}) has every I-65 stop, north and south of town.
-- **Detour east on I-840, Exit 67 (Mt. Juliet):** Love's #793 lists RV Dump Service and is open 24 hours. Its page says the store has limited services; the only one it names is shorter Hardee's hours.
+- **Detour east on I-840, Exit 67 (Mt. Juliet):** Love's #793 lists RV Dump Service and is open 24 hours. Its page says the store has limited services; the only one it names is shorter Hardee's hours. It's 14 miles from where I-840 crosses I-24; our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) has the whole loop.
 - **Exit 62, Antioch:** TA #0117 doesn't list an RV dump.
 - **Exit 64, La Vergne:** Pilot #52 doesn't list one.
 - **Exit 66B, Sam Ridley Parkway:** Poole Knobs Campground, a Corps of Engineers campground on J. Percy Priest Lake, has a dump station. It's seasonal, and Recreation.gov posts no dates. Recreation.gov also says no drive-throughs are allowed Friday through Sunday. Call first.
@@ -81,7 +81,7 @@ We read the La Vergne, Murfreesboro, Monteagle, Christiana and Antioch pages on 
 - Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 6, 2026): <https://loves.com/locations/490>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Flying J #662, Oak Grove, Kentucky, I-24 Exit 86 (lists Pilot #439 and #49 in Oak Grove and #156 in Madisonville, Ky.; read Dec 6, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/18750-herndon-oak-grove-rd>

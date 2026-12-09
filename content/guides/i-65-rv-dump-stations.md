@@ -37,7 +37,7 @@ Love's and TA's own lists show no other store of theirs on this stretch, and Pil
 
 We haven't found a Pilot, Flying J or ONE9 store on I-65 between Cornersville and the Kentucky line. If you're nearly full heading north out of Columbia, the next truck-stop dump we've verified is 62 miles up the road at White House.
 
-Around Nashville, the other dumps we've verified are Love's in Mt. Juliet, on I-840, and campgrounds off I-24 and I-40, where you should call first. Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has them all. Heading southeast on I-24, the first truck-stop dump we've found is Love's at Hillsboro (Exit 117); see our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}). Heading east or west on I-40, see our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
+Around Nashville, the other dumps we've verified are Love's in Mt. Juliet, on I-840, and campgrounds off I-24 and I-40, where you should call first. Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has them all. I-840 crosses I-65 at Exit 59; if you're using it to skip Nashville, our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) goes exit by exit. Heading southeast on I-24, the first truck-stop dump we've found is Love's at Hillsboro (Exit 117); see our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}). Heading east or west on I-40, see our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
 
 ## Nashville to Kentucky
 

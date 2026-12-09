@@ -245,7 +245,7 @@
     "notes": "The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Seven Points, Tennessee (dump station, drinking water, no season dates; read Dec 6, 2026)",
+        "title": "Recreation.gov: Seven Points, Tennessee (dump station, drinking water, no season dates; read Dec 9, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232702"
       },
       {
@@ -261,7 +261,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "usace-anderson-road",
@@ -285,7 +285,7 @@
     "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Anderson Road Campground (dump station, drinking water, no season dates; read Dec 6, 2026)",
+        "title": "Recreation.gov: Anderson Road Campground (dump station, drinking water, no season dates; read Dec 9, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232515"
       },
       {
@@ -301,7 +301,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "usace-poole-knobs",
@@ -325,7 +325,7 @@
     "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, no season dates; read Dec 6, 2026)",
+        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, no season dates; read Dec 9, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232677"
       },
       {
@@ -341,7 +341,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "usace-lock-a",
@@ -866,14 +866,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "It's on I-840, not I-40. Love's page says this location has limited services. The only one it names is shorter Hardee's hours (5 a.m. to 10 p.m.), so if you're nearly full, call the store first. Love's page also lists RV-friendly parking and RV oil changes.",
+    "notes": "It's on I-840, not I-40. Love's page says this location has limited services. The only one it names is shorter Hardee's hours (5 a.m. to 10 p.m.), so if you're nearly full, call the store first. Love's page also lists RV-friendly parking, RV oil changes, RV motorhome mechanical and tire service, propane, laundry and a dog park.",
     "sources": [
       {
-        "title": "Love's: Store #793, Mt. Juliet, TN (amenities list, I-840 Exit 67, phone, limited-services notice)",
+        "title": "Love's: Store #793, Mt. Juliet, TN (amenities list, I-840 Exit 67 at Couchville Pike, phone, store open 24 hours, limited-services notice; read Dec 9, 2026)",
         "url": "https://www.loves.com/locations/793"
+      },
+      {
+        "title": "Love's: Store #793 (same store page, long link; read again Dec 9, 2026)",
+        "url": "https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "loves-columbia-346",
@@ -894,18 +898,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also lists RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 8, 2026, and found none.",
+    "notes": "Love's page also lists RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 9, 2026, and found none.",
     "sources": [
       {
-        "title": "Love's: Store #346, Columbia, TN (amenities list, I-65 Exit 46, store open 24 hours, phone, no notice; read Dec 8, 2026)",
+        "title": "Love's: Store #346, Columbia, TN (amenities list, I-65 Exit 46, store open 24 hours, phone, no notice; read Dec 9, 2026)",
         "url": "https://www.loves.com/locations/346"
       },
       {
-        "title": "Love's: Store #346, Columbia, TN (same store page, long link; read again Dec 8, 2026)",
+        "title": "Love's: Store #346, Columbia, TN (same store page, long link; read again Dec 9, 2026)",
         "url": "https://www.loves.com/locations/tn/columbia/loves-travel-stop-columbia-346"
       }
     ],
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "loves-charleston-364",

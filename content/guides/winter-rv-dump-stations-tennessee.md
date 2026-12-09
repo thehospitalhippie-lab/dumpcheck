@@ -81,7 +81,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 
 - **Call ahead in a cold snap.** "Open year-round" doesn't promise the water is on in a hard freeze. None of the official pages we read says what happens to a station's water in freezing weather.
 - **Ask about the fee.** Love's and Petro don't post dump prices online, so ask at the register. The Park Service lists no dump fee at Cades Cove or Big South Fork, and Hamilton County posts no separate dump fee at Chester Frost Park.
-- **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do, and our [I-24]({{ url('/guides/i-24-rv-dump-stations/') }}), [I-40]({{ url('/guides/i-40-rv-dump-stations/') }}), [I-65]({{ url('/guides/i-65-rv-dump-stations/') }}), [I-75]({{ url('/guides/i-75-rv-dump-stations/') }}) and [I-81]({{ url('/guides/i-81-rv-dump-stations/') }}) guides go exit by exit.
+- **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do, and our [I-24]({{ url('/guides/i-24-rv-dump-stations/') }}), [I-40]({{ url('/guides/i-40-rv-dump-stations/') }}), [I-65]({{ url('/guides/i-65-rv-dump-stations/') }}), [I-75]({{ url('/guides/i-75-rv-dump-stations/') }}), [I-81]({{ url('/guides/i-81-rv-dump-stations/') }}) and [I-840]({{ url('/guides/i-840-rv-dump-stations/') }}) guides go exit by exit.
 - **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}), [Memphis]({{ url('/guides/memphis-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
@@ -109,7 +109,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 7, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #796 (Newport; read Dec 7, 2026): <https://www.loves.com/locations/796>
 - Love's, store #629 (White House; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read Dec 1, 2026): <https://www.loves.com/locations/793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
 - Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
