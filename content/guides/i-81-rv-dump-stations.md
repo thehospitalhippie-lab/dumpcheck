@@ -44,6 +44,8 @@ The closest dump station we've verified is at a state park in Kingsport:
 
 Private RV parks and KOAs near Baileyton, Kingsport and Bristol are on our list too. We'll add one once the park's own page clearly confirms who can dump there and what it costs.
 
+At Exit 57, I-26 heads east through Johnson City and Erwin to North Carolina, and west into Kingsport. We found no truck-stop dump on it, so our [I-26 guide]({{ url('/guides/i-26-rv-dump-stations/') }}) lists the nearest ones.
+
 ## Where I-81 meets I-40
 
 I-81 begins at I-40 near Dandridge, between Knoxville and Newport.
@@ -89,4 +91,5 @@ TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-
 - Tennessee State Parks, *Warriors' Path State Park* (dump station in the amenities list; address and phone; read Nov 8, 2026): <https://tnstateparks.com/parks/warriors-path>
 - Tennessee State Parks reservations, *Camping at Warriors' Path* (main gate hours; read Nov 8, 2026): <https://reserve.tnstateparks.com/warriors-path/camping>
 - TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- Tennessee Department of Transportation, *Repair Work Prompts I-81 NB to I-26 EB Ramp Closure in Sullivan County* (April 17, 2026; I-81 Exit 57A to I-26 East): <https://www.tn.gov/tdot/news/2026/4/17/repair-work-prompts-i-81-nb-to-i-26-eb-ramp-closure-in-sullivan-county.html>
 </div>
