@@ -99,5 +99,22 @@
       "title": "Winter RV Dump Stations in Tennessee: Open Now | DumpCheck",
       "description": "Winter RV dump stations in Tennessee: 21 open all winter, from 24-hour Love's stops to Cades Cove, and which ones are closed. Check before you go."
     }
+  },
+  "more_help": {
+    "note": "Also made in Nashville.",
+    "links": [
+      {
+        "label": "Getting rid of a mattress, couch or tires? Curbwise",
+        "url": "https://thehospitalhippie-lab.github.io/curbwise/"
+      },
+      {
+        "label": "Borrow a wheelchair or walker, free",
+        "url": "https://thehospitalhippie-lab.github.io/closet-compass/"
+      },
+      {
+        "label": "Make your Tennessee advance directive, free",
+        "url": "https://goldensoulcircus.org/say-it-once/advance-directive/tennessee/"
+      }
+    ]
   }
 }
