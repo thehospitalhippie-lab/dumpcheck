@@ -19,6 +19,8 @@ order: 3
 
 {{ stations('grsm-cades-cove', 'grsm-sugarlands', 'grsm-cosby', 'grsm-look-rock') }}
 
+Coming from Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the truck stops and campgrounds around town.
+
 ## Winter at Cades Cove
 
 Cades Cove stays open all winter, but in the off-season only some sites are open, by reservation only. Recreation.gov says the campground office is staffed only part of the time from November through April, and it lists 865-448-4103 for general information. The park says its main roads, including Little River Road, Newfound Gap Road (US 441) and the Cades Cove Loop Road, stay open year-round, weather permitting.

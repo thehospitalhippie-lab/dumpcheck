@@ -66,6 +66,8 @@ Between Exit 280 and Exit 432, the one truck stop on I-40 we've found with an RV
 
 {{ stations('petro-knoxville-312', 'loves-loudon-861', 'pilot-white-pine-412', 'loves-newport-796') }}
 
+Stopping in Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) adds the campgrounds around town and which ones are closed this winter.
+
 ## Before you pull off
 
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).

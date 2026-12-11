@@ -18,7 +18,7 @@ Rest areas also have a **two-hour parking limit** and **no overnight parking**, 
 
 ## Interstate stops we've verified
 
-Each of these Love's Travel Stops lists **RV Dump Service** on its official store page, and each store is open 24 hours. On I-40 in Knoxville, a Petro lists an **RV Dump** too.
+Each of these Love's Travel Stops lists **RV Dump Service** on its official store page, and each store is open 24 hours. On I-40 in Knoxville, a Petro lists an **RV Dump** too; our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the stops around town.
 
 ### I-40, west to east
 

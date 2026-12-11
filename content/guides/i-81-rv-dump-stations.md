@@ -51,7 +51,7 @@ At Exit 57, I-26 heads east through Johnson City and Erwin to North Carolina, an
 I-81 begins at I-40 near Dandridge, between Knoxville and Newport.
 
 - **Toward Asheville:** Love's #796 at I-40 Exit 432 in Newport lists RV Dump Service and is open 24 hours.
-- **Toward Knoxville:** ONE9 #226 at I-40 Exit 417 (Dandridge) doesn't list a dump. The next one we've verified is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which lists an RV dump and sells fuel 24/7.
+- **Toward Knoxville:** ONE9 #226 at I-40 Exit 417 (Dandridge) doesn't list a dump. The next one we've verified is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which lists an RV dump and sells fuel 24/7. Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the rest around town.
 
 {{ station('loves-newport-796') }}
 

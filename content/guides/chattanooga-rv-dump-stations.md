@@ -65,7 +65,7 @@ Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit 
 
 ## Coming in on I-75
 
-- **From Knoxville:** Love's #861 in Loudon (Exit 72) and Love's #364 in Charleston (Exit 33) both list RV Dump Service and are open 24 hours. Pilot #4598 at Niota (Exit 56) shows only part of its amenities list, so ask inside before you count on it.
+- **From Knoxville:** Love's #861 in Loudon (Exit 72) and Love's #364 in Charleston (Exit 33) both list RV Dump Service and are open 24 hours. Pilot #4598 at Niota (Exit 56) shows only part of its amenities list, so ask inside before you count on it. Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) covers the city end.
 - **From Georgia:** Pilot #481 at McDonald (Exit 20) doesn't list an RV dump. Love's at Charleston (Exit 33), 13 miles farther north, does.
 
 Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit from Georgia to Kentucky.

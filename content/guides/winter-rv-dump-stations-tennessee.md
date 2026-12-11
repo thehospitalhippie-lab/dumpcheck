@@ -7,17 +7,17 @@ nav: Winter
 eyebrow: Tennessee · November to March
 lede: 21 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
 summary: 21 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-12-10
+updated: 2026-12-11
 order: 0
 ---
 
 <div class="answer" markdown="1">
-**Open all winter:** 21 stations. Fourteen are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81, plus I-155, I-240 and I-840, and one is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which sells fuel 24/7. The other six say they're open year-round: Cades Cove Campground in the Smokies, Bandy Creek and Station Camp campgrounds in Big South Fork, Hamilton County's Chester Frost Park near Chattanooga (its dumps are for campers only), and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 31 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
+**Open all winter:** 21 stations. Fourteen are 24-hour Love's Travel Stops on I-24, I-40, I-65, I-75 and I-81, plus I-155, I-240 and I-840, and one is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which sells fuel 24/7. The other six say they're open year-round: Cades Cove Campground in the Smokies, Bandy Creek and Station Camp campgrounds in Big South Fork, Hamilton County's Chester Frost Park near Chattanooga (its dumps are for campers only), and Rock Island and Old Stone Fort state parks (as of our Nov 9 check). **Closed for the season:** Cosby and Look Rock in the Smokies. **Call first:** the other 32 stations we list. Most don't post winter dates for their dumps, and Pilot at White Pine says some amenities are temporarily unavailable. Standing Stone State Park's campground is closed for renovations.
 </div>
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 10, so the state park notes below come from our last reads of each park's page, and each one gives that date. The other Corps of Engineers campground pages were last read on Nov 28.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. On Dec 11 we re-read Love's in Loudon and Newport, the Petro at Watt Road and Recreation.gov's Cades Cove page, and added Anderson County Park on Norris Lake. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 11, so the state park notes below come from our last reads of each park's page, and each one gives that date. The other Corps of Engineers campground pages were last read on Nov 28.
 
 ## Open all winter
 
@@ -29,7 +29,7 @@ West of Oneida, the Park Service says two Big South Fork campgrounds with dump s
 
 North of Chattanooga, Hamilton County says the campground at Chester Frost Park, on Chickamauga Lake in Hixson, is open year-round, and its dump stations are for campers only, so you'll need a campsite. The campground gate closes at 10 p.m.
 
-Five Love's stores in East Tennessee list RV Dump Service and are open 24 hours: Jasper (I-24 Exit 158), Charleston (I-75 Exit 33), Loudon (I-75 Exit 72), Mosheim (I-81 Exit 30) and Newport (I-40 Exit 432). In Knoxville, the Petro at the Watt Road exit (I-40/I-75 Exit 369) lists an RV dump; its page says it sells fuel 24/7 but doesn't post store hours.
+Five Love's stores in East Tennessee list RV Dump Service and are open 24 hours: Jasper (I-24 Exit 158), Charleston (I-75 Exit 33), Loudon (I-75 Exit 72), Mosheim (I-81 Exit 30) and Newport (I-40 Exit 432). In Knoxville, the Petro at the Watt Road exit (I-40/I-75 Exit 369) lists an RV dump; its page says it sells fuel 24/7 but doesn't post store hours. Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the other stops and campgrounds around town.
 
 {{ stations('grsm-cades-cove', 'biso-bandy-creek', 'biso-station-camp', 'hamilton-chester-frost', 'loves-jasper-490', 'loves-charleston-364', 'loves-loudon-861', 'petro-knoxville-312', 'loves-mosheim-787', 'loves-newport-796') }}
 
@@ -55,9 +55,9 @@ Cosby and Look Rock are seasonal Smokies campgrounds. The Park Service expected 
 
 ## Call first: partly open or off-season
 
-At David Crockett and Edgar Evins, some campsites stay open year-round, but the park doesn't say whether the dump station does. Roan Mountain is in its off-season (Nov 1 to Apr 15), when most bathhouses are closed. Panther Creek's only "year-round" note is in a 2021 brochure. Pilot #412 at White Pine (I-81 Exit 4) is open 24 hours and lists an RV dump station, but its page says some amenities are temporarily unavailable during store work, without saying which (still so on Dec 10). On I-81, the Love's at Mosheim (Exit 30) lists RV Dump Service with no notice; our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) has every stop, and our [I-26 guide]({{ url('/guides/i-26-rv-dump-stations/') }}) covers Kingsport, Johnson City and Erwin. Each card has a phone number (Pilot's card gives its service center number in the notes) and the date we checked.
+At David Crockett and Edgar Evins, some campsites stay open year-round, but the park doesn't say whether the dump station does. Roan Mountain is in its off-season (Nov 1 to Apr 15), when most bathhouses are closed. Panther Creek's only "year-round" note is in a 2021 brochure. Anderson County Park, on Norris Lake north of Knoxville, says its short-term camping season runs March 1 to Dec 1, and it doesn't say whether its two dump stations stay open in winter. Pilot #412 at White Pine (I-81 Exit 4) is open 24 hours and lists an RV dump station, but its page says some amenities are temporarily unavailable during store work, without saying which (still so on Dec 10). On I-81, the Love's at Mosheim (Exit 30) lists RV Dump Service with no notice; our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) has every stop, and our [I-26 guide]({{ url('/guides/i-26-rv-dump-stations/') }}) covers Kingsport, Johnson City and Erwin. Each card has a phone number (Pilot's card gives its service center number in the notes) and the date we checked.
 
-{{ stations('tsp-david-crockett', 'tsp-edgar-evins', 'tsp-roan-mountain', 'tsp-panther-creek', 'pilot-white-pine-412') }}
+{{ stations('tsp-david-crockett', 'tsp-edgar-evins', 'tsp-roan-mountain', 'tsp-panther-creek', 'anderson-county-park', 'pilot-white-pine-412') }}
 
 ## Seasonal, with no winter dates posted
 
@@ -90,7 +90,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 <div class="sources" markdown="1">
 - National Park Service, *Frontcountry Camping* (dump stations with potable water; Cades Cove and Smokemont open year-round; Sugarlands station; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
 - National Park Service, *Seasonal Facility Schedule* (year-round campgrounds; main roads open year-round, weather permitting; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm>
-- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone; read Nov 29 and Dec 11, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
 - Recreation.gov, *Cosby Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
 - Recreation.gov, *Look Rock Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de; read Nov 29, 2026): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
@@ -101,13 +101,13 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Hamilton County Parks, Chester Frost Park FAQs (campground open all year; gate closes at 10 p.m.; read Dec 3, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
 - City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; no season posted; read twice Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
 - City of East Ridge, *City Directory* (Parks and Recreation office phone; read Dec 4, 2026): <https://www.eastridgetn.gov/city_directory.html>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 11, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Love's, store #490 (Jasper; read Dec 6, 2026): <https://loves.com/locations/490>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
-- Love's, store #861 (Loudon; read Dec 3, 2026): <https://www.loves.com/locations/861>
+- Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3 and Dec 11, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
-- Love's, store #796 (Newport; read Dec 7, 2026): <https://www.loves.com/locations/796>
+- Love's, store #796 (Newport; read Dec 7 and Dec 11, 2026): <https://www.loves.com/locations/796>
 - Love's, store #629 (White House; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
@@ -126,6 +126,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Tennessee State Parks, *Edgar Evins Camping* (sites open year-round; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
 - Tennessee State Parks, *Roan Mountain Camping* (off-season; read Nov 7, 2026): <https://tnstateparks.com/parks/roan-mountain/camping>
 - Tennessee State Parks, *Panther Creek State Park* brochure, printed September 2021 (campground open year-round): <https://tnstateparks.com/sites/default/files/2026-04/panther_creek_brochure_2021.pdf>
+- Anderson County Park System, *Anderson County Park* (two dump stations; short-term camping season March 1 to Dec 1; read twice Dec 11, 2026): <https://www.andersoncountypark.com/acpark/>
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
 - Tennessee State Parks, *Standing Stone Camping* (renovation closure; read Nov 9, 2026): <https://tnstateparks.com/parks/standing-stone/camping>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>

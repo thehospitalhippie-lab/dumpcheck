@@ -1,0 +1,132 @@
+---
+title: RV dump stations near Knoxville
+description: Verified RV dump stations around Knoxville, Tennessee. In town, the Petro at Watt Road (I-40/I-75 Exit 369) lists an RV dump and sells fuel 24/7. Out of town, 24-hour Love's stops at Loudon (I-75 Exit 72) and Newport (I-40 Exit 432) list RV dump service, and Pilot at White Pine (I-81 Exit 4) lists one too, but call it first. None of the other Knoxville truck stops we checked lists a dump, and TVA's campgrounds near Knoxville are closed until March 15.
+path: /guides/knoxville-rv-dump-stations/
+kind: guide
+nav: Knoxville
+eyebrow: Knoxville area
+lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81. Most campground dumps nearby are closed or call-first this winter, except Cades Cove in the Smokies.
+summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, Pilot at White Pine, and the campgrounds around Knoxville.
+updated: 2026-12-11
+order: 5
+---
+
+<div class="answer" markdown="1">
+**Quick answer:** In Knoxville, the one truck stop we've found that lists an RV dump is **Petro #0312 at Watt Road** (I-40/I-75 Exit 369), on the west side of town. Its page says it sells fuel 24/7. Out of town, **Love's #861 in Loudon** (I-75 Exit 72) and **Love's #796 in Newport** (I-40 Exit 432) list RV Dump Service and are open 24 hours. **Pilot #412 in White Pine** (I-81 Exit 4) lists an RV dump station too, but its page says some amenities are out during store work, so call first. None of the other Knoxville truck stops we checked lists a dump. TVA's campgrounds near Knoxville are closed until March 15, and Anderson County Park's short-term camping season on Norris Lake ended Dec 1.
+</div>
+
+## In Knoxville: the Petro at Watt Road
+
+Watt Road is Exit 369, on the west side of Knoxville, where I-40 and I-75 share the road. Petro #0312 lists an RV dump, with no notices on its page. The page says the Petro sells fuel 24/7, but it doesn't post store hours or a dump fee, so ask inside before you pull up.
+
+{{ station('petro-knoxville-312') }}
+
+Two other truck stops at Exit 369 don't list a dump. TA #0269 (TA Knoxville West) lists none, and Pilot #722 lists RV fuel lanes and RV parking spaces, but no RV dump.
+
+## Out of town: Loudon, White Pine and Newport
+
+Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them.
+
+- **South on I-75, Exit 72 (Loudon):** Love's #861 lists RV Dump Service and is open 24 hours. Its page also lists RV hookups, RV-friendly parking, and RV oil changes, tires and mechanical service. I-75 leaves I-40 just west of Watt Road.
+- **Northeast on I-81, Exit 4 (White Pine):** Pilot #412 lists an RV dump station in its full list of services. Its page says store and fuel work is underway and some amenities are temporarily unavailable, without saying which, so call or ask inside first. I-81 begins at I-40 near Dandridge, so Exit 4 is about 4 miles up I-81. Pilot #4596, at the same exit, doesn't list one.
+- **East on I-40, Exit 432 (Newport):** Love's #796 lists RV Dump Service, and the store is open 24 hours. It's 63 miles east of Watt Road.
+- **Farther up I-81, Exit 30 (Mosheim):** Love's #787 lists RV Dump Service and is open 24 hours. Our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) goes exit by exit to Virginia.
+
+{{ stations('loves-loudon-861', 'pilot-white-pine-412', 'loves-newport-796') }}
+
+Love's, Pilot and Petro don't post dump prices online, so ask before you pull up to the dump.
+
+## Truck stops around Knoxville with no dump listed
+
+These stores don't list an RV dump on their own company's pages:
+
+- **I-40 Exit 364, Lenoir City:** Love's #480 lists RV-friendly parking, but no RV dump.
+- **I-40/I-75 Exit 369, Watt Road:** TA #0269 and Pilot #722. The Petro at the same exit has one.
+- **I-40/I-75 Exit 374, Lovell Road:** Pilot #270.
+- **I-40 Exit 398, Strawberry Plains Pike:** Pilot #219.
+- **I-40 Exit 417, Dandridge:** ONE9 #226.
+- **I-75 Exit 117, Heiskell:** ONE9 #403.
+
+TA lists one more Knoxville store, TA Knoxville East (#0013), but its page shows no address or amenities, so we couldn't check it. Love's has no travel stop in Knoxville itself; its own list of locations has 19 travel stops in Tennessee.
+
+Heading north toward Kentucky on I-75? None of the truck stops we checked between Knoxville and the state line lists a dump. Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) has every stop, and our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit across the state.
+
+## Campgrounds around Knoxville
+
+### Anderson County Park, Norris Lake: call first
+
+Anderson County's park system lists two dump stations at Anderson County Park, on Norris Lake in Andersonville, north of Knoxville. The county says its short-term campsites are open March 1 to Dec 1, so that season is over, and reservations for short-term sites open Jan 1. It doesn't post a season or a fee for the dump stations, or say whether you can dump if you aren't camping there. Call or text the park office (865-253-3364) before you go. The county lists office hours of 7 a.m. to 3:30 p.m., Monday through Friday.
+
+{{ station('anderson-county-park') }}
+
+### TVA campgrounds: closed until March 15
+
+TVA says its six dam campgrounds are open March 15 to Nov 15. Four are near Knoxville: Melton Hill (near Lenoir City), Douglas Dam Headwater and Tailwater (near Sevierville) and Cherokee Dam (near Jefferson City). A company called Vista Recreation runs them for TVA. TVA's camping page doesn't mention dump stations, so we don't list them.
+
+### State parks
+
+- **Panther Creek, Morristown:** the park's 2021 brochure lists a dump station, says the campground is open year-round, and routes you in from I-40 Exit 394 (Highway 11E North) or I-81 Exit 12. Its current camping page didn't load for us, so call first (checked Nov 8).
+- **Indian Mountain, Jellico (I-75 Exit 160):** the park lists a dump station in its Main Campground, but no campground dates, so call first (checked Nov 10).
+- **Norris Dam:** both campgrounds were closed for renovation when we last read the park's camping page, on Nov 9, and the page didn't list a dump station.
+- **Cove Lake, Caryville:** the park says a newly renovated campground opens in 2027 (Nov 9).
+- **Frozen Head:** the park's camping page says it has no dump stations (Nov 10).
+- **Big Ridge:** we haven't found a dump station on the park's own pages yet.
+
+{{ stations('tsp-panther-creek', 'tsp-indian-mountain') }}
+
+The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 11, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
+
+### Heading to the Smokies?
+
+Cades Cove Campground, in Great Smoky Mountains National Park, is open year-round, and the Park Service says its dump station has drinking water. In the off-season only some sites are open, by reservation only, and the campground office is staffed only part of the time from November through April. The park also lists a dump station across the road from Sugarlands Visitor Center, near Gatlinburg, but with no season or hours, so call first. Cosby and Look Rock, the park's other Tennessee campgrounds with a dump, are closed for the season. Our [Smokies guide]({{ url('/guides/smokies-rv-dump-stations/') }}) has all four.
+
+{{ stations('grsm-cades-cove', 'grsm-sugarlands') }}
+
+### Private RV parks
+
+Private RV parks and KOAs around Knoxville are on our list too. We'll add one once the park's own page clearly confirms who can dump there and what it costs.
+
+## Before you go
+
+- **Ask about the fee.** Love's, Pilot and Petro don't post dump prices online. Anderson County doesn't post a dump fee either.
+- **Traveling in winter?** The Love's stops are open 24 hours, all year, and the Petro sells fuel 24/7. Cades Cove is the only campground in this guide whose current official page says it's open all winter; Panther Creek's year-round note is in a 2021 brochure. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
+- **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
+- **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
+
+## How we checked
+
+On Dec 11, 2026, we read the Petro and TA Knoxville West pages for Watt Road, the Love's pages for Loudon and Newport, and Pilot's pages for its Watt Road and Lovell Road stores. Pilot's store pages show only their first eight amenities, so for Pilot and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page: the Lovell Road page for Watt Road, and the Watt Road page for Lovell Road. Both pages also gave the full lists for Strawberry Plains Pike and Heiskell. Pilot's White Pine notice and the Dandridge store's list come from our Dec 10 read of the White Pine page, and its RV dump station from the Greeneville store's page (Dec 10). Love's Lenoir City page loaded for us on Dec 11 only as a stored copy, so its note comes from our Dec 1 read. TA Knoxville East's page showed no address or amenities on Dec 2 and again on Dec 11. Love's list of its locations and TA's list of its 11 Tennessee locations come from our Dec 10 reads.
+
+On Dec 11 we also read Anderson County Park's own pages and the county government's parks page (each twice), TVA's camping page (twice) and Recreation.gov's Cades Cove page. The Park Service's Frontcountry Camping page, which lists the Smokies dump stations, came back as a copy saved Dec 8; the page was last updated Aug 12, 2026. The Tennessee State Parks website returned errors on Dec 11, so the state park notes come from our Nov 8 to Nov 10 reads.
+
+## Sources
+
+<div class="sources" markdown="1">
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; no notices; read Dec 11, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *TA Knoxville West #0269* (Exit 369; no RV dump listed; read Dec 11, 2026): <https://www.ta-petro.com/location/tn/ta-knoxville-west/>
+- TravelCenters of America, *TA Knoxville East* (#0013; no address or amenities shown; read Dec 11, 2026): <https://www.ta-petro.com/location/tn/ta-knoxville-east/>
+- TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 10, 2026): <https://www.ta-petro.com/location/tn/>
+- Love's, store #861 (Loudon, I-75 Exit 72; 222 Elizabeth Lee Pkwy; RV Dump Service; open 24 hours; read Dec 11, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
+- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; read Dec 11, 2026): <https://www.loves.com/locations/796>
+- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
+- Love's, store #480 (Lenoir City, I-40 Exit 364; RV-friendly parking, no RV dump; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
+- Love's, *All Locations* (19 Tennessee travel stops, none in Knoxville; read Dec 10, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
+- Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
+    - Pilot #722, Knoxville, Watt Road, I-40/75 Exit 369 (lists #270, ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/800-watt-rd>
+    - Pilot #270, Knoxville, Lovell Road, I-40/75 Exit 374 (lists #722, with RV fuel lanes and RV parking but no RV dump, plus ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd>
+    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 and #219; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+    - Pilot #51, Greeneville, I-81 Exit 36 (lists #412 with an RV Dump Station; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
+- Anderson County Park System, *Anderson County Park* (two dump stations; short-term camping season March 1 to Dec 1; 40 short-term and 30 long-term sites; hookups; rates; address; phone; read twice Dec 11, 2026): <https://www.andersoncountypark.com/acpark/>
+- Anderson County Park System, *Campground Reservations* (short-term sites open March through November; reservations open Jan 1; 14-day limit; read twice Dec 11, 2026): <https://www.andersoncountypark.com/campground-reservations/>
+- Anderson County, Tennessee, Parks and Recreation page (the county owns the park system; the park has a campground; address, phone and office hours; read twice Dec 11, 2026): <https://andersoncountytn.gov/?p=235>
+- Tennessee Valley Authority, *Camping* (six dam campgrounds and the towns they're near; open March 15 to Nov 15; run by Vista Recreation; no dump stations mentioned; read twice Dec 11, 2026): <https://www.tva.com/river/recreation/camping.htm>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation only; office staffed only part of the time November through April; read Dec 11, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
+- National Park Service, *Frontcountry Camping*, Great Smoky Mountains (dump stations with drinking water at Cades Cove, Cosby and Look Rock; a station across from Sugarlands Visitor Center; last updated Aug 12, 2026; copy saved Dec 8, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- Tennessee State Parks, *Panther Creek State Park* brochure, printed September 2021 (dump station; campground open year-round; directions): <https://tnstateparks.com/sites/default/files/2026-04/panther_creek_brochure_2021.pdf>
+- Tennessee State Parks, *Indian Mountain Camping* (dump station in the Main Campground; read Nov 10, 2026): <https://tnstateparks.com/parks/campground/indian-mountain>
+- Tennessee State Parks, *Norris Dam Camping* (campgrounds closed for renovation; no dump station listed; read Nov 9, 2026): <https://tnstateparks.com/parks/norris-dam/camping>
+- Tennessee State Parks, *Cove Lake State Park* (renovated campground opening in 2027; read Nov 9, 2026): <https://tnstateparks.com/parks/cove-lake>
+- Tennessee State Parks, *Frozen Head Camping* (no dump stations; read Nov 10, 2026): <https://tnstateparks.com/parks/frozen-head/camping>
+- Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+</div>

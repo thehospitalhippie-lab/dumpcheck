@@ -41,7 +41,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-11"
   },
   {
     "id": "grsm-sugarlands",
@@ -666,14 +666,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also lists RV hookups at this store.",
+    "notes": "Love's page also lists RV hookups, RV-friendly parking, RV oil changes and RV motorhome mechanical and tire service at this store. I-75 leaves I-40 just west of Knoxville's Watt Road exit.",
     "sources": [
       {
-        "title": "Love's: Store #861, Loudon, TN (amenities list)",
+        "title": "Love's: Store #861, Loudon, TN (amenities list, 222 Elizabeth Lee Pkwy, Exit 72 on I-75, phone, open 24 hours, no notices)",
+        "url": "https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861"
+      },
+      {
+        "title": "Love's: Store #861 (same store page at its short address)",
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-11"
   },
   {
     "id": "loves-mosheim-787",
@@ -813,11 +817,11 @@
     "notes": "Love's page also lists RV hookups, RV-friendly parking (4 back-in spaces), RV oil changes and RV motorhome mechanical and tire service. I-81 begins at I-40 west of here, near Dandridge.",
     "sources": [
       {
-        "title": "Love's: Store #796, Newport, TN (amenities list, I-40 Exit 432 eastbound / 432B westbound, phone, open 24 hours)",
+        "title": "Love's: Store #796, Newport, TN (amenities list, I-40 Exit 432 eastbound / 432B westbound, phone, store open 24 hours, no notices)",
         "url": "https://www.loves.com/locations/796"
       }
     ],
-    "last_checked": "2026-12-07"
+    "last_checked": "2026-12-11"
   },
   {
     "id": "loves-memphis-344",
@@ -1057,7 +1061,7 @@
     "notes": "I-40 and I-75 share the road here. The TA (#0269) and the Pilot (#722) at the same exit don't list an RV dump.",
     "sources": [
       {
-        "title": "TravelCenters of America: Petro Knoxville #0312 (amenities list includes RV Dump; address; I-40 & I-75 Exit 369; phone; fuel 24/7)",
+        "title": "TravelCenters of America: Petro Knoxville #0312 (amenities list includes RV Dump; no notices; address; I-40 & I-75 Exit 369; phone; fuel 24/7)",
         "url": "https://www.ta-petro.com/location/tn/petro-knoxville/"
       },
       {
@@ -1065,11 +1069,11 @@
         "url": "https://www.ta-petro.com/location/tn/ta-knoxville-west/"
       },
       {
-        "title": "Pilot Company: Pilot #4598 store page, Niota (its Nearby Locations list gives Pilot #722's services at Exit 369, with no RV dump station)",
-        "url": "https://pilotcompany.com/locations/us/tn/niota/507-hwy-309"
+        "title": "Pilot Company: Pilot #270 store page, Lovell Road (its Nearby Locations list gives Pilot #722's services at Exit 369: RV fuel lanes and RV parking, no RV dump station)",
+        "url": "https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd"
       }
     ],
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-11"
   },
   {
     "id": "tsp-rock-island",
@@ -1786,5 +1790,41 @@
       }
     ],
     "last_checked": "2026-12-04"
+  },
+  {
+    "id": "anderson-county-park",
+    "name": "Anderson County Park campground dump stations",
+    "region": "east",
+    "area": "Norris Lake",
+    "operator": "Anderson County Park System",
+    "kind": "county-park",
+    "where": "Campground, Anderson County Park, on Norris Lake, Andersonville (north of Knoxville)",
+    "address": "2191 Park Lane, Andersonville, TN 37705",
+    "highway": "",
+    "phone": "865-253-3364",
+    "website": "https://www.andersoncountypark.com/acpark/",
+    "status": "check",
+    "status_note": "Anderson County's park system lists two dump stations here. Its short-term camping season ended Dec 1, and it doesn't say whether the dumps stay open in winter, so call first.",
+    "season": "Short-term campsites: Mar 1 – Dec 1. No season posted for the dump stations or the 30 long-term sites.",
+    "hours": "",
+    "access": "The county doesn't say whether you can use the dumps if you aren't camping there.",
+    "fee": "No dump fee posted. Short-term campsites are $30 to $35 a night, plus taxes and fees.",
+    "water": "Not stated for the dump stations. Short-term sites have water and electric hookups.",
+    "notes": "The county lists 40 short-term RV and tent sites and 30 long-term sites. Reservations for short-term sites open Jan 1, and stays are limited to 14 days in a row. The phone above is the park office (call or text); the county lists office hours of 7 a.m. to 3:30 p.m., Monday through Friday.",
+    "sources": [
+      {
+        "title": "Anderson County Park System: Anderson County Park (two dump stations; short-term camping season March 1 – December 1; 40 short-term and 30 long-term sites; hookups; rates; address; phone)",
+        "url": "https://www.andersoncountypark.com/acpark/"
+      },
+      {
+        "title": "Anderson County Park System: Campground Reservations (short-term sites open March through November; reservations open Jan 1; 14-day limit; rates)",
+        "url": "https://www.andersoncountypark.com/campground-reservations/"
+      },
+      {
+        "title": "Anderson County, Tennessee: Parks and Recreation page (the county owns the park system; Anderson County Park's campground; address, phone and office hours)",
+        "url": "https://andersoncountytn.gov/?p=235"
+      }
+    ],
+    "last_checked": "2026-12-11"
   }
 ]
