@@ -49,6 +49,8 @@ These stores don't list an RV dump on their own company's pages:
 
 TA lists one more Knoxville store, TA Knoxville East (#0013), but its page shows no address or amenities, so we couldn't check it. Love's has no travel stop in Knoxville itself; its own list of locations has 19 travel stops in Tennessee.
 
+Heading west on I-40 toward Nashville? The next truck-stop dump we've found is Love's #330 in Baxter (Exit 280), 89 miles from Watt Road. It lists RV Dump Service and is open 24 hours, and our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) has it and the lake campgrounds around it.
+
 Heading north toward Kentucky on I-75? None of the truck stops we checked between Knoxville and the state line lists a dump. Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) has every stop, and our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit across the state.
 
 ## Campgrounds around Knoxville
@@ -111,6 +113,7 @@ On Dec 11 we also read Anderson County Park's own pages and the county governmen
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; read Dec 11, 2026): <https://www.loves.com/locations/796>
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; RV-friendly parking, no RV dump; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
+- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; open 24 hours; read twice Dec 12, 2026): <https://www.loves.com/locations/330>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Knoxville; read Dec 10, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #722, Knoxville, Watt Road, I-40/75 Exit 369 (lists #270, ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/800-watt-rd>

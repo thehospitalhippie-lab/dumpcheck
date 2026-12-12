@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-11-30
+updated: 2026-12-12
 order: 5
 ---
 
@@ -17,7 +17,7 @@ order: 5
 
 ## Why every Corps listing says "call first"
 
-We read all 11 campground pages on Recreation.gov on Nov 28, 2026. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: Lock A and Bumpus Mills on Dec 6, the three on Percy Priest on Dec 9, and the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 12. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
 
 These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
 
@@ -65,7 +65,7 @@ Bumpus Mills is a small campground: 15 sites with water and electric hookups. Re
 
 - **Dale Hollow Damsite** (Celina): Recreation.gov lists a dump station, but says the campground is closed for the 2027 camping season for riverbank slide repairs and drainage improvements. A photo caption says the dump is outside the park area, but the page doesn't say whether it stays open during the work. We'll list it once the Corps says it's open.
 - **Defeated Creek Park** (Cordell Hull Lake, Carthage): its Recreation.gov page doesn't mention a dump station.
-- **Ragland Bottom** (Center Hill Lake, Sparta): its Recreation.gov page doesn't mention a dump station.
+- **Ragland Bottom** (Center Hill Lake, Sparta): its Recreation.gov page doesn't mention a dump station (re-checked Dec 12, 2026).
 - **Roaring River Park** (Cordell Hull Lake, Gainesboro), **Hurricane Bridge** (Center Hill Lake, Smithville) and **Pleasant Grove** (Dale Hollow Lake, Celina): Recreation.gov lists only a day-use group picnic shelter at each (Pleasant Grove's page says no camping), and none mentions a dump station (checked Nov 30, 2026).
 
 ## Still on our list
@@ -78,6 +78,7 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
 - **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round, and our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) lists every station we've confirmed open all winter.
 - **Near Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour truck stop and Cedars of Lebanon State Park.
+- **Near Cookeville?** Our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) pairs the Center Hill, Cordell Hull and Dale Hollow campgrounds with the 24-hour Love's in Baxter (I-40 Exit 280) and the state parks nearby.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## Sources

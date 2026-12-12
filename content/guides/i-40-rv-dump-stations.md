@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-40
 lede: Five truck stops on I-40 list an RV dump: four 24-hour Love's Travel Stops and the Petro at Knoxville's Watt Road exit. The longest stretch with none is 154 miles, from Holladay to Baxter, so plan your stops.
 summary: Five truck stops with a dump (four 24-hour Love's and a Petro), the Corps campgrounds a few miles off, and the stops with none.
-updated: 2026-12-08
+updated: 2026-12-12
 order: 2
 ---
 
@@ -48,7 +48,7 @@ From Exit 126 to Exit 280, no truck stop on I-40 lists an RV dump that we've fou
 
 {{ stations('usace-seven-points', 'loves-mt-juliet-793', 'usace-long-branch', 'usace-floating-mill', 'loves-baxter-330') }}
 
-Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour Love's on I-65 at White House and Cedars of Lebanon State Park, and our [I-65 guide]({{ url('/guides/i-65-rv-dump-stations/') }}) goes exit by exit north and south of town.
+Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour Love's on I-65 at White House and Cedars of Lebanon State Park, and our [I-65 guide]({{ url('/guides/i-65-rv-dump-stations/') }}) goes exit by exit north and south of town. Stopping in Cookeville? Our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) adds the Corps campgrounds on Cordell Hull and Dale Hollow lakes and the state parks around town.
 
 ## East Tennessee: Cookeville to North Carolina
 
@@ -78,14 +78,14 @@ Stopping in Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-s
 
 ## How we checked
 
-We read each truck stop's own page on the Love's, Pilot Company and TravelCenters of America (TA and Petro) websites. Pilot's store pages show only the first few amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Pilot calls the amenity "RV Dump Station"; Petro calls it "RV Dump." We read the Pilot pages and two Love's pages (Memphis and Dickson) on Nov 30, 2026, and the other Love's pages on Nov 29. On Dec 1 we added Love's in Lenoir City and Mt. Juliet and re-read Love's in Baxter and Pilot's two White Pine stores; nothing had changed. On Dec 2 we read all 11 Tennessee pages on TA and Petro's website, each one twice. Petro #0312 at Exit 369 is the only one that lists an RV dump. TA's Knoxville East page shows no address or amenities, so we couldn't place or check it. The same night, Pilot's Niota page still listed no RV dump for Pilot #722 or #270. On Dec 5 we re-read the West Tennessee stops: the Love's pages for Memphis, Jackson and Holladay, Pilot's Jackson and Holladay pages (which give Mason's, Jackson's and the Holladay ONE9's full lists) and TA's Denmark page. None of their dump listings had changed. The campground notes come from Recreation.gov (Nov 28), the Corps' lake page (Nov 10) and the Natchez Trace camping page (Nov 8).
+We read each truck stop's own page on the Love's, Pilot Company and TravelCenters of America (TA and Petro) websites. Pilot's store pages show only the first few amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Pilot calls the amenity "RV Dump Station"; Petro calls it "RV Dump." We read the Pilot pages and two Love's pages (Memphis and Dickson) on Nov 30, 2026, and the other Love's pages on Nov 29. On Dec 1 we added Love's in Lenoir City and Mt. Juliet and re-read Love's in Baxter and Pilot's two White Pine stores; nothing had changed. On Dec 2 we read all 11 Tennessee pages on TA and Petro's website, each one twice. Petro #0312 at Exit 369 is the only one that lists an RV dump. TA's Knoxville East page shows no address or amenities, so we couldn't place or check it. The same night, Pilot's Niota page still listed no RV dump for Pilot #722 or #270. On Dec 5 we re-read the West Tennessee stops: the Love's pages for Memphis, Jackson and Holladay, Pilot's Jackson and Holladay pages (which give Mason's, Jackson's and the Holladay ONE9's full lists) and TA's Denmark page. None of their dump listings had changed. On Dec 12 we re-read Love's in Baxter, Pilot's Cookeville and Gordonsville pages (which give the full lists for Gordonsville, Cookeville, Crossville and Lebanon) and both Cookeville TA pages; none of their dump listings had changed either. The campground notes come from Recreation.gov (Seven Points Dec 9; Long Branch and Floating Mill Dec 12), the Corps' lake page (Nov 10) and the Natchez Trace camping page (Nov 8).
 
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter; read twice Dec 12, 2026): <https://www.loves.com/locations/330>
 - Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
 - Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
@@ -98,8 +98,8 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
     - Pilot #53, Hurricane Mills (lists #1366, #409, #720): <https://pilotcompany.com/locations/us/tn/hurricane-mills/15559-tn-13>
     - Flying J #720, Fairview (lists #409, #53): <https://pilotcompany.com/locations/us/tn/fairview/1420-tn-96-n>
     - Pilot #411, Lebanon (lists #4597): <https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd>
-    - Pilot #4597, Gordonsville (lists #411, #265): <https://pilotcompany.com/locations/us/tn/gordonsville/502-gordonsville-hwy>
-    - ONE9 #265, Cookeville (lists #4597, #114 Crossville, #411): <https://pilotcompany.com/locations/us/tn/cookeville/1111-s-jefferson-ave>
+    - Pilot #4597, Gordonsville (lists #411, #265; re-read twice Dec 12, 2026): <https://pilotcompany.com/locations/us/tn/gordonsville/502-gordonsville-hwy>
+    - ONE9 #265, Cookeville (lists #4597, #114 Crossville, #411; re-read twice Dec 12, 2026): <https://pilotcompany.com/locations/us/tn/cookeville/1111-s-jefferson-ave>
     - Pilot #722, Knoxville, Watt Road (lists #270, #219): <https://pilotcompany.com/locations/us/tn/knoxville/800-watt-rd>
     - Pilot #270, Knoxville, Lovell Road (lists #722, #219): <https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd>
     - Pilot #219, Knoxville, Strawberry Plains Pike (lists #226, #270): <https://pilotcompany.com/locations/us/tn/knoxville/7210-strawberry-plains-pike>
@@ -111,13 +111,13 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - TravelCenters of America, TA and Petro stops on I-40 with no RV dump listed (read Dec 2, 2026):
     - TA Denmark #0245 (Exit 68; re-read Dec 5, 2026): <https://www.ta-petro.com/location/tn/ta-denmark/>
     - Petro Kingston Springs #0349 (Exit 188): <https://www.ta-petro.com/location/tn/petro-kingston-springs/>
-    - TA Express Cookeville #0287 (Exit 288): <https://www.ta-petro.com/location/tn/ta-express-cookeville/>
-    - TA Truck Service Cookeville #0516 (Exit 288): <https://www.ta-petro.com/location/tn/ta-truck-service-cookeville/>
+    - TA Express Cookeville #0287 (Exit 288; re-read twice Dec 12, 2026): <https://www.ta-petro.com/location/tn/ta-express-cookeville/>
+    - TA Truck Service Cookeville #0516 (Exit 288; re-read Dec 12, 2026): <https://www.ta-petro.com/location/tn/ta-truck-service-cookeville/>
     - TA Knoxville West #0269 (Exit 369): <https://www.ta-petro.com/location/tn/ta-knoxville-west/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro pages; read Dec 2, 2026): <https://www.ta-petro.com/location/tn/>
-- Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
+- Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions; read Nov 28 and Dec 9, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Nov 28 and Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read Nov 28 and Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>

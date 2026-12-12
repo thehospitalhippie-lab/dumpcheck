@@ -7,7 +7,7 @@ nav: Winter
 eyebrow: Tennessee · November to March
 lede: 21 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
 summary: 21 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-12-11
+updated: 2026-12-12
 order: 0
 ---
 
@@ -17,7 +17,7 @@ order: 0
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. On Dec 11 we re-read Love's in Loudon and Newport, the Petro at Watt Road and Recreation.gov's Cades Cove page, and added Anderson County Park on Norris Lake. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 11, so the state park notes below come from our last reads of each park's page, and each one gives that date. The other Corps of Engineers campground pages were last read on Nov 28.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. On Dec 11 we re-read Love's in Loudon and Newport, the Petro at Watt Road and Recreation.gov's Cades Cove page, and added Anderson County Park on Norris Lake. On Dec 12 we re-read Love's in Baxter and the six Corps of Engineers campground pages on Center Hill, Cordell Hull and Dale Hollow lakes (Long Branch, Floating Mill, Salt Lick Creek, Lillydale, Obey River and Willow Grove); each still lists a dump station and posts no season. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 12, so the state park notes below come from our last reads of each park's page, and each one gives that date.
 
 ## Open all winter
 
@@ -35,7 +35,7 @@ Five Love's stores in East Tennessee list RV Dump Service and are open 24 hours:
 
 ### Middle Tennessee
 
-Five Love's stores list RV Dump Service and are open 24 hours: White House (I-65 Exit 108, north of Nashville), Mt. Juliet (I-840 Exit 67, east of Nashville), Columbia (I-65 Exit 46, south of Nashville), Hillsboro (I-24 Exit 117, between Manchester and Monteagle) and Baxter (I-40 Exit 280, near Cookeville). Mt. Juliet's page says that store has limited services; the only one it names is shorter Hardee's hours.
+Five Love's stores list RV Dump Service and are open 24 hours: White House (I-65 Exit 108, north of Nashville), Mt. Juliet (I-840 Exit 67, east of Nashville), Columbia (I-65 Exit 46, south of Nashville), Hillsboro (I-24 Exit 117, between Manchester and Monteagle) and Baxter (I-40 Exit 280, near Cookeville). Mt. Juliet's page says that store has limited services; the only one it names is shorter Hardee's hours. Baxter is the only truck-stop dump we found on I-40 from Gordonsville (Exit 258) to Crossville (Exit 320); our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) has the lake campgrounds around it.
 
 When we last read their camping pages, on Nov 9, Rock Island said its Main Campground, where the dump station is, is open year-round. Old Stone Fort said its dump station is open year-round, and that its showers close December through February. Call either park before you drive out.
 
@@ -82,7 +82,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - **Call ahead in a cold snap.** "Open year-round" doesn't promise the water is on in a hard freeze. None of the official pages we read says what happens to a station's water in freezing weather.
 - **Ask about the fee.** Love's and Petro don't post dump prices online, so ask at the register. The Park Service lists no dump fee at Cades Cove or Big South Fork, and Hamilton County posts no separate dump fee at Chester Frost Park.
 - **Rest areas won't help.** The Tennessee Department of Transportation says its rest areas and Welcome Centers have no dump stations. Our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) lists the truck stops that do, and our [I-24]({{ url('/guides/i-24-rv-dump-stations/') }}), [I-26]({{ url('/guides/i-26-rv-dump-stations/') }}), [I-40]({{ url('/guides/i-40-rv-dump-stations/') }}), [I-65]({{ url('/guides/i-65-rv-dump-stations/') }}), [I-75]({{ url('/guides/i-75-rv-dump-stations/') }}), [I-81]({{ url('/guides/i-81-rv-dump-stations/') }}) and [I-840]({{ url('/guides/i-840-rv-dump-stations/') }}) guides go exit by exit.
-- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}), [Memphis]({{ url('/guides/memphis-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
+- **More by area:** our [Smokies]({{ url('/guides/smokies-rv-dump-stations/') }}), [Nashville]({{ url('/guides/nashville-rv-dump-stations/') }}), [Cookeville]({{ url('/guides/cookeville-rv-dump-stations/') }}), [Chattanooga]({{ url('/guides/chattanooga-rv-dump-stations/') }}), [Knoxville]({{ url('/guides/knoxville-rv-dump-stations/') }}), [Memphis]({{ url('/guides/memphis-rv-dump-stations/') }}) and [state park]({{ url('/guides/tennessee-state-park-dump-stations/') }}) guides.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## Sources
@@ -111,7 +111,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Love's, store #629 (White House; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
-- Love's, store #330 (Baxter; read Dec 1, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter; read Dec 1 and twice Dec 12, 2026): <https://www.loves.com/locations/330>
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #344 (Memphis; read Dec 5, 2026): <https://www.loves.com/locations/344>
@@ -135,6 +135,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Recreation.gov, *Poole Knobs* (no season dates; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 6, 2026): <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
 - Recreation.gov, *Bumpus Mills* (Lake Barkley; dump station; no season dates; read Dec 6, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
-- Recreation.gov, Dale Hollow Lake campgrounds (gate hours; read Nov 28, 2026): *Lillydale* <https://www.recreation.gov/camping/campgrounds/232623?tab=info>, *Obey River Park* <https://www.recreation.gov/camping/campgrounds/232654>, *Willow Grove* <https://www.recreation.gov/camping/campgrounds/232747>
+- Recreation.gov, Dale Hollow Lake campgrounds (dump stations; gate hours; no season dates; read Dec 12, 2026): *Lillydale* <https://www.recreation.gov/camping/campgrounds/232623>, *Obey River Park* <https://www.recreation.gov/camping/campgrounds/232654>, *Willow Grove* <https://www.recreation.gov/camping/campgrounds/232747>
+- Recreation.gov, Center Hill and Cordell Hull Lake campgrounds (dump stations; no season dates; read Dec 12, 2026): *Long Branch* <https://www.recreation.gov/camping/campgrounds/232630?tab=info>, *Floating Mill Park* <https://www.recreation.gov/camping/campgrounds/232589?tab=info>, *Salt Lick Creek* <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
 </div>

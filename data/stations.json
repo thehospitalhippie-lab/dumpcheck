@@ -392,7 +392,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $5 per vehicle; Recreation.gov doesn't say whether that applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov lists the dump station with flush toilets, showers and laundry. All 150 family sites have electric hookups. From Carthage, take Highway 25 west 4 miles, Highway 80 north, then Highway 85 east to Gladice, and turn right on Smith Bend Road. The Corps' Cordell Hull Lake office: 615-735-1034.",
     "sources": [
@@ -405,7 +405,7 @@
         "url": "https://www.recreation.gov/camping/gateways/385"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "usace-lillydale",
@@ -424,7 +424,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov says the dump station was added in 2019. Most sites have water and electric hookups. From Byrdstown, take Highway 111 south about 13 miles, turn north on Willow Grove Road (294) at Big Springs Market, go about 13 miles, then turn right on Lillydale Road. The page warns not to rely on GPS alone. The Corps' Dale Hollow Lake office: 931-243-3136.",
     "sources": [
@@ -433,7 +433,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232623"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "usace-obey-river",
@@ -452,7 +452,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov lists the dump station with the campground's amenities and shows it in a photo. Many sites have water and electric hookups. From Byrdstown, take Highway 111 south 3 miles, cross the bridge, then turn right and follow the signs. From Livingston, take Highway 111 north about 15 miles. The Corps' Dale Hollow Lake office: 931-243-3136.",
     "sources": [
@@ -461,7 +461,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232654"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "usace-willow-grove",
@@ -480,7 +480,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether that applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "The Loop 1 shower house is closed for maintenance (three others are open); the notice doesn't mention the dump station. Sites other than tent-only have water and 50-amp electric hookups. From Byrdstown, take Highway 111 south about 13 miles, turn north on Willow Grove Road (294) at Big Springs Market, and go about 16 miles. The Corps' Dale Hollow Lake office: 931-243-3136.",
     "sources": [
@@ -489,7 +489,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232747"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "usace-bumpus-mills",
@@ -540,7 +540,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle; Recreation.gov doesn't say whether that applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov's photo of the dump station says it's before Site 77; the page text doesn't mention it. Most sites have water and electric hookups. From I-40 Exit 273, take Highway 56 south 3.5 miles to Floating Mill Road and follow the signs. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
@@ -553,7 +553,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "usace-long-branch",
@@ -572,7 +572,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "Not listed.",
+    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle; Recreation.gov doesn't say whether that applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov shows the dump station in a photo but doesn't say where it is in the campground. The 60 sites have water and 50-amp electric hookups. From I-40 Exit 268, take Highway 96 west 5 miles to the end of Center Hill Dam, then turn right on Highway 141. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
@@ -585,7 +585,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "loves-white-house-629",
@@ -786,14 +786,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We looked for a closure or construction notice on Love's page on Dec 1, 2026, and found none. If you're nearly full, call the store first.",
+    "notes": "We read Love's page twice on Dec 12, 2026, at two of its addresses, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
     "sources": [
       {
-        "title": "Love's: Store #330, Baxter, TN (amenities list)",
+        "title": "Love's: Store #330, Baxter, TN (amenities list, hours, address, phone)",
         "url": "https://www.loves.com/locations/330"
+      },
+      {
+        "title": "Love's: Love's Travel Stop in Baxter, TN (same store, second address)",
+        "url": "https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "loves-newport-796",

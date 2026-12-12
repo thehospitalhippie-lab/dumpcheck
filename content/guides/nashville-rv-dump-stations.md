@@ -23,7 +23,7 @@ Heading south on I-65? Love's #346 in Columbia (Exit 46) lists RV dump service a
 
 {{ stations('loves-columbia-346', 'loves-hillsboro-764') }}
 
-Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit. Using I-840 to skip town? The Mt. Juliet Love's, at Exit 67, is the only truck-stop dump on it we found, and our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) goes exit by exit around the loop. Heading on to Memphis? See our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}).
+Traveling this winter? See [which Tennessee dump stations stay open all season]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}). Passing through on I-40? The nearest truck-stop dumps we've verified on I-40 are Love's at Holladay (Exit 126) and Baxter (Exit 280, near Cookeville); our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit, and our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) covers Baxter and the lakes around it. Using I-840 to skip town? The Mt. Juliet Love's, at Exit 67, is the only truck-stop dump on it we found, and our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) goes exit by exit around the loop. Heading on to Memphis? See our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}).
 
 ## State park: Cedars of Lebanon
 
@@ -49,7 +49,7 @@ Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west 
 
 ## Not on this page yet
 
-More state parks near Nashville and private RV parks are next on our list. We'll add each one once the park's or business's own page confirms it. For state parks across Tennessee, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}). For Corps of Engineers campgrounds farther out, on Center Hill, Cordell Hull, Dale Hollow and Barkley lakes, see our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
+More state parks near Nashville and private RV parks are next on our list. We'll add each one once the park's or business's own page confirms it. For state parks across Tennessee, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}). For Corps of Engineers campgrounds farther out, on Center Hill, Cordell Hull, Dale Hollow and Barkley lakes, see our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) and, east toward Cookeville, our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}).
 
 ## Sources
 
