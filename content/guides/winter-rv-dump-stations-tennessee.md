@@ -7,7 +7,7 @@ nav: Winter
 eyebrow: Tennessee · November to March
 lede: 21 stations are open all winter, going by their official pages. Two in the Smokies are closed for the season, and most of the rest don't post winter dates, so call first.
 summary: 21 stations open all winter, 2 closed for the season, and which to call first.
-updated: 2026-12-12
+updated: 2026-12-13
 order: 0
 ---
 
@@ -17,7 +17,7 @@ order: 0
 
 ## How we checked
 
-We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. On Dec 11 we re-read Love's in Loudon and Newport, the Petro at Watt Road and Recreation.gov's Cades Cove page, and added Anderson County Park on Norris Lake. On Dec 12 we re-read Love's in Baxter and the six Corps of Engineers campground pages on Center Hill, Cordell Hull and Dale Hollow lakes (Long Branch, Floating Mill, Salt Lick Creek, Lillydale, Obey River and Willow Grove); each still lists a dump station and posts no season. The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 12, so the state park notes below come from our last reads of each park's page, and each one gives that date.
+We re-read the Love's store pages and the Park Service's Smokies pages on Nov 29, 2026, and added Love's in Memphis and Pilot in White Pine on Nov 30. On Dec 1 we added four more Love's stores (Mt. Juliet, Columbia, Charleston and Dyersburg) and re-read Love's in Baxter and Jasper and Pilot in White Pine. On Dec 2 we added the Petro at Knoxville's Watt Road exit and the Park Service's Bandy Creek and Station Camp campgrounds in Big South Fork. On Dec 3 we re-read Love's in Charleston, Loudon and Jasper and the Petro, and added Hamilton County's Chester Frost Park. On Dec 4 we re-read Love's in Jasper and Charleston and Chester Frost Park's pages, and added the City of East Ridge's Camp Jordan Park. On Dec 5 we re-read the four West Tennessee Love's stores (Memphis, Dyersburg, Jackson and Holladay). On Dec 6 we added Love's in Hillsboro (I-24 Exit 117), which we found on Love's own list of its locations, re-read Love's in Jasper, and re-read five Corps of Engineers campground pages on Recreation.gov (Seven Points, Anderson Road, Poole Knobs, Lock A and Bumpus Mills). On Dec 7 we re-read Love's in Mosheim and Newport and Pilot in White Pine. On Dec 8 we re-read Love's in Columbia and White House. On Dec 9 we re-read Love's in Mt. Juliet, and on Dec 10 Love's in Mosheim and Pilot in White Pine. On Dec 11 we re-read Love's in Loudon and Newport, the Petro at Watt Road and Recreation.gov's Cades Cove page, and added Anderson County Park on Norris Lake. On Dec 12 we re-read Love's in Baxter and the six Corps of Engineers campground pages on Center Hill, Cordell Hull and Dale Hollow lakes (Long Branch, Floating Mill, Salt Lick Creek, Lillydale, Obey River and Willow Grove); each still lists a dump station and posts no season. On Dec 13 we re-read the Park Service's Smokies camping page and Recreation.gov's Cosby and Look Rock pages (still no 2027 dates), Big South Fork's 2027 rules for Station Camp (open year-round) and the Love's pages for Charleston, Holladay, Memphis and Dyersburg (no notices). The Tennessee State Parks website didn't load for us on Nov 29 or on any night we tried after that, through Dec 13, so the state park notes below come from our last reads of each park's page, and each one gives that date.
 
 ## Open all winter
 
@@ -88,15 +88,16 @@ These stations' official pages confirm a dump station but give no season, so we 
 ## Sources
 
 <div class="sources" markdown="1">
-- National Park Service, *Frontcountry Camping* (dump stations with potable water; Cades Cove and Smokemont open year-round; Sugarlands station; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Frontcountry Camping* (dump stations with potable water; Cades Cove and Smokemont open year-round; Sugarlands station; read Nov 29 and Dec 13, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
 - National Park Service, *Seasonal Facility Schedule* (year-round campgrounds; main roads open year-round, weather permitting; read Nov 29, 2026): <https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm>
 - Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone; read Nov 29 and Dec 11, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
-- Recreation.gov, *Cosby Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
-- Recreation.gov, *Look Rock Campground* (dump station; read Nov 29, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
+- Recreation.gov, *Cosby Campground* (dump station; no 2027 dates; read Nov 29 and Dec 13, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
+- Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Nov 29 and Dec 13, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de; read Nov 29, 2026): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
 - National Park Service, *Bandy Creek Campground*, Big South Fork (dump station near the registration kiosk; open year-round on the reservation system; park phone; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm>
 - Recreation.gov, *Bandy Creek* (Highway 297 grade warning; read Dec 2, 2026): <https://www.recreation.gov/camping/campgrounds/232506>
 - National Park Service, *Station Camp Campground*, Big South Fork (dump station; open year-round; campers with or without horses; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm>
+- National Park Service, *Station Camp Campground Map and Regs 2027*, Big South Fork (open year-round; gray water to the bathhouse or dump station; read Dec 13, 2026): <https://home.nps.gov/biso/planyourvisit/upload/Station_Camp_Campground_Map_and_Regs_2027.pdf>
 - Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; read twice Dec 3 and again Dec 4, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
 - Hamilton County Parks, Chester Frost Park FAQs (campground open all year; gate closes at 10 p.m.; read Dec 3, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
 - City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; no season posted; read twice Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
@@ -104,7 +105,7 @@ These stations' official pages confirm a dump station but give no season, so we 
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 11, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Love's, store #490 (Jasper; read Dec 6, 2026): <https://loves.com/locations/490>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
-- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
+- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4 and Dec 13, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3 and Dec 11, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #796 (Newport; read Dec 7 and Dec 11, 2026): <https://www.loves.com/locations/796>
@@ -113,9 +114,9 @@ These stations' official pages confirm a dump station but give no season, so we 
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
 - Love's, store #330 (Baxter; read Dec 1 and twice Dec 12, 2026): <https://www.loves.com/locations/330>
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
-- Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #344 (Memphis; read Dec 5, 2026): <https://www.loves.com/locations/344>
-- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, 2026): <https://www.loves.com/locations/641>
+- Love's, store #791 (Holladay; read Dec 5, 2026, and Dec 13 at loves.com): <https://loves.com/locations/791>
+- Love's, store #344 (Memphis; read Dec 5 and Dec 13, 2026): <https://www.loves.com/locations/344>
+- Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5 and Dec 13, 2026): <https://www.loves.com/locations/641>
 - Pilot Company, Pilot Travel Center #412 (White Pine; open 24 hours; store work notice; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, Pilot Travel Center #51 (Greeneville; its Nearby Locations list gives #412's services, including RV Dump Station; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
 - Pilot Company, ONE9 Travel Center #226 (Dandridge; its Nearby Locations list gives #412's services, including RV Dump Station; read Nov 30, 2026): <https://pilotcompany.com/locations/us/tn/dandridge/505-patriot-dr>

@@ -1,12 +1,12 @@
 ---
 title: How to use an RV dump station (without the mess)
-description: A step-by-step guide to emptying your RV's black and gray tanks at a dump station, plus what to keep in your kit and the etiquette that keeps the line moving.
+description: A step-by-step guide to emptying your RV's black and gray tanks at a dump station, what to keep in your kit, and plain answers on fees, gas stations, who can use a campground dump and gray water in Tennessee.
 path: /guides/how-to-use-an-rv-dump-station/
 kind: guide
 eyebrow: How-to
-lede: About ten minutes, gloves on, black tank first. Here's the whole routine.
-summary: Step by step: gloves on, black tank first, rinse, done.
-updated: 2026-11-05
+lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
+summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
+updated: 2026-12-13
 order: 6
 ---
 
@@ -49,6 +49,32 @@ order: 6
 
 {{ rv_programs() }}
 
+## Questions people ask
+
+### Can I dump at a gas station?
+
+Only if it has an RV dump, and most don't. In Tennessee, 14 Love's Travel Stops list RV Dump Service on their own store pages, and Petro's and Pilot's pages list one at the Petro on Knoxville's Watt Road exit and the Pilot in White Pine. Tennessee's rest areas and Welcome Centers don't have dumps, so [here's where to go instead]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
+
+### Do dump stations charge a fee?
+
+Some do, and many official pages don't post a price. The Park Service lists no fee for its dumps in the Smokies and Big South Fork, while Love's, Pilot and Petro don't post dump prices online, so ask at the register. Corps of Engineers pages list no dump fee, but some charge visitors $3 to $5 per vehicle and don't say whether that applies if you only stop to dump.
+
+### Can I use a campground's dump if I'm not camping there?
+
+Often the official page doesn't say. Hamilton County says Chester Frost Park's dump stations are for campers only, and the Park Service, Corps of Engineers and Tennessee State Parks pages we've read don't say either way. Call the campground before you pull in.
+
+### How full should the black tank be before I empty it?
+
+Full or mostly full, says RV maker Airstream, so there's enough liquid to flush the solids out. At a site with a sewer hookup, keep the black valve closed until you dump; Airstream warns that an open valve can clog the hose and back waste up into the RV. The gray valve can stay open at a hookup.
+
+### Can I drain gray water on the ground in Tennessee?
+
+Not in a state park. Tennessee's state park rules, from the Department of Environment and Conservation, ban draining wastes from a trailer or other vehicle anywhere but a place provided for it. The national parks agree: in the Smokies, dish and bath water goes in a utility sink or a dump station, and Big South Fork's campground rules say "Never dump gray water on the ground." We haven't found a statewide rule for other places, so use a dump station or a sewer hookup.
+
+### Are dump stations open in winter?
+
+Some are. Of the stations we list, 21 say they're open all winter, mostly 24-hour truck stops, while Cosby and Look Rock in the Smokies are closed for the season. Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) has the full list.
+
 Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}).
 
 ## Sources
@@ -56,4 +82,11 @@ Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}
 <div class="sources" markdown="1">
 - National Park Service, *Great Smoky Mountains National Park RV Dump Stations* dataset (gray-water rule; copy of the Data.gov record at data.amerigeoss.org): <https://data.amerigeoss.org/dataset/great-smoky-mountains-national-park-rv-dump-stations>
 - Great Smoky Mountains National Park, *RV dump stations* map layer (ArcGIS service): <https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/GRSM_RV_DUMPSTATION1/FeatureServer>
+- Tennessee Department of Environment and Conservation, state park rule 0400-02-02-.22, *Sanitation* (no draining or dumping wastes from a trailer or other vehicle except where a place is provided; copy of the rule text at Cornell's Legal Information Institute, read Dec 13, 2026): <https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0400-02-02-.22>
+- The same rule, second copy (Justia, current through June 26, 2025; read Dec 13, 2026): <https://regulations.justia.com/states/tennessee/title-0400/subtitle-0400-02/chapter-0400-02-02/section-0400-02-02-22>
+- National Park Service, *Station Camp Campground Map and Regs 2027*, Big South Fork (gray water to the bathhouse or dump station, never on the ground; read Dec 13, 2026): <https://home.nps.gov/biso/planyourvisit/upload/Station_Camp_Campground_Map_and_Regs_2027.pdf>
+- Airstream, *Understanding and emptying your RV holding tanks* (wait until the black tank is full or mostly full; don't leave the black valve open at a sewer hookup; read Dec 13, 2026): <https://www.airstream.com/blog/understanding-and-emptying-your-rv-holding-tanks/>
+- Hamilton County Parks, *Chester Frost Park FAQs* (dump stations for campers during their stay; read Dec 4, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
+- Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; read Dec 12, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Fees, store amenities and who may use each dump come from each station's own official page, listed on its card in [the directory]({{ url('/tennessee/') }}).
 </div>
