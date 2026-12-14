@@ -365,7 +365,7 @@
     "notes": "Recreation.gov lists the dump station with the hot showers and boat launch. Sites have 50-amp electric hookups. From Ashland City, take Highway 12 west about 8 miles to Cheap Hill, then turn left on Cheatham Dam Road and go about 4 miles. Recreation.gov's number for the Corps at Cheatham Lock and Dam is 615-792-5697.",
     "sources": [
       {
-        "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions)",
+        "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions; read Dec 14, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232627"
       },
       {
@@ -373,7 +373,7 @@
         "url": "https://recreation.gov/camping/gateways/384"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-14"
   },
   {
     "id": "usace-salt-lick-creek",
@@ -513,7 +513,7 @@
     "notes": "A small campground: 15 sites with water and electric hookups, plus hot showers, a boat ramp and a marina. From Clarksville, take Highway 79 south 20 miles to Highway 120, follow it 10 miles to Bumpus Mills, then take Tobaccoport Road, Oak Hill Road and Forest Trail (Recreation.gov has the turns). The Corps' Lake Barkley office, in Kentucky: 270-362-4236.",
     "sources": [
       {
-        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions)",
+        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions from Clarksville; read Dec 14, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232537"
       },
       {
@@ -521,7 +521,43 @@
         "url": "https://www.recreation.gov/camping/gateways/382"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-14"
+  },
+  {
+    "id": "rjourney-clarksville-rv-resort",
+    "name": "Clarksville RV Resort dump station",
+    "region": "middle",
+    "area": "Clarksville area",
+    "operator": "Clarksville RV Resort (RJourney)",
+    "kind": "private-campground",
+    "where": "Clarksville RV Resort, on Tylertown Road off I-24 Exit 1",
+    "address": "1270 Tylertown Road, Clarksville, TN 37040",
+    "highway": "I-24 Exit 1",
+    "phone": "931-774-7901",
+    "website": "https://rjourney.com/park/tn/clarksville/",
+    "status": "check",
+    "status_note": "The park's own page says the public can use its dump station for $15. It doesn't post dump hours, and it shows the office closed on some weekdays. Call first.",
+    "season": "The park says it's open year-round. No dump hours posted.",
+    "hours": "",
+    "access": "Open to the public for a fee, the park says. Free for registered guests.",
+    "fee": "$15 for the public. Free for registered guests.",
+    "water": "Not stated for the dump station.",
+    "notes": "A private RV park run by RJourney. Its directions: take I-24 Exit 1 (Highway 48, Clarksville/Trenton) and turn onto Tylertown Road; the park is about 1,000 feet down, on the left. The park says it straddles the Kentucky-Tennessee line. RV sites have 30- and 50-amp service, and the park has propane and RV supplies on site. Its page gives two different office schedules (a table shows the office closed Tuesdays and Wednesdays; a note says Wednesdays and Sundays), so call before you go.",
+    "sources": [
+      {
+        "title": "RJourney: Clarksville RV Resort park page (FAQ: dump station open to guests and available to the public for a $15 fee; address; phone; office hours; I-24 Exit 1 directions; read twice Dec 14, 2026)",
+        "url": "https://rjourney.com/park/tn/clarksville/"
+      },
+      {
+        "title": "RJourney: Year-round RV parks near Clarksville (the park operates year-round; dump station free for registered guests and $15 for the public; a mile off I-24 at Exit 1; read Dec 14, 2026)",
+        "url": "https://rjourney.com/explore/year-round-rv-parks-near-clarksville-tn/"
+      },
+      {
+        "title": "RJourney: RV dump stations near Clarksville (the same $15 public-dump answer; read Dec 14, 2026)",
+        "url": "https://rjourney.com/explore/rv-dump-stations-near-clarksville-tn/"
+      }
+    ],
+    "last_checked": "2026-12-14"
   },
   {
     "id": "usace-floating-mill",
@@ -606,10 +642,10 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also lists RV-friendly parking, RV oil changes and RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 8, 2026, and found none.",
+    "notes": "Love's page also lists RV-friendly parking, RV oil changes and RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 14, 2026, and found none.",
     "sources": [
       {
-        "title": "Love's: Store #629, White House, TN (amenities list, I-65 Exit 108 at Highway 76, store open 24 hours, phone, no notice; read twice Dec 8, 2026)",
+        "title": "Love's: Store #629, White House, TN (amenities list, I-65 Exit 108 at Highway 76, store open 24 hours, phone, no notice; read twice Dec 8, 2026, and again Dec 14, 2026)",
         "url": "https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629"
       },
       {
@@ -617,7 +653,7 @@
         "url": "https://www.loves.com/locations/629"
       }
     ],
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-14"
   },
   {
     "id": "loves-jasper-490",
@@ -877,7 +913,7 @@
     "notes": "It's on I-840, not I-40. Love's page says this location has limited services. The only one it names is shorter Hardee's hours (5 a.m. to 10 p.m.), so if you're nearly full, call the store first. Love's page also lists RV-friendly parking, RV oil changes, RV motorhome mechanical and tire service, propane, laundry and a dog park.",
     "sources": [
       {
-        "title": "Love's: Store #793, Mt. Juliet, TN (amenities list, I-840 Exit 67 at Couchville Pike, phone, store open 24 hours, limited-services notice; read Dec 9, 2026)",
+        "title": "Love's: Store #793, Mt. Juliet, TN (amenities list, I-840 Exit 67 at Couchville Pike, phone, store open 24 hours, limited-services notice; read Dec 9 and Dec 14, 2026)",
         "url": "https://www.loves.com/locations/793"
       },
       {
@@ -885,7 +921,7 @@
         "url": "https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793"
       }
     ],
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-14"
   },
   {
     "id": "loves-columbia-346",
@@ -994,18 +1030,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "Love's page also lists RV-friendly parking, a dog park, RV oil changes and RV motorhome mechanical and tire service.",
+    "notes": "Love's page also lists RV-friendly parking, a dog park, RV oil changes and RV motorhome mechanical and tire service. We looked for a closure or limited-services notice on Dec 14, 2026, and found none.",
     "sources": [
       {
-        "title": "Love's: Store #764, Hillsboro, TN (amenities list, I-24 Exit 117, phone, open 24 hours)",
+        "title": "Love's: Store #764, Hillsboro, TN (amenities list, I-24 Exit 117, phone, store open 24 hours, no notice; read Dec 14, 2026)",
         "url": "https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764"
       },
       {
-        "title": "Love's: All Locations (lists store #764 among its 19 Tennessee travel stops)",
+        "title": "Love's: All Locations (lists store #764 among its 19 Tennessee travel stops; read Dec 14, 2026)",
         "url": "https://www.loves.com/location-and-fuel-price-search/all-locations"
       }
     ],
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-14"
   },
   {
     "id": "pilot-white-pine-412",
