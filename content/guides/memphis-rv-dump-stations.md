@@ -49,7 +49,7 @@ North of the city, Meeman-Shelby Forest's dump station serves the campsites that
 Love's #244 at I-40 Exit 87 is the 24-hour choice. Next door at Exit 85, Pilot #366 doesn't list an RV dump, and neither does TA #0245 at Denmark (Exit 68). South of Jackson on US-45, Love's #694 at Highway 57 in Eastview is open 24 hours, but its page doesn't list RV dump service either. Two state parks nearby have campground dump stations, but call first (checked Nov 8):
 
 - **Chickasaw State Park, near Henderson, south of Jackson:** the dump station is in the Main Campground. Its sites have water and sewer hookups, and some fit rigs up to 94 feet. The park's tent and wrangler (horse) campgrounds are closed for renovations; the notice doesn't mention the Main Campground.
-- **Natchez Trace State Park, Wildersville, off I-40 on Highway 114:** Cub Lake Campground 1 has a dump station. It's open seasonally, the park doesn't post its dates, and it has a strict 25-foot RV limit. The park's other two dump stations, at Cub Lake Campground 2 and the Wrangler Campground, are in campgrounds closed for renovations.
+- **Natchez Trace State Park, Wildersville, off I-40 on Highway 114:** Cub Lake Campground 1 has a dump station. It's open seasonally, the park doesn't post its dates, and it has a strict 25-foot RV limit. The park's other two dump stations, at Cub Lake Campground 2 and the Wrangler Campground, are in campgrounds closed for renovations. It isn't on the Natchez Trace Parkway, whose campgrounds have no dump stations; see our [Natchez Trace guide]({{ url('/guides/natchez-trace-parkway-rv-dump-stations/') }}).
 
 {{ stations('tsp-chickasaw', 'tsp-natchez-trace-cub-lake') }}
 
@@ -132,4 +132,5 @@ The Tennessee State Parks website didn't load for us on Dec 5, or on any night w
 - Tennessee State Parks, *Nathan Bedford Forrest Camping* (Happy Hollow Campground closed for renovations; read Nov 10, 2026): <https://tnstateparks.com/parks/nathan-bedford-forrest/camping>
 - Tennessee State Parks, *Big Hill Pond Camping* (no dump station; campground closed for renovations; read Nov 10, 2026): <https://tnstateparks.com/parks/big-hill-pond/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; Memphis Welcome Centers; two-hour limit; read Dec 5, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

@@ -26,7 +26,7 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 
 Love's and TA's own lists show no other store of theirs on this stretch, and Pilot's lists turned up only the Cornersville store.
 
-**Off the road:** David Crockett State Park, in Lawrenceburg, has a campground dump station. Lawrenceburg is west of Pulaski on US-64, which crosses I-65 at Exit 14. When we last read the park's page, on Nov 8, it gave Campground 1's season as Mar 1 to Nov 3 and said Campground 2 is open year-round, but it didn't say which one has the dump. Call first. Henry Horton State Park, in Chapel Hill, doesn't list a dump station on its camping page, and its RV sites have no sewer hookups, so don't plan on it.
+**Off the road:** David Crockett State Park, in Lawrenceburg, has a campground dump station. Lawrenceburg is west of Pulaski on US-64, which crosses I-65 at Exit 14. When we last read the park's page, on Nov 8, it gave Campground 1's season as Mar 1 to Nov 3 and said Campground 2 is open year-round, but it didn't say which one has the dump. Call first. The park is also 15 miles east of the Natchez Trace Parkway on US-64, and our [Natchez Trace guide]({{ url('/guides/natchez-trace-parkway-rv-dump-stations/') }}) covers the parkway, whose campgrounds have no dump stations. Henry Horton State Park, in Chapel Hill, doesn't list a dump station on its camping page, and its RV sites have no sewer hookups, so don't plan on it.
 
 {{ station('tsp-david-crockett') }}
 
@@ -82,4 +82,6 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas* (no dump stations at any Welcome Center or rest area; I-65 Welcome Centers #27 at mile 3.0 and #28 at mile 121.0; two-hour limit; no overnight parking; page updated May 28, 2026; read Dec 8, 2026): <https://www.tn.gov/tdot/central-services/welcome-centers---rest-areas.html>
 - Tennessee State Parks, *David Crockett Camping* (dump station; Campground 1 season Mar 1 to Nov 3; Campground 2 open year-round; read Nov 8, 2026): <https://tnstateparks.com/parks/david-crockett/camping>
 - Tennessee State Parks, *Henry Horton Camping* (no dump station listed; no sewer hookups; read Nov 9, 2026): <https://tnstateparks.com/parks/henry-horton/camping>
+- National Park Service, Natchez Trace Parkway, *Campgrounds on or Adjacent to the Parkway* (David Crockett State Park, milepost 369.9, 15 miles east on US-64; updated Sept 14, 2026; read Dec 15, 2026): <https://home.nps.gov/natr/planyourvisit/campgrounds-on-or-adjacent-to-the-parkway.htm>
+- National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

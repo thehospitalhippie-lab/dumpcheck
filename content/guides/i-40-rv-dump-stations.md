@@ -37,6 +37,7 @@ From Exit 126 to Exit 280, no truck stop on I-40 lists an RV dump that we've fou
 - **Exit 172, Dickson:** Pilot #409 doesn't list one.
 - **Exit 182, Fairview:** Flying J #720 lists RV fuel lanes and RV parking, but no RV dump.
 - **Exit 188, Kingston Springs:** Petro #0349 doesn't list one.
+- **Exit 192, McCrory Lane:** the Park Service's way to the Natchez Trace Parkway's north end, about 5 miles away. The parkway's campgrounds have no dump stations; our [Natchez Trace guide]({{ url('/guides/natchez-trace-parkway-rv-dump-stations/') }}) has where to dump off it.
 - **Exit 221B, Hermitage:** Seven Points Campground on J. Percy Priest Lake has a dump station. It's seasonal, and when we last read the Corps' lake page, on Nov 10, it showed only the 2024 season, which ended Oct 31.
 - **Detour onto I-840, Mt. Juliet:** Love's #793, at I-840 Exit 67 (Couchville Pike), lists RV Dump Service and is open 24 hours. It's not on I-40, so check your route. Its page says the store has limited services; the only one it names is shorter Hardee's hours. I-840 leaves I-40 at Exit 176 and rejoins it at Exit 235, and our [I-840 guide]({{ url('/guides/i-840-rv-dump-stations/') }}) goes exit by exit around the loop.
 - **Exit 238, Lebanon:** Pilot #411 lists RV fuel lanes, but no RV dump.
@@ -121,4 +122,6 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- National Park Service, *Northern Terminus* of the Natchez Trace Parkway (about 5 miles on McCrory Lane from I-40; updated Apr 19, 2021; read Dec 15, 2026): <https://www.nps.gov/places/northern-terminus.htm>
+- National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>
