@@ -242,11 +242,11 @@
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
     "fee": "Not listed.",
     "water": "The campground has drinking water.",
-    "notes": "The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
+    "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Seven Points, Tennessee (dump station, drinking water, no season dates; read Dec 9, 2026)",
-        "url": "https://recreation.gov/camping/campgrounds/232702"
+        "title": "Recreation.gov: Seven Points, Tennessee (dump station, drinking water, no season dates, no drive-throughs Friday to Sunday; read Dec 16, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232702?tab=info"
       },
       {
         "title": "Recreation.gov: J. Percy Priest Lake (managed by the U.S. Army Corps of Engineers)",
@@ -261,7 +261,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "usace-anderson-road",
@@ -285,7 +285,7 @@
     "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Anderson Road Campground (dump station, drinking water, no season dates; read Dec 9, 2026)",
+        "title": "Recreation.gov: Anderson Road Campground (dump station, drinking water, no season dates; read Dec 16, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232515"
       },
       {
@@ -301,7 +301,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "usace-poole-knobs",
@@ -325,8 +325,12 @@
     "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, no season dates; read Dec 9, 2026)",
+        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, no season dates)",
         "url": "https://recreation.gov/camping/campgrounds/232677"
+      },
+      {
+        "title": "Recreation.gov: Poole Knobs availability page (same campground details: dump station, drinking water, no season dates, no drive-throughs Friday to Sunday; read Dec 16, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232677/availability"
       },
       {
         "title": "Recreation.gov: J. Percy Priest Lake (managed by the U.S. Army Corps of Engineers)",
@@ -341,7 +345,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "usace-lock-a",
@@ -745,7 +749,7 @@
         "url": "https://www.loves.com/locations/787"
       }
     ],
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "loves-jackson-244",
@@ -769,11 +773,15 @@
     "notes": "Love's page also lists RV-friendly parking and RV motorhome mechanical and tire service.",
     "sources": [
       {
-        "title": "Love's: Store #244, Jackson, TN (amenities list, I-40 Exit 87, phone)",
+        "title": "Love's: Store #244, Jackson, TN (amenities list, I-40 Exit 87, phone, open 24 hours; read Dec 16, 2026, at its long address)",
+        "url": "https://www.loves.com/locations/tn/jackson/loves-travel-stop-jackson-244"
+      },
+      {
+        "title": "Love's: Store #244 (same store page at its short address)",
         "url": "https://www.loves.com/locations/244"
       }
     ],
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "loves-holladay-791",
@@ -885,11 +893,15 @@
     "notes": "It's on I-240, not I-40. Love's page also lists RV motorhome mechanical and tire service.",
     "sources": [
       {
-        "title": "Love's: Store #344, Memphis, TN (amenities list, I-240 Exit 21, phone)",
+        "title": "Love's: Store #344, Memphis, TN (amenities list, I-240 Exit 21, phone, open 24 hours)",
         "url": "https://www.loves.com/locations/344"
+      },
+      {
+        "title": "Love's: Store #344 (same store page at its long address; read as a second check)",
+        "url": "https://www.loves.com/locations/tn/memphis/loves-travel-stop-memphis-344"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "loves-mt-juliet-793",
@@ -1009,7 +1021,7 @@
         "url": "https://www.loves.com/locations/641"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "loves-hillsboro-764",
@@ -1077,7 +1089,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy"
       }
     ],
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-16"
   },
   {
     "id": "petro-knoxville-312",

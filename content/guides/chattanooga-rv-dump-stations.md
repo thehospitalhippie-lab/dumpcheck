@@ -7,7 +7,7 @@ nav: Chattanooga
 eyebrow: Chattanooga area
 lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-06
+updated: 2026-12-16
 order: 5
 ---
 
@@ -70,6 +70,10 @@ Our [I-24 guide]({{ url('/guides/i-24-rv-dump-stations/') }}) goes exit by exit 
 
 Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit from Georgia to Kentucky.
 
+## Downtown: I-124 (US 27)
+
+TDOT calls part of US 27 in Chattanooga I-124. We found no truck-stop dump on it. None of the truck-stop chains we check has a store in Chattanooga itself, and TDOT lists no Welcome Center or rest area on I-124. From downtown, the 24-hour dumps we've verified are the two Love's above, at Jasper (I-24 Exit 158) and Charleston (I-75 Exit 33).
+
 ## Before you go
 
 - **Ask about the fee.** Love's doesn't post dump prices online. Hamilton County posts no separate dump fee at Chester Frost Park, but you have to be camping there. East Ridge and Tennessee State Parks don't post one for Camp Jordan or Harrison Bay.
@@ -84,12 +88,15 @@ We read the Love's store pages for Jasper, Charleston and Christiana on Dec 4, 2
 
 On Dec 4 we also read Hamilton County's Chester Frost Park pages, the City of East Ridge's Camp Jordan booking pages (the RV Camping Lot page twice) and the city's directory. The Tennessee State Parks website didn't load for us on Dec 4, so the Harrison Bay and Old Stone Fort notes come from our last reads of each park's page, on Nov 10 and Nov 9. The Loudon and Niota notes come from our Dec 3 reads for the I-75 guide.
 
+On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124 (US 27)" in announcing a landscaping project on US 27 from 6th Street to Riverfront Parkway. TDOT's table of Welcome Centers and rest areas (updated May 28, 2026; read Dec 16) lists none on I-124; in Hamilton County it lists only the Welcome Centers on I-24 and I-75 near the Georgia line, and it says none has a dump station. Love's list of its locations (a copy saved Dec 15) still has no store in Chattanooga, and neither does Pilot's directory of its 25 Tennessee locations (a copy saved Nov 3) or TA and Petro's list of 11 (read Dec 14). The Tennessee State Parks website still didn't load for us on Dec 16.
+
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4 and Dec 6, 2026): <https://loves.com/locations/490>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
-- Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
+- Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026; a copy saved Dec 15 shows the same 19): <https://www.loves.com/location-and-fuel-price-search/all-locations>
+- Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Chattanooga; copy saved Nov 3, 2026): <https://pilotcompany.com/locations/directory/us/tn>
 - Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4, 2026): <https://www.loves.com/locations/364>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
@@ -100,7 +107,7 @@ On Dec 4 we also read Hamilton County's Chester Frost Park pages, the City of Ea
     - Pilot #4598, Niota, I-75 Exit 56 (shows eight amenities, none an RV dump; read Dec 3, 2026): <https://pilotcompany.com/locations/us/tn/niota/507-hwy-309>
 - Pilot Flying J, Pilot Travel Center #4599 (Monteagle, I-24 Exit 135; open 24 hours; full amenities list, no RV dump; read twice Dec 4, 2026): <https://locations.pilotflyingj.com/us/tn/monteagle/640-dixie-lee-avenue>
 - TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; no RV dump listed; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
-- TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/>
+- TravelCenters of America, Tennessee locations (11 TA and Petro locations, none in Chattanooga; read Dec 4 and Dec 14, 2026): <https://www.ta-petro.com/location/tn/>
 - Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; 228 sites; no sewer hookups; check-in; read Dec 4, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
 - Hamilton County Parks, Chester Frost Park FAQs (dump stations for campers during their stay; gate closes at 10 p.m.; read Dec 4, 2026): <https://parks.hamiltontn.gov/FAQ.aspx?QID=161>
 - Hamilton County Parks, *Chester Frost Park* (alert names only Vandergriff Park; read Dec 4, 2026): <https://parks.hamiltontn.gov/166/Chester-Frost-Park>
@@ -110,4 +117,6 @@ On Dec 4 we also read Hamilton County's Chester Frost Park pages, the City of Ea
 - Tennessee State Parks, *Harrison Bay Camping* (one central dump station in the Main Campground; read Nov 10, 2026): <https://tnstateparks.com/parks/harrison-bay/camping>
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas* (table by route and mile; in Hamilton County, Welcome Centers on I-24 and I-75 near the Georgia line; none on I-124; no dump stations at any; updated May 28, 2026; read Dec 16, 2026): <https://tn.gov/tdot/maintenance/welcome-center---rest-areas.html>
+- Tennessee Department of Transportation, *TDOT Awards I-124 (US 27) Landscaping Project in Hamilton County* (March 26, 2024; project on US 27 from 6th Street to Riverfront Parkway; read Dec 16, 2026): <https://tn.gov/tdot/news/2024/3/26/tdot-awards-i-124--us-27--landscaping-project-in-hamilton-county.html>
 </div>

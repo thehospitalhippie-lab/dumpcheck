@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-12-14
+updated: 2026-12-16
 order: 5
 ---
 
@@ -17,13 +17,13 @@ order: 5
 
 ## Why every Corps listing says "call first"
 
-We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 9, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 12, and Lock A and Bumpus Mills on Dec 14. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 12, and Lock A and Bumpus Mills on Dec 14. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
 
 These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
 
 ## J. Percy Priest Lake (Nashville)
 
-Seven Points, Anderson Road and Poole Knobs are east and southeast of downtown Nashville. Recreation.gov says each has drinking water and a dump station. Seven Points is closest to I-40 (Exit 221B). Anderson Road and Poole Knobs don't allow drive-throughs on Fridays, Saturdays and Sundays, so on a weekend, call before you pull in just to dump.
+Seven Points, Anderson Road and Poole Knobs are east and southeast of downtown Nashville. Recreation.gov says each has drinking water and a dump station. Seven Points is closest to I-40 (Exit 221B). None of the three allows drive-throughs on Fridays, Saturdays or Sundays, so on a weekend, call before you pull in just to dump.
 
 When we last read the Corps' lake page, on Nov 10, it showed only the 2024 seasons. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Recreation.gov lists 615-889-1975 for the lake.
 
@@ -85,9 +85,11 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 ## Sources
 
 <div class="sources" markdown="1">
-- Recreation.gov, *Seven Points (TN)* (dump station, drinking water, I-40 Exit 221B directions): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
+- Recreation.gov, *Seven Points (TN)* (dump station, drinking water, no weekend drive-throughs, I-40 Exit 221B directions; read Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Recreation.gov, *Anderson Road Campground* (dump station, drinking water, no weekend drive-throughs): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
+- Recreation.gov, *Anderson Road Campground*, plain address (same details; read Dec 16, 2026): <https://recreation.gov/camping/campgrounds/232515>
 - Recreation.gov, *Poole Knobs* (dump station, drinking water, no weekend drive-throughs): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs*, availability page (same details; read Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
 - Recreation.gov, *J Percy Priest Lake* (managed by the U.S. Army Corps of Engineers; lake phone): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, *Vacationers invited to go camping in the Cumberland River basin* (April 3, 2015): <https://www.army.mil/article/145824/Vacationers_invited_to_go_camping_in_the_Cumberland_River_basin>
