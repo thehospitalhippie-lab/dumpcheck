@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-40
 lede: Five truck stops on I-40 list an RV dump: four 24-hour Love's Travel Stops and the Petro at Knoxville's Watt Road exit. The longest stretch with none is 154 miles, from Holladay to Baxter, so plan your stops.
 summary: Five truck stops with a dump (four 24-hour Love's and a Petro), the Corps campgrounds a few miles off, and the stops with none.
-updated: 2026-12-12
+updated: 2026-12-17
 order: 2
 ---
 
@@ -61,6 +61,7 @@ Between Exit 280 and Exit 432, the one truck stop on I-40 we've found with an RV
 - **Exit 374, Knoxville (Lovell Road):** Pilot #270 doesn't list one.
 - **Detour south on I-75:** Love's #861 in Loudon, at I-75 Exit 72, lists RV Dump Service and is open 24 hours. I-75 splits from I-40 just west of Knoxville. Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit.
 - **Exit 398, Knoxville:** Pilot #219 doesn't list one.
+- **Exit 407, Sevierville (TN-66):** the Park Service's way to Gatlinburg, through Sevierville and Pigeon Forge. Love's and Pilot have no store in Sevierville, Kodak, Pigeon Forge or Gatlinburg, and none of TA and Petro's Tennessee locations is named for those towns. In the national park, the Park Service lists a dump across from Sugarlands Visitor Center, near Gatlinburg (call first), and Cades Cove Campground is open year-round; our [Pigeon Forge and Gatlinburg guide]({{ url('/guides/pigeon-forge-gatlinburg-rv-dump-stations/') }}) has both.
 - **Exit 417, Dandridge:** ONE9 #226 doesn't list one.
 - **Detour north on I-81:** Pilot #412, at I-81 Exit 4 in White Pine, lists an RV dump station. Its page says store and fuel work is underway and some amenities are temporarily unavailable, without saying which, so call first. Pilot #4596, at the same exit, doesn't list one. Our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) goes exit by exit from there to Virginia.
 - **Exit 432, Newport:** Love's #796 lists RV Dump Service.
@@ -123,5 +124,7 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
 - National Park Service, *Northern Terminus* of the Natchez Trace Parkway (about 5 miles on McCrory Lane from I-40; updated Apr 19, 2021; read Dec 15, 2026): <https://www.nps.gov/places/northern-terminus.htm>
+- National Park Service, Great Smoky Mountains, *Directions* (I-40 Exit 407 to TN-66 South, then US-441 through Sevierville and Pigeon Forge into the park; last updated Aug 11, 2022; copy saved Dec 5, 2026): <https://www.nps.gov/grsm/planyourvisit/directions.htm>
+- Love's, *All Locations* and Pilot Company, *Pilot Flying J Locations in Tennessee* (19 Love's travel stops and 25 Pilot, Flying J and ONE9 stores in Tennessee, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copies saved Dec 16, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations> and <https://pilotcompany.com/locations/directory/us/tn>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

@@ -25,8 +25,8 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
-        "title": "Recreation.gov: Cades Cove Campground (open year-round; off-season sites by reservation; office staffing; phone)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232488?tab=info"
+        "title": "Recreation.gov: Cades Cove Campground (open year-round; off-season sites by reservation only; office staffed only part of the time November through April; phone; about 9 miles from Townsend)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232488"
       },
       {
         "title": "National Park Service: Seasonal Facility Schedule, Great Smoky Mountains (Cades Cove and Smokemont open year-round; the other campgrounds close seasonally)",
@@ -41,7 +41,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "grsm-sugarlands",
@@ -73,7 +73,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "grsm-cosby",
@@ -88,7 +88,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 13, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 17, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
     "season": "Seasonal. Expected 2026 season: May 15 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -101,8 +101,8 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
-        "title": "Recreation.gov: Cosby Campground (dump station, drinking water)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232479?tab=info"
+        "title": "Recreation.gov: Cosby Campground (dump station at the campground; no 2027 dates posted)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232479"
       },
       {
         "title": "National Park Service: Smokies Guide, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de)",
@@ -113,7 +113,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "grsm-look-rock",
@@ -717,7 +717,7 @@
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "loves-mosheim-787",
@@ -865,11 +865,15 @@
     "notes": "Love's page also lists RV hookups, RV-friendly parking (4 back-in spaces), RV oil changes and RV motorhome mechanical and tire service. I-81 begins at I-40 west of here, near Dandridge.",
     "sources": [
       {
-        "title": "Love's: Store #796, Newport, TN (amenities list, I-40 Exit 432 eastbound / 432B westbound, phone, store open 24 hours, no notices)",
+        "title": "Love's: Store #796, Newport, TN (amenities list incl. RV Dump Service, RV hookup and 4 back-in RV spaces; Exit 432 EB / 432B WB on I-40; phone; store open 24 hours; no notices)",
+        "url": "https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796"
+      },
+      {
+        "title": "Love's: Store #796 (same store page at its short address)",
         "url": "https://www.loves.com/locations/796"
       }
     ],
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "loves-memphis-344",
@@ -1125,7 +1129,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd"
       }
     ],
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-17"
   },
   {
     "id": "tsp-rock-island",
@@ -1877,6 +1881,6 @@
         "url": "https://andersoncountytn.gov/?p=235"
       }
     ],
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-17"
   }
 ]

@@ -6,7 +6,7 @@ kind: guide
 eyebrow: How-to
 lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
 summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
-updated: 2026-12-14
+updated: 2026-12-17
 order: 6
 ---
 
@@ -55,6 +55,10 @@ order: 6
 
 Only if it has an RV dump, and most don't. In Tennessee, 14 Love's Travel Stops list RV Dump Service on their own store pages, and Petro's and Pilot's pages list one at the Petro on Knoxville's Watt Road exit and the Pilot in White Pine. Tennessee's rest areas and Welcome Centers don't have dumps, so [here's where to go instead]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 
+### Can I dump at Camping World?
+
+Don't plan on it. On Dec 17 we read the pages for five Camping World stores in Tennessee, in Chattanooga, Jackson, Kodak, Murfreesboro and Nashville, and none lists a dump station among its services. All five list propane, so you can fill a tank there, but plan to dump at a truck stop or campground.
+
 ### Do dump stations charge a fee?
 
 Some do, and many official pages don't post a price. The Park Service lists no fee for its dumps in the Smokies and Big South Fork, while Love's, Pilot and Petro don't post dump prices online, so ask at the register. Corps of Engineers pages list no dump fee, but some charge visitors $3 to $5 per vehicle and don't say whether that applies if you only stop to dump. One private RV park we list posts a price: Clarksville RV Resort charges the public $15, and its guests dump free.
@@ -89,6 +93,12 @@ Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}
 - Hamilton County Parks, *Chester Frost Park FAQs* (dump stations for campers during their stay; read Dec 4, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
 - RJourney, *Clarksville RV Resort* park page (dump station open to guests and to the public for a $15 fee; read twice Dec 14, 2026): <https://rjourney.com/park/tn/clarksville/>
 - RJourney, *Year-round RV parks near Clarksville* (dump station free for registered guests, $15 for the public; read Dec 14, 2026): <https://rjourney.com/explore/year-round-rv-parks-near-clarksville-tn/>
+- Camping World store pages in Tennessee (each lists the store's services, including propane; none lists a dump station; read Dec 17, 2026):
+    - Chattanooga, 6728 Ringgold Road: <https://rv.campingworld.com/dealer/chattanooga-tennessee>
+    - Jackson, 1523 Vann Drive: <https://rv.campingworld.com/dealer/jackson-tennessee>
+    - Kodak, 210 East Dumplin Valley Road: <https://rv.campingworld.com/dealer/kodak-tennessee>
+    - Murfreesboro, 1005 Beasie Road: <https://rv.campingworld.com/dealer/murfreesboro-tennessee>
+    - Nashville, 2618 Music Valley Drive: <https://rv.campingworld.com/dealer/nashville-tennessee>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; read Dec 12, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
 - Fees, store amenities and who may use each dump come from each station's own official page, listed on its card in [the directory]({{ url('/tennessee/') }}).
 </div>

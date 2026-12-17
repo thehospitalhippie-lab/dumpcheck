@@ -19,7 +19,7 @@ order: 3
 
 {{ stations('grsm-cades-cove', 'grsm-sugarlands', 'grsm-cosby', 'grsm-look-rock') }}
 
-Coming from Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the truck stops and campgrounds around town.
+Coming from Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the truck stops and campgrounds around town. Staying in Pigeon Forge, Gatlinburg or Sevierville? Our [Pigeon Forge and Gatlinburg guide]({{ url('/guides/pigeon-forge-gatlinburg-rv-dump-stations/') }}) has the nearest 24-hour truck-stop dumps on I-40 and what we checked in town.
 
 ## Winter at Cades Cove
 
