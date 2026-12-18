@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-12-16
+updated: 2026-12-18
 order: 5
 ---
 
@@ -17,7 +17,7 @@ order: 5
 
 ## Why every Corps listing says "call first"
 
-We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 12, and Lock A and Bumpus Mills on Dec 14. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 18, and Lock A and Bumpus Mills on Dec 14. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
 
 These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
 
@@ -70,12 +70,13 @@ Bumpus Mills is a small campground: 15 sites with water and electric hookups. Re
 
 ## Still on our list
 
-Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov pages don't mention a dump station, so we'll add each one only if another official page confirms one.
+Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov pages don't mention a dump station (Cages Bend's still didn't on Dec 18, 2026), so we'll add each one only if another official page confirms one.
 
 ## Before you go
 
 - **Call the campground.** Ask if it's open, if the dump is working, if there's a fee and if you can use it when you aren't camping there. Each card has the number.
 - **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
+- **Bring a card.** Long Branch and Floating Mill say payments are by credit card only, and the day-use pay stations at Lillydale and Obey River take only credit cards.
 - **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round, and our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) lists every station we've confirmed open all winter.
 - **Near Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour truck stop and Cedars of Lebanon State Park.
 - **Near Clarksville?** Our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }}) pairs Bumpus Mills and Lock A with an RV park off I-24 Exit 1 that lets the public dump for $15.
@@ -94,18 +95,19 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, *Vacationers invited to go camping in the Cumberland River basin* (April 3, 2015): <https://www.army.mil/article/145824/Vacationers_invited_to_go_camping_in_the_Cumberland_River_basin>
 - Recreation.gov, *Lock A* (Cheatham Lake; dump station, reservable sites only; re-read Dec 14, 2026): <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
-- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station, drinking water, limited cell service): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 268 directions): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 273 directions): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
+- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station, drinking water, limited cell service; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 268 directions, credit cards only; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 273 directions, credit cards only; read twice Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
 - Tennessee State Parks, *Edgar Evins Camping* (dump station; about 20 sites open year-round; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
-- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019, drinking water, gate hours): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
-- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station, drinking water, gate hours): <https://www.recreation.gov/camping/campgrounds/232654>
-- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station, drinking water, gate hours, shower house notice): <https://www.recreation.gov/camping/campgrounds/232747>
+- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019, drinking water, gate hours, credit-card-only day-use pay station; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
+- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station, drinking water, gate hours, credit-card-only day-use pay station; read twice Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232654>
+- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station, drinking water, gate hours, shower house notice; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232747>
 - Recreation.gov, *Dale Hollow Lake* (managed by the U.S. Army Corps of Engineers; lake office phone): <https://www.recreation.gov/camping/gateways/386>
 - Recreation.gov, *Bumpus Mills* (Lake Barkley; dump station, hookups, Lake Barkley office phone; re-read Dec 14, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
 - Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232684?tab=info>
+- Recreation.gov, *Cages Bend* (Old Hickory Lake; no dump station mentioned; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232539>
 - Recreation.gov, *Roaring River Park* (Cordell Hull Lake; day-use group shelter, no dump station listed; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232693?tab=info>
 - Recreation.gov, *Hurricane Bridge* (Center Hill Lake; day-use picnic shelter, no dump station listed; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/234087?tab=info>
 - Recreation.gov, *Pleasant Grove Recreation Area* (Dale Hollow Lake; day use only, no camping; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232675>

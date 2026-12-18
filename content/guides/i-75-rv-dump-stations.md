@@ -64,7 +64,7 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #364 (Charleston, I-75 Exit 33; open 24 hours; read Dec 3, 2026): <https://www.loves.com/locations/364>
+- Love's, store #364 (Charleston, I-75 Exit 33; open 24 hours; read Dec 3 and twice Dec 18, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon, I-75 Exit 72; open 24 hours; RV hookup; read Dec 3, 2026): <https://www.loves.com/locations/861>
 - Love's, store #490 (Jasper, I-24 Exit 158; open 24 hours; read Dec 3, 2026): <https://loves.com/locations/490>
 - Pilot Company store pages, read Dec 3, 2026. Each page's Nearby Locations section lists the full services of three other stores:

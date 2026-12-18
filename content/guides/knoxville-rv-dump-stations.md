@@ -116,7 +116,7 @@ On Dec 17, 2026, we re-read the Petro's page, Love's pages for Loudon and Newpor
 - Love's, store #796 at its long address (same page; no notice; read Dec 17, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; RV-friendly parking, no RV dump; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
-- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; open 24 hours; read twice Dec 12, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; open 24 hours; read twice Dec 12, 2026, and again Dec 18): <https://www.loves.com/locations/330>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Knoxville; read Dec 10, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #722, Knoxville, Watt Road, I-40/75 Exit 369 (lists #270, ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/800-watt-rd>

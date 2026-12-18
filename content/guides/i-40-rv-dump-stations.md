@@ -87,7 +87,7 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 <div class="sources" markdown="1">
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #330 (Baxter; read twice Dec 12, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter; read twice Dec 12, 2026, and again Dec 18): <https://www.loves.com/locations/330>
 - Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
 - Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
@@ -118,8 +118,8 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
     - TA Knoxville West #0269 (Exit 369): <https://www.ta-petro.com/location/tn/ta-knoxville-west/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro pages; read Dec 2, 2026): <https://www.ta-petro.com/location/tn/>
 - Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions; read Nov 28 and Dec 9, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Nov 28 and Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read Nov 28 and Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Nov 28, Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read Nov 28, Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>

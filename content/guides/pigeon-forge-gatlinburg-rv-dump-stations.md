@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Pigeon Forge · Gatlinburg · Sevierville
 lede: None of the truck-stop chains we check lists a store in Pigeon Forge, Gatlinburg or Sevierville, and the RV park and RV dealer we checked there don't list a dump. The closest dumps are the Park Service's, inside the national park, and the 24-hour truck stops out on I-40.
 summary: No chain truck stop listed in town, the Park Service's dumps at Sugarlands and Cades Cove, and the 24-hour Love's in Newport off I-40.
-updated: 2026-12-17
+updated: 2026-12-18
 order: 5
 ---
 
@@ -22,7 +22,7 @@ order: 5
 
 {{ stations('grsm-sugarlands', 'grsm-cades-cove') }}
 
-**Cosby and Look Rock: closed for the season.** The park's two other Tennessee campgrounds with dump stations are seasonal, and the Park Service expected both to close for the season on Oct 25, 2026. On Dec 17, Recreation.gov still had no 2027 dates for Cosby, and Look Rock had none when we checked on Dec 13. Our [Smokies guide]({{ url('/guides/smokies-rv-dump-stations/') }}) has all four park stations and the park's camping rules.
+**Cosby and Look Rock: closed for the season.** The park's two other Tennessee campgrounds with dump stations are seasonal, and the Park Service expected both to close for the season on Oct 25, 2026. On Dec 17, Recreation.gov still had no 2027 dates for Cosby, and on Dec 18 it had none for Look Rock. Our [Smokies guide]({{ url('/guides/smokies-rv-dump-stations/') }}) has all four park stations and the park's camping rules.
 
 ## Out on I-40: 24-hour truck stops
 
@@ -58,7 +58,7 @@ A local business could still have a dump we haven't found.
 
 ## How we checked
 
-On Dec 17, 2026, we read the Park Service's Frontcountry Camping page for the Smokies (last updated Aug 12, 2026), Recreation.gov's Cades Cove and Cosby pages, Love's store pages for Newport and Loudon, the Petro's Watt Road page, Pilot's White Pine page, TA and Petro's list of Tennessee locations, TVA's camping page, the Kodak Camping World page and the Pigeon Forge KOA's RV sites page. Love's list of its locations, Pilot's Tennessee directory and the two Pilot pages whose Nearby Locations lists give the White Pine store's RV dump station came back as copies saved Dec 16. The Park Service's directions page came back as a copy saved Dec 5, and its Sugarlands page as a copy saved Dec 16. TDOT's June 2015 release about the rebuilt Exit 407 interchange in Sevierville names State Route 66. Look Rock's note comes from our Dec 13 read.
+On Dec 17, 2026, we read the Park Service's Frontcountry Camping page for the Smokies (last updated Aug 12, 2026), Recreation.gov's Cades Cove and Cosby pages, Love's store pages for Newport and Loudon, the Petro's Watt Road page, Pilot's White Pine page, TA and Petro's list of Tennessee locations, TVA's camping page, the Kodak Camping World page and the Pigeon Forge KOA's RV sites page. Love's list of its locations, Pilot's Tennessee directory and the two Pilot pages whose Nearby Locations lists give the White Pine store's RV dump station came back as copies saved Dec 16. The Park Service's directions page came back as a copy saved Dec 5, and its Sugarlands page as a copy saved Dec 16. TDOT's June 2015 release about the rebuilt Exit 407 interchange in Sevierville names State Route 66. Look Rock's note comes from our Dec 18 read of its Recreation.gov page.
 
 ## Sources
 
@@ -69,7 +69,7 @@ On Dec 17, 2026, we read the Park Service's Frontcountry Camping page for the Sm
 - Tennessee Department of Transportation, news release, June 17, 2015 (the I-40 Exit 407 interchange in Sevierville; State Route 66; read Dec 17, 2026): <https://www.tn.gov/news/2015/6/17/changes-to-i-40-exit-407-nearly-complete-new-diverging-diamond-interchange-.html>
 - Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation only; office staffed part of the time from November to April; phone; about 9 miles from Townsend; directions from Maryville; read Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/232488>
 - Recreation.gov, *Cosby Campground* (dump station; no 2027 dates; read Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/232479>
-- Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Dec 13, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
+- Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Dec 13 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; RV hookups and RV parking; no notice; read Dec 17, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, store #861 (Loudon, I-75 Exit 72; RV Dump Service; open 24 hours; no notice; read Dec 17, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copy saved Dec 16, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>

@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-12
+updated: 2026-12-18
 order: 5
 ---
 
@@ -108,9 +108,9 @@ Private RV parks and campgrounds around Cookeville are on our list too. We'll ad
 ## Before you go
 
 - **Call ahead.** Ask if the campground is open, if the dump is working, whether there's a fee and whether you can use it when you aren't camping there. Each card has the number.
-- **Ask about the fee.** Love's doesn't post dump prices online. The Corps pages list $3 to $5 fees for day use and visitors of campers, but no dump fee.
+- **Ask about the fee.** Love's doesn't post dump prices online. The Corps pages list $3 to $5 fees for day use and visitors of campers, but no dump fee. Bring a card: Long Branch and Floating Mill say payments are by credit card only, and the day-use pay stations at Lillydale and Obey River take only credit cards.
 - **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
-- **Traveling in winter?** Love's in Baxter is open 24 hours, all year. Of the campgrounds here, only Rock Island's page (as of Nov 9) says the campground with the dump is open year-round. Edgar Evins said on Nov 8 that it keeps about 20 sites open. Call either park first. Farther east, west of Oneida, the Park Service says Big South Fork's Bandy Creek and Station Camp campgrounds are open year-round and have dump stations (Dec 2). See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Traveling in winter?** Love's in Baxter is open 24 hours, all year. Of the campgrounds here, only Rock Island's page (as of Nov 9) says the campground with the dump is open year-round. Edgar Evins said on Nov 8 that it keeps about 20 sites open. Call either park first. Farther east, west of Oneida, the Park Service says Big South Fork's Bandy Creek and Station Camp campgrounds are open year-round and have dump stations (Dec 2), and its fee page charges non-campers $5 per vehicle to dump (Dec 18). See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. That includes the Smith County Welcome Center (I-40 mile 267) and the two Cumberland County rest areas near Crossville (miles 324 and 327). More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **More lakes:** our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has every Corps campground we've checked in Middle Tennessee.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
@@ -119,12 +119,14 @@ Private RV parks and campgrounds around Cookeville are on our list too. We'll ad
 
 On Dec 12, 2026, we read Love's Baxter page twice, at two of its addresses on Love's site. We read Pilot's pages for its Cookeville ONE9 (#265) and Gordonsville (#4597) stores, each twice. Pilot's store pages show only their first eight amenities, so we used the full lists Pilot gives under "Nearby Locations" on a neighboring store's page: the Cookeville page gives Gordonsville's, Crossville's (#114) and Lebanon's (#411), and the Gordonsville page gives Cookeville's. We read TA's list of its 11 Tennessee locations and both Cookeville TA pages (TA Express twice), Recreation.gov's pages for the six Corps campgrounds and Ragland Bottom, TDOT's rest-area page (twice) and the City of Crossville's Meadow Park Lake services page (twice). Love's list of its locations came back as a copy saved Dec 11. Recreation.gov's Dale Hollow Damsite page came back only as older saved copies, so its note comes from our Nov 28 read.
 
-The Tennessee State Parks website returned an error for Standing Stone's camping page on Dec 12, and Edgar Evins's page came back only as a saved copy of unknown date, so the state park notes come from our Nov 8 to Nov 10 reads, and each gives its date. The Petro, Holladay and Mt. Juliet notes come from our reads for the Knoxville, Memphis and I-840 guides (Dec 11, Dec 5 and Dec 9), and the Big South Fork note from our Dec 2 reads of the Park Service's pages.
+The Tennessee State Parks website returned an error for Standing Stone's camping page on Dec 12, and Edgar Evins's page came back only as a saved copy of unknown date, so the state park notes come from our Nov 8 to Nov 10 reads, and each gives its date. The Petro, Holladay and Mt. Juliet notes come from our reads for the Knoxville, Memphis and I-840 guides (Dec 11, Dec 5 and Dec 9), and the Big South Fork note from our Dec 2 reads of the Park Service's pages and its fee page, read Dec 18.
+
+On Dec 18, 2026, we re-read Love's Baxter page and Recreation.gov's pages for the six Corps campgrounds. Each still lists its dump station, and none posts a season. We added the payment notes from four of them.
 
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #330 (Baxter, I-40 Exit 280; 110 Fast Lane; RV Dump Service; store and truck care open 24 hours; no notices; read twice Dec 12, 2026): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
+- Love's, store #330 (Baxter, I-40 Exit 280; 110 Fast Lane; RV Dump Service; store and truck care open 24 hours; no notices; read twice Dec 12, 2026, and the first address again Dec 18): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, *All Locations* (19 Tennessee travel stops; copy saved Dec 11, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - ONE9 #265, Cookeville, I-40 Exit 287 (lists #4597, #114 and #411, none with an RV dump; read twice Dec 12, 2026): <https://pilotcompany.com/locations/us/tn/cookeville/1111-s-jefferson-ave>
@@ -136,16 +138,16 @@ The Tennessee State Parks website returned an error for Standing Stone's camping
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
 - Tennessee Department of Transportation, Region 3 South ramp diagrams (September 2023; I-840's east end at I-40 Exit 235; read Dec 9, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo; drinking water; I-40 Exit 268 directions; $3 visitor vehicle fee; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo before Site 77; drinking water; I-40 Exit 273 directions; $3 visitor vehicle fee; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo; drinking water; I-40 Exit 268 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo before Site 77; drinking water; I-40 Exit 273 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
 - Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station mentioned; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232684>
 - Recreation.gov, *Hurricane Bridge* (Center Hill Lake; day-use picnic shelter; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/234087?tab=info>
-- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station; drinking water; limited cell service; $5 visitor vehicle fee; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
+- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station; drinking water; limited cell service; $5 visitor vehicle fee; read Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
 - Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
 - Recreation.gov, *Roaring River Park* (Cordell Hull Lake; day-use group shelter; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232693?tab=info>
-- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station; drinking water; next to Sunset Marina; gate hours; day-use fee; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232654>
-- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019; drinking water; gate hours; day-use fee; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232623>
-- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232747>
+- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station; drinking water; next to Sunset Marina; gate hours; day-use fee; read Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232654>
+- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019; drinking water; gate hours; day-use fee; read Dec 12, 2026, and at this address Dec 18): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
+- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232747>
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Pleasant Grove Recreation Area* (Dale Hollow Lake; day use only; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232675>
 - Tennessee State Parks, *Edgar Evins Camping* (dump station in the middle of the campground; about 20 sites open year-round; campground phones; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
@@ -158,5 +160,6 @@ The Tennessee State Parks website returned an error for Standing Stone's camping
 - City of Crossville, *Services*, Meadow Park Lake (campground April 1 to Nov 30; 11 sites, six of them for RVs; no dump station mentioned; read twice Dec 12, 2026): <https://crossvilletn.gov/?p=238>
 - National Park Service, *Bandy Creek Campground*, Big South Fork (dump station; open year-round; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm>
 - National Park Service, *Station Camp Campground*, Big South Fork (dump station; open year-round; read Dec 2, 2026): <https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm>
+- National Park Service, *Pay.Gov General Use Fees*, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; last updated Dec 12, 2026; read twice Dec 18, 2026): <https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm>
 - Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; Smith County Welcome Center at I-40 mile 267; Cumberland County rest areas at miles 324.4 and 326.6; updated May 28, 2026; read twice Dec 12, 2026): <https://www.tn.gov/tdot/central-services/welcome-centers---rest-areas.html>
 </div>

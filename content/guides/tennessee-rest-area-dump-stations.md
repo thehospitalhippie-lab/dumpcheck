@@ -73,13 +73,13 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, 2026): <https://www.loves.com/locations/346>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #490 (Jasper, I-24 Exit 158; read Dec 6, 2026): <https://loves.com/locations/490>
-- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4, 2026): <https://www.loves.com/locations/364>
+- Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4 and twice Dec 18, 2026): <https://www.loves.com/locations/364>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
 - Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 7, 2026, and Dec 16): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #244 (Jackson, I-40 Exit 87; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #244 at its long address (same page; read Dec 16, 2026): <https://www.loves.com/locations/tn/jackson/loves-travel-stop-jackson-244>
 - Love's, store #791 (Holladay, I-40 Exit 126; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #330 (Baxter; read twice Dec 12, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter; read twice Dec 12, 2026, and again Dec 18): <https://www.loves.com/locations/330>
 - Love's, store #796 (Newport, I-40 Exit 432; read Dec 7, 2026): <https://www.loves.com/locations/796>
 - Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5 and Dec 16, 2026): <https://www.loves.com/locations/641>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5 and Dec 16, 2026): <https://www.loves.com/locations/344>

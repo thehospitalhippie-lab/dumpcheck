@@ -128,7 +128,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 13, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 18, 2026, Recreation.gov posts no 2027 dates, and the park's camping page had none on Dec 17.",
     "season": "Seasonal. Expected 2026 season: May 8 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -153,7 +153,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "biso-bandy-creek",
@@ -171,8 +171,8 @@
     "status_note": "NPS says the campground is open year-round, by reservation, and its dump station is near the registration kiosk.",
     "season": "Campground open year-round",
     "hours": "",
-    "access": "NPS doesn't say whether you have to be camping there.",
-    "fee": "No dump fee listed by NPS.",
+    "access": "Non-campers can dump for a fee ($5 per vehicle), going by the park's fee page.",
+    "fee": "$5 per vehicle for non-campers, paid online through Pay.gov, the park's fee page says. It doesn't say which of the park's dump stations that covers. No dump fee is listed for campers.",
     "water": "Not stated for the dump station. Trailer sites have water and electric hookups, but no sewer.",
     "notes": "The phone above is the park's main line; Recreation.gov lists 423-286-7275 for the campground. Recreation.gov warns that the Highway 297 route in has a 13% downhill grade and winding curves, and suggests Highway 154 to Bandy Creek Road instead. NPS doesn't say whether the water stays on in a hard freeze, so call first in a cold snap.",
     "sources": [
@@ -183,6 +183,10 @@
       {
         "title": "Recreation.gov: Bandy Creek (campground phone; address; Highway 297 grade warning)",
         "url": "https://www.recreation.gov/camping/campgrounds/232506"
+      },
+      {
+        "title": "National Park Service: Pay.Gov General Use Fees, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; doesn't name the dump station; page updated Dec 12, 2026; read twice Dec 18, 2026)",
+        "url": "https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm"
       }
     ],
     "last_checked": "2026-12-15"
@@ -203,8 +207,8 @@
     "status_note": "NPS says Station Camp is open year-round and lists a dump station there.",
     "season": "Open year-round",
     "hours": "",
-    "access": "NPS doesn't say whether you have to be camping there. The campground takes campers with or without horses.",
-    "fee": "No dump fee listed by NPS. Campsites are $30 a night.",
+    "access": "Non-campers can dump for a fee ($5 per vehicle), going by the park's fee page. The campground takes campers with or without horses.",
+    "fee": "$5 per vehicle for non-campers, paid online through Pay.gov, the park's fee page says. It doesn't say which of the park's dump stations that covers. No dump fee is listed for campers. Campsites are $30 a night.",
     "water": "Not stated for the dump station. Each campsite has water and electricity.",
     "notes": "A 24-site horse camp, now run by the National Park Service. Recreation.gov says the campground is unstaffed and lists 423-286-7275 for it; the phone above is the park's main line. The park's 2027 campground rules say gray water goes to the bathhouse or the dump station, never on the ground.",
     "sources": [
@@ -219,6 +223,10 @@
       {
         "title": "Recreation.gov: Station Camp Campground (Tennessee side of the park; unstaffed; phones)",
         "url": "https://www.recreation.gov/camping/campgrounds/10004358?tab=info"
+      },
+      {
+        "title": "National Park Service: Pay.Gov General Use Fees, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; doesn't name the dump station; page updated Dec 12, 2026; read twice Dec 18, 2026)",
+        "url": "https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm"
       }
     ],
     "last_checked": "2026-12-13"
@@ -409,7 +417,7 @@
         "url": "https://www.recreation.gov/camping/gateways/385"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "usace-lillydale",
@@ -428,16 +436,16 @@
     "season": "Not stated on Recreation.gov",
     "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
+    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), paid by credit card only at the automated pay station, and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov says the dump station was added in 2019. Most sites have water and electric hookups. From Byrdstown, take Highway 111 south about 13 miles, turn north on Willow Grove Road (294) at Big Springs Market, go about 13 miles, then turn right on Lillydale Road. The page warns not to rely on GPS alone. The Corps' Dale Hollow Lake office: 931-243-3136.",
     "sources": [
       {
         "title": "Recreation.gov: Lillydale Campground and Day Use (dump station, drinking water, gate hours, phones, directions)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232623"
+        "url": "https://www.recreation.gov/camping/campgrounds/232623?tab=info"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "usace-obey-river",
@@ -456,7 +464,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "Campground gates are closed 10 p.m. to 6 a.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
+    "fee": "No dump fee listed. Day use costs $5 per vehicle ($2 on foot), paid by credit card only at the automated pay station, and visitors of campers pay $5 per vehicle per day; Recreation.gov doesn't say whether either applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov lists the dump station with the campground's amenities and shows it in a photo. Many sites have water and electric hookups. From Byrdstown, take Highway 111 south 3 miles, cross the bridge, then turn right and follow the signs. From Livingston, take Highway 111 north about 15 miles. The Corps' Dale Hollow Lake office: 931-243-3136.",
     "sources": [
@@ -465,7 +473,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232654"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "usace-willow-grove",
@@ -493,7 +501,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232747"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "usace-bumpus-mills",
@@ -580,7 +588,7 @@
     "season": "Not stated on Recreation.gov",
     "hours": "",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle; Recreation.gov doesn't say whether that applies if you stop only to dump.",
+    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle, and the page says payments are by credit card only; Recreation.gov doesn't say whether that fee applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov's photo of the dump station says it's before Site 77; the page text doesn't mention it. Most sites have water and electric hookups. From I-40 Exit 273, take Highway 56 south 3.5 miles to Floating Mill Road and follow the signs. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
@@ -593,7 +601,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "usace-long-branch",
@@ -612,20 +620,20 @@
     "season": "Not stated on Recreation.gov",
     "hours": "",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
-    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle; Recreation.gov doesn't say whether that applies if you stop only to dump.",
+    "fee": "No dump fee listed. Extra vehicles and visitors of campers pay $3 per vehicle, and the page says payments are by credit card only; Recreation.gov doesn't say whether that fee applies if you stop only to dump.",
     "water": "The campground has drinking water.",
     "notes": "Recreation.gov shows the dump station in a photo but doesn't say where it is in the campground. The 60 sites have water and 50-amp electric hookups. From I-40 Exit 268, take Highway 96 west 5 miles to the end of Center Hill Dam, then turn right on Highway 141. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
       {
         "title": "Recreation.gov: Long Branch campground page (dump station photo, drinking water, address, phone, directions)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232630"
+        "url": "https://www.recreation.gov/camping/campgrounds/232630?tab=info"
       },
       {
         "title": "Recreation.gov: Center Hill Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "loves-white-house-629",
@@ -830,7 +838,7 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We read Love's page twice on Dec 12, 2026, at two of its addresses, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
+    "notes": "We read Love's page again on Dec 18, 2026, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Store #330, Baxter, TN (amenities list, hours, address, phone)",
@@ -841,7 +849,7 @@
         "url": "https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330"
       }
     ],
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "loves-newport-796",
@@ -997,7 +1005,7 @@
         "url": "https://www.loves.com/locations/364"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "loves-dyersburg-641",

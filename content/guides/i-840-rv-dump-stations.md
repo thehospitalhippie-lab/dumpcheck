@@ -83,7 +83,7 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #429 (Nashville, I-65 Exit 87; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, store #629 (White House, I-65 Exit 108; RV Dump Service; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; read Dec 1, 2026): <https://www.loves.com/locations/330>
+- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; read Dec 1 and Dec 18, 2026): <https://www.loves.com/locations/330>
 - Love's, *All Locations* (19 Tennessee travel stops; copy saved Dec 8, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages (copies saved Dec 8, 2026). Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #411, Lebanon, I-40 Exit 238 (lists #4597, #52 and #404, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd>

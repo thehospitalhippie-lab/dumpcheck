@@ -97,7 +97,7 @@ On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124
 - Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026; a copy saved Dec 15 shows the same 19): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Chattanooga; copy saved Nov 3, 2026): <https://pilotcompany.com/locations/directory/us/tn>
-- Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4, 2026): <https://www.loves.com/locations/364>
+- Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4 and twice Dec 18, 2026): <https://www.loves.com/locations/364>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026): <https://www.loves.com/locations/861>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
