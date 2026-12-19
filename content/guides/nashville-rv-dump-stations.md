@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-16
+updated: 2026-12-19
 order: 4
 ---
 
@@ -43,7 +43,7 @@ Recreation.gov doesn't post season dates for them (checked Dec 16, 2026), and th
 
 ## Call first: Lock A on Cheatham Lake
 
-Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 14, 2026), so call the campground before you drive out.
+Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 19, 2026), so call the campground before you drive out.
 
 {{ station('usace-lock-a') }}
 
@@ -54,11 +54,11 @@ More state parks near Nashville and private RV parks are next on our list (the f
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026, and again Dec 14, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, and again Dec 14, 2026): <https://www.loves.com/locations/793>
-- Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 9, 2026): <https://www.loves.com/locations/346>
+- Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026, again Dec 14, and Dec 19 at loves.com/locations/629): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, again Dec 14 at loves.com/locations/793, and Dec 19 at this address): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
+- Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 9, 2026, and again Dec 19): <https://www.loves.com/locations/346>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1, 2026): <https://www.loves.com/locations/314>
-- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, and again Dec 14, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, again Dec 14 and Dec 19): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Tennessee State Parks, *Cedars of Lebanon Camping*: <https://tnstateparks.com/parks/cedars-of-lebanon/camping>
 - Tennessee State Parks, *Cedars of Lebanon State Park* (address and park office phone): <https://tnstateparks.com/parks/cedars-of-lebanon>
@@ -71,7 +71,7 @@ More state parks near Nashville and private RV parks are next on our list (the f
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS, April 2015): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
-- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/camping/gateways/384>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-12-18
+updated: 2026-12-19
 order: 5
 ---
 
@@ -17,7 +17,7 @@ order: 5
 
 ## Why every Corps listing says "call first"
 
-We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 18, and Lock A and Bumpus Mills on Dec 14. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 18, and Lock A and Bumpus Mills on Dec 19. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
 
 These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
 
@@ -94,7 +94,7 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - Recreation.gov, *J Percy Priest Lake* (managed by the U.S. Army Corps of Engineers; lake phone): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, *Vacationers invited to go camping in the Cumberland River basin* (April 3, 2015): <https://www.army.mil/article/145824/Vacationers_invited_to_go_camping_in_the_Cumberland_River_basin>
-- Recreation.gov, *Lock A* (Cheatham Lake; dump station, reservable sites only; re-read Dec 14, 2026): <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station, reservable sites only; re-read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station, drinking water, limited cell service; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
 - Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 268 directions, credit cards only; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
 - Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, drinking water, I-40 Exit 273 directions, credit cards only; read twice Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232589?tab=info>
@@ -103,7 +103,7 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station, drinking water, gate hours, credit-card-only day-use pay station; read twice Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232654>
 - Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station, drinking water, gate hours, shower house notice; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232747>
 - Recreation.gov, *Dale Hollow Lake* (managed by the U.S. Army Corps of Engineers; lake office phone): <https://www.recreation.gov/camping/gateways/386>
-- Recreation.gov, *Bumpus Mills* (Lake Barkley; dump station, hookups, Lake Barkley office phone; re-read Dec 14, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
+- Recreation.gov, *Bumpus Mills* (Lake Barkley; dump station, hookups, Lake Barkley office phone; re-read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
 - Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station listed): <https://www.recreation.gov/camping/campgrounds/232684?tab=info>

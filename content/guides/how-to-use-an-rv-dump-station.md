@@ -6,7 +6,7 @@ kind: guide
 eyebrow: How-to
 lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
 summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
-updated: 2026-12-18
+updated: 2026-12-19
 order: 6
 ---
 
@@ -92,8 +92,8 @@ Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}
 - Airstream, *Understanding and emptying your RV holding tanks* (wait until the black tank is full or mostly full; don't leave the black valve open at a sewer hookup; read Dec 13, 2026): <https://www.airstream.com/blog/understanding-and-emptying-your-rv-holding-tanks/>
 - Hamilton County Parks, *Chester Frost Park FAQs* (dump stations for campers during their stay; read Dec 4, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
 - National Park Service, *Pay.Gov General Use Fees*, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; last updated Dec 12, 2026; read twice Dec 18, 2026): <https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm>
-- RJourney, *Clarksville RV Resort* park page (dump station open to guests and to the public for a $15 fee; read twice Dec 14, 2026): <https://rjourney.com/park/tn/clarksville/>
-- RJourney, *Year-round RV parks near Clarksville* (dump station free for registered guests, $15 for the public; read Dec 14, 2026): <https://rjourney.com/explore/year-round-rv-parks-near-clarksville-tn/>
+- RJourney, *Clarksville RV Resort* park page (dump station open to guests and to the public for a $15 fee; read twice Dec 14 and twice Dec 19, 2026): <https://rjourney.com/park/tn/clarksville/>
+- RJourney, *Long-Term RV Parks Near Clarksville* (dump station free for registered guests, $15 for the public; read Dec 14 and Dec 19, 2026): <https://rjourney.com/explore/year-round-rv-parks-near-clarksville-tn/>
 - Camping World store pages in Tennessee (each lists the store's services, including propane; none lists a dump station; read Dec 17, 2026):
     - Chattanooga, 6728 Ringgold Road: <https://rv.campingworld.com/dealer/chattanooga-tennessee>
     - Jackson, 1523 Vann Drive: <https://rv.campingworld.com/dealer/jackson-tennessee>
