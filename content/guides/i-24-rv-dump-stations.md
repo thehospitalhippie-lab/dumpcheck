@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-24
 lede: Two truck stops on I-24 in Tennessee list an RV dump, both 24-hour Love's stops between Manchester and Chattanooga. From the Kentucky line to Hillsboro, about 117 miles through Clarksville and Nashville, none of the truck stops we checked has one.
 summary: Two 24-hour Love's with a dump (Hillsboro and Jasper), none from Kentucky through Nashville, and the detours and campgrounds in between.
-updated: 2026-12-19
+updated: 2026-12-20
 order: 2
 ---
 
@@ -47,7 +47,7 @@ Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has more
 
 ## Nashville to Chattanooga
 
-- **Exit 81, Murfreesboro:** Pilot #404 doesn't list an RV dump.
+- **Exit 81, Murfreesboro:** Pilot #404 doesn't list an RV dump, and none of the truck stops we checked in Murfreesboro, Smyrna or La Vergne lists one. Our [Murfreesboro and Smyrna guide]({{ url('/guides/murfreesboro-rv-dump-stations/') }}) has the nearest dumps.
 - **Exit 89, Christiana:** Love's #314 doesn't list RV dump service.
 - **Manchester:** Old Stone Fort State Archaeological Park has a campground dump station. When we last read its page, on Nov 9, the park said the dump is open year-round. Call the park before you exit.
 - **Exit 117, Hillsboro:** Love's #764 lists RV Dump Service and is open 24 hours. It's the first truck-stop dump we've found on I-24 coming from Kentucky, about 55 miles past Antioch. Its page also lists RV-friendly parking, a dog park, RV oil changes and RV mechanical and tire service.
@@ -74,29 +74,29 @@ On Dec 6, 2026, we read Love's own list of all its locations. It names 19 Love's
 
 Pilot's store pages show only their first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page. On Dec 6, the Flying J and Pilot pages at Oak Grove, Ky., just over the state line, named each other, a third Oak Grove store and a store in Madisonville, Ky., as their nearby locations, and on Dec 4 La Vergne's page named Murfreesboro, Lebanon and Fairview. So Pilot's lists turned up no Pilot, Flying J or ONE9 on I-24 between the Kentucky line and La Vergne. TA and Petro's list of 11 Tennessee locations, read Dec 4, has only TA Antioch on I-24.
 
-We read the La Vergne, Murfreesboro, Monteagle, Christiana and Antioch pages on Dec 4 for our Chattanooga guide, and re-read Murfreesboro's on Dec 6. On Dec 6 we also re-read the Recreation.gov pages for Poole Knobs, Bumpus Mills and Lock A, and TDOT's rest-area page. On Dec 14 we added Clarksville RV Resort at Exit 1, read from its own pages, and re-read Love's list and its Hillsboro, White House and Mt. Juliet pages (no changes), TA and Petro's list, Pilot's two Oak Grove pages and the Bumpus Mills and Lock A pages on Recreation.gov. On Dec 19 we re-read Love's pages for Hillsboro, Jasper, White House and Mt. Juliet (Mt. Juliet's limited-services notice still names only Hardee's hours), Clarksville RV Resort's pages (still $15 for the public) and the Bumpus Mills and Lock A pages, with no changes to their dumps. The Tennessee State Parks website didn't load for us on Dec 6, Dec 14 or Dec 19, so the Old Stone Fort note comes from our last read of the park's page, on Nov 9.
+We read the La Vergne, Murfreesboro, Monteagle, Christiana and Antioch pages on Dec 4 for our Chattanooga guide, and re-read Murfreesboro's on Dec 6. On Dec 6 we also re-read the Recreation.gov pages for Poole Knobs, Bumpus Mills and Lock A, and TDOT's rest-area page. On Dec 14 we added Clarksville RV Resort at Exit 1, read from its own pages, and re-read Love's list and its Hillsboro, White House and Mt. Juliet pages (no changes), TA and Petro's list, Pilot's two Oak Grove pages and the Bumpus Mills and Lock A pages on Recreation.gov. On Dec 19 we re-read Love's pages for Hillsboro, Jasper, White House and Mt. Juliet (Mt. Juliet's limited-services notice still names only Hardee's hours), Clarksville RV Resort's pages (still $15 for the public) and the Bumpus Mills and Lock A pages, with no changes to their dumps. On Dec 20, for our Murfreesboro guide, we re-read Pilot's Murfreesboro page and Lebanon's (whose Nearby lists give the Murfreesboro and La Vergne stores' full services), Love's pages for Christiana, Mt. Juliet and Hillsboro, TA Antioch's page, Recreation.gov's Poole Knobs page and the three chains' lists of their Tennessee locations, with no changes. The Tennessee State Parks website didn't load for us on Dec 6, Dec 14, Dec 19 or Dec 20, so the Old Stone Fort note comes from our last read of the park's page, on Nov 9.
 
 ## Sources
 
 <div class="sources" markdown="1">
 - RJourney, *Clarksville RV Resort* park page (I-24 Exit 1; dump station open to guests and to the public for a $15 fee; read twice Dec 14 and twice Dec 19, 2026): <https://rjourney.com/park/tn/clarksville/>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6 and Dec 14, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
-- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, again Dec 14 and Dec 19): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, again Dec 14, Dec 19 and Dec 20): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 6 and Dec 19, 2026): <https://loves.com/locations/490>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026, again Dec 14, and Dec 19 at loves.com/locations/629): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, again Dec 14 at loves.com/locations/793, and Dec 19 at this address): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
-- Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, again Dec 14 at loves.com/locations/793, and Dec 19 and Dec 20 at this address): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
+- Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4 and Dec 20, 2026): <https://www.loves.com/locations/314>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Flying J #662, Oak Grove, Kentucky, I-24 Exit 86 (lists Pilot #439 and #49 in Oak Grove and #156 in Madisonville, Ky.; read Dec 6 and Dec 14, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/18750-herndon-oak-grove-rd>
     - Pilot #439, Oak Grove, Kentucky, I-24 Exit 86 (lists Flying J #662, Pilot #49 and #156; read Dec 6 and Dec 14, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/12900-fort-campbell-blvd>
     - Pilot #52, La Vergne, I-24 Exit 64 (lists #404, #411 and #720; read Dec 4, 2026): <https://pilotcompany.com/locations/us/tn/la-vergne/535-waldron-rd>
-    - Pilot #404, Murfreesboro, I-24 Exit 81 (lists #52, #411 and #4597, none with an RV dump station; read Dec 4 and Dec 6, 2026): <https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st>
+    - Pilot #404, Murfreesboro, I-24 Exit 81 (lists #52, #411 and #4597, none with an RV dump station; read Dec 4, Dec 6 and Dec 20, 2026): <https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st>
     - ONE9 #254, Wildwood, Georgia, I-24/59 Exit 169 (lists #4599 Monteagle, #481 McDonald and a Georgia store; read Dec 4, 2026): <https://pilotcompany.com/locations/us/ga/wildwood/650-ga-299>
 - Pilot Flying J, Pilot Travel Center #4599 (Monteagle, I-24 Exit 135; full amenities list, no RV dump; read twice Dec 4, 2026): <https://locations.pilotflyingj.com/us/tn/monteagle/640-dixie-lee-avenue>
-- TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; no RV dump listed; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
+- TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; no RV dump listed; read Dec 4 and Dec 20, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 4 and Dec 14, 2026): <https://www.ta-petro.com/location/tn/>
-- Recreation.gov, *Poole Knobs* (dump station; drinking water; I-24 Exit 66B directions; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; read Dec 6, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs* (dump station; drinking water; I-24 Exit 66B directions; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; read Dec 6 and Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Bumpus Mills* (dump station; directions from Clarksville; read Dec 6, Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
 - Recreation.gov, *Lock A* (dump station; directions from Ashland City; read Dec 6, Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>

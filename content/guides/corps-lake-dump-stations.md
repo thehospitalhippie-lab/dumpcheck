@@ -7,7 +7,7 @@ nav: Corps lakes
 eyebrow: U.S. Army Corps of Engineers · Middle Tennessee
 lede: 11 dump stations at 6 lakes, each confirmed on the campground's Recreation.gov page. None posts season dates, so call before you drive out.
 summary: Percy Priest, Cheatham, Cordell Hull, Center Hill, Dale Hollow and Lake Barkley. Call first at all 11.
-updated: 2026-12-19
+updated: 2026-12-20
 order: 5
 ---
 
@@ -17,7 +17,7 @@ order: 5
 
 ## Why every Corps listing says "call first"
 
-We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 16, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 18, and Lock A and Bumpus Mills on Dec 19. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
+We read all 11 campground pages on Recreation.gov on Nov 28, 2026, and have re-read each one since: the three on Percy Priest on Dec 20, the six on Center Hill, Cordell Hull and Dale Hollow lakes on Dec 18, and Lock A and Bumpus Mills on Dec 19. Each one lists a dump station. None gives the campground's season or the dump's hours or fee, or says whether non-campers can use it. Several charge visitors of campers $3 to $5 per vehicle, and none says whether that applies if you stop only to dump.
 
 These campgrounds are often seasonal. In 2015, the Corps said its Nashville District campgrounds open in stages starting in March and close for the season as late as November. The J. Percy Priest campgrounds' 2024 seasons ended in September and October. Recreation.gov doesn't say what this winter looks like, so call the campground before you go.
 
@@ -79,6 +79,7 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - **Bring a card.** Long Branch and Floating Mill say payments are by credit card only, and the day-use pay stations at Lillydale and Obey River take only credit cards.
 - **Need a dump that's open year-round?** Tennessee rest areas don't have dump stations, but the truck stops in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}) do. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has two parks whose dumps are open year-round, and our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) lists every station we've confirmed open all winter.
 - **Near Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) adds a 24-hour truck stop and Cedars of Lebanon State Park.
+- **Near Murfreesboro or Smyrna?** Poole Knobs is off I-24 Exit 66, and our [Murfreesboro and Smyrna guide]({{ url('/guides/murfreesboro-rv-dump-stations/') }}) adds the 24-hour Love's stops at Mt. Juliet (I-840 Exit 67) and Hillsboro (I-24 Exit 117).
 - **Near Clarksville?** Our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }}) pairs Bumpus Mills and Lock A with an RV park off I-24 Exit 1 that lets the public dump for $15.
 - **Near Cookeville?** Our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) pairs the Center Hill, Cordell Hull and Dale Hollow campgrounds with the 24-hour Love's in Baxter (I-40 Exit 280) and the state parks nearby.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
@@ -87,10 +88,11 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 
 <div class="sources" markdown="1">
 - Recreation.gov, *Seven Points (TN)* (dump station, drinking water, no weekend drive-throughs, I-40 Exit 221B directions; read Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
-- Recreation.gov, *Anderson Road Campground* (dump station, drinking water, no weekend drive-throughs): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
+- Recreation.gov, *Seven Points (TN)*, plain address (dump station, with a photo captioned as the campground's dump station; no weekend drive-throughs; no season dates; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232702>
+- Recreation.gov, *Anderson Road Campground* (dump station, drinking water, no weekend drive-throughs; read Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
 - Recreation.gov, *Anderson Road Campground*, plain address (same details; read Dec 16, 2026): <https://recreation.gov/camping/campgrounds/232515>
-- Recreation.gov, *Poole Knobs* (dump station, drinking water, no weekend drive-throughs): <https://recreation.gov/camping/campgrounds/232677>
-- Recreation.gov, *Poole Knobs*, availability page (same details; read Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
+- Recreation.gov, *Poole Knobs* (dump station, drinking water, no weekend drive-throughs; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs*, availability page (same details; read Dec 16 and Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
 - Recreation.gov, *J Percy Priest Lake* (managed by the U.S. Army Corps of Engineers; lake phone): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, *Vacationers invited to go camping in the Cumberland River basin* (April 3, 2015): <https://www.army.mil/article/145824/Vacationers_invited_to_go_camping_in_the_Cumberland_River_basin>

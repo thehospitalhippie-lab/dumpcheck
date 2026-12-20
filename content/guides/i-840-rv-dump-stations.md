@@ -37,7 +37,7 @@ If you're coming from the west on I-40, the last truck-stop dump before I-840 is
 ## From I-65 to I-24 (Exits 31 to 53)
 
 - **Exits 34 to 50** (Peytonsville-Trinity Road, Arno Road, US-31A/US-41A toward Shelbyville and Lewisburg, Highway 102 at Almaville Road, and Veterans Parkway): we found no chain truck stop.
-- **Exit 53, I-24** (near Smyrna and Murfreesboro): **toward Nashville**, Pilot #52 at La Vergne (I-24 Exit 64) doesn't list a dump, but Poole Knobs Campground, a Corps of Engineers campground on J. Percy Priest Lake off I-24 Exit 66B (Sam Ridley Parkway), has one. It's seasonal, Recreation.gov posts no dates, and it allows no drive-throughs Friday through Sunday, so call first. **Toward Chattanooga**, Pilot #404 (I-24 Exit 81, Murfreesboro) and Love's #314 (Exit 89, Christiana) don't list a dump. The first truck-stop dump that way is Love's #764 at Exit 117 in Hillsboro, open 24 hours.
+- **Exit 53, I-24** (near Smyrna and Murfreesboro): **toward Nashville**, Pilot #52 at La Vergne (I-24 Exit 64) doesn't list a dump, but Poole Knobs Campground, a Corps of Engineers campground on J. Percy Priest Lake off I-24 Exit 66B (Sam Ridley Parkway), has one. It's seasonal, Recreation.gov posts no dates, and it allows no drive-throughs Friday through Sunday, so call first. **Toward Chattanooga**, Pilot #404 (I-24 Exit 81, Murfreesboro) and Love's #314 (Exit 89, Christiana) don't list a dump. The first truck-stop dump that way is Love's #764 at Exit 117 in Hillsboro, open 24 hours. Our [Murfreesboro and Smyrna guide]({{ url('/guides/murfreesboro-rv-dump-stations/') }}) has more around those towns.
 
 {{ stations('usace-poole-knobs', 'loves-hillsboro-764') }}
 
