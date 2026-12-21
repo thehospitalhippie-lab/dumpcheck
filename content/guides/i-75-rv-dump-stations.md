@@ -64,8 +64,8 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #364 (Charleston, I-75 Exit 33; open 24 hours; read Dec 3 and twice Dec 18, 2026): <https://www.loves.com/locations/364>
-- Love's, store #861 (Loudon, I-75 Exit 72; open 24 hours; RV hookup; read Dec 3, 2026): <https://www.loves.com/locations/861>
+- Love's, store #364 (Charleston, I-75 Exit 33; open 24 hours; read Dec 3 and twice Dec 18, 2026, and at its long address Dec 21): <https://www.loves.com/locations/364> and <https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364>
+- Love's, store #861 (Loudon, I-75 Exit 72; open 24 hours; RV hookup; read Dec 3, 2026, and at its long address Dec 21): <https://www.loves.com/locations/861> and <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #490 (Jasper, I-24 Exit 158; open 24 hours; read Dec 3, 2026): <https://loves.com/locations/490>
 - Pilot Company store pages, read Dec 3, 2026. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #481, McDonald, I-75 Exit 20 (its Nearby Locations are three Georgia stores): <https://pilotcompany.com/locations/us/tn/mcdonald/281-pleasant-grove-road-sw>
@@ -73,7 +73,7 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
     - ONE9 #403, Heiskell, I-75 Exit 117 (lists #219, #270 and #722): <https://pilotcompany.com/locations/us/tn/heiskell/1915-e-raccoon-valley-dr>
     - Pilot #1577, Pioneer, I-75 Exit 141 (lists #403, #270 and a Kentucky store): <https://pilotcompany.com/locations/us/tn/pioneer/106-comfort-ln>
     - Pilot #437, Williamsburg, Kentucky, I-75 Exit 11 (lists #1577 and #403; read twice): <https://pilotcompany.com/locations/us/ky/williamsburg/481-ky-92>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - TravelCenters of America, *TA Knoxville West #0269* (I-40 & I-75 Exit 369; no RV dump listed; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/ta-knoxville-west/>
 - TravelCenters of America, *TA Caryville #0255* (Pioneer, I-75 Exit 141; no RV dump listed; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/ta-caryville/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro pages; read Dec 2, 2026): <https://www.ta-petro.com/location/tn/>

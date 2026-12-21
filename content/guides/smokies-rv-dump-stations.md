@@ -7,12 +7,12 @@ nav: Smokies
 eyebrow: Great Smoky Mountains · Tennessee side
 lede: The park has dump stations at five campgrounds, plus one near Sugarlands Visitor Center. Here's which ones you can use this time of year.
 summary: Cades Cove, Sugarlands, Cosby and Look Rock, and which are open in winter.
-updated: 2026-12-18
+updated: 2026-12-21
 order: 3
 ---
 
 <div class="answer" markdown="1">
-**This winter:** Cades Cove Campground is open year-round, and its dump station has potable water. The station across from **Sugarlands Visitor Center** is listed by the park, but with no season, so call first. **Cosby** and **Look Rock** are closed for the season, and neither the park's camping page nor Recreation.gov had posted 2027 dates when we last checked (Cosby on Dec 17, Look Rock on Dec 18, 2026). Elsewhere in Tennessee, see [which dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+**This winter:** Cades Cove Campground is open year-round, and its dump station has potable water. The station across from **Sugarlands Visitor Center** is listed by the park, but with no season, so call first. **Cosby** and **Look Rock** are closed for the season, and neither the park's camping page nor Recreation.gov had posted 2027 dates when we last checked, on Dec 21, 2026. Elsewhere in Tennessee, see [which dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 </div>
 
 ## Tennessee-side stations
@@ -42,12 +42,12 @@ Elkmont, the park's biggest campground, has no dump station of its own. The clos
 ## Sources
 
 <div class="sources" markdown="1">
-- National Park Service, *Frontcountry Camping* (dump station list; Cades Cove and Smokemont open year-round; no 2027 dates; read Dec 13 and Dec 17, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Frontcountry Camping* (dump station list; Cades Cove and Smokemont open year-round; no 2027 dates; read Dec 13, Dec 17 and Dec 21, 2026): <https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
 - National Park Service, *Seasonal Facility Schedule* (year-round campgrounds; main roads open year-round, weather permitting): <https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm>
 - National Park Service, *Campground Regulations* (RV sewage only at a dump station): <https://www.nps.gov/grsm/planyourvisit/campregs.htm>
-- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
-- Recreation.gov, *Cosby Campground* (dump station; no season dates posted; read Dec 13 and Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
-- Recreation.gov, *Look Rock Campground* (dump station; 10 sites with electric hookups; no season dates posted; read Dec 13 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation; office staffing; phone; read Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/232488?tab=info>
+- Recreation.gov, *Cosby Campground* (dump station; no season dates posted; read Dec 13, Dec 17 and Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/232479?tab=info>
+- Recreation.gov, *Look Rock Campground* (dump station; 10 sites with electric hookups; no season dates posted; read Dec 13, Dec 18 and Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - National Park Service, *Smokies Guide*, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de): <https://pocketmaps.icoat.de/nps/brochure/nps-grsm-guide-2026-spring>
 - Great Smoky Mountains National Park, *RV dump stations* map layer (ArcGIS service): <https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/GRSM_RV_DUMPSTATION1/FeatureServer>
 - Recreation.gov, Elkmont Campground site page (dump station 6 miles away): <https://www.recreation.gov/camping/campsites/3444>

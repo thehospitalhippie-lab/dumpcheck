@@ -77,7 +77,7 @@ TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-
 
 <div class="sources" markdown="1">
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; no notice; read twice Dec 7, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
-- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7, 2026): <https://www.loves.com/locations/796>
+- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 at I-40 Exit 417 and #219, none with an RV dump station; read Dec 7, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
@@ -90,6 +90,6 @@ TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-
 - Tennessee State Parks, *Panther Creek State Park* (address, phone, construction notice; read Nov 8, 2026): <https://tnstateparks.com/parks/panther-creek>
 - Tennessee State Parks, *Warriors' Path State Park* (dump station in the amenities list; address and phone; read Nov 8, 2026): <https://tnstateparks.com/parks/warriors-path>
 - Tennessee State Parks reservations, *Camping at Warriors' Path* (main gate hours; read Nov 8, 2026): <https://reserve.tnstateparks.com/warriors-path/camping>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Tennessee Department of Transportation, *Repair Work Prompts I-81 NB to I-26 EB Ramp Closure in Sullivan County* (April 17, 2026; I-81 Exit 57A to I-26 East): <https://www.tn.gov/tdot/news/2026/4/17/repair-work-prompts-i-81-nb-to-i-26-eb-ramp-closure-in-sullivan-county.html>
 </div>

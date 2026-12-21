@@ -41,7 +41,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "grsm-sugarlands",
@@ -73,7 +73,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "grsm-cosby",
@@ -88,7 +88,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 17, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 21, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
     "season": "Seasonal. Expected 2026 season: May 15 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -113,7 +113,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "grsm-look-rock",
@@ -128,7 +128,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 18, 2026, Recreation.gov posts no 2027 dates, and the park's camping page had none on Dec 17.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 21, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
     "season": "Seasonal. Expected 2026 season: May 8 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -153,7 +153,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "biso-bandy-creek",
@@ -733,7 +733,7 @@
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "loves-mosheim-787",
@@ -846,18 +846,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We read Love's page again on Dec 18, 2026, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
+    "notes": "We read Love's page again on Dec 21, 2026, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
     "sources": [
       {
-        "title": "Love's: Store #330, Baxter, TN (amenities list, hours, address, phone)",
-        "url": "https://www.loves.com/locations/330"
+        "title": "Love's: Love's Travel Stop in Baxter, TN (amenities list incl. RV Dump Service, 110 Fast Lane, Exit 280 on I-40, phone, store and truck care open 24 hours, no notice; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330"
       },
       {
-        "title": "Love's: Love's Travel Stop in Baxter, TN (same store, second address)",
-        "url": "https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330"
+        "title": "Love's: Store #330 (same store page at its short address)",
+        "url": "https://www.loves.com/locations/330"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "loves-newport-796",
@@ -889,7 +889,7 @@
         "url": "https://www.loves.com/locations/796"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "loves-memphis-344",
@@ -1009,11 +1009,15 @@
     "notes": "Love's page also lists RV-friendly parking and RV motorhome mechanical and tire service.",
     "sources": [
       {
-        "title": "Love's: Store #364, Charleston, TN (amenities list, I-75 Exit 33, phone)",
+        "title": "Love's: Love's Travel Stop in Charleston, TN (amenities list incl. RV Dump Service and RV-friendly parking, 200 Lower River Road NW, Exit 33 on I-75, phone, store open 24 hours, no notice; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364"
+      },
+      {
+        "title": "Love's: Store #364, Charleston, TN (same store page at its short address)",
         "url": "https://www.loves.com/locations/364"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "loves-dyersburg-641",
@@ -1145,7 +1149,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "id": "tsp-rock-island",
@@ -1897,6 +1901,6 @@
         "url": "https://andersoncountytn.gov/?p=235"
       }
     ],
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   }
 ]

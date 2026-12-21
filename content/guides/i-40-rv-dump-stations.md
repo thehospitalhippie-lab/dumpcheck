@@ -87,9 +87,9 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 <div class="sources" markdown="1">
 - Love's, store #244 (Jackson; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #791 (Holladay; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #330 (Baxter; read twice Dec 12, 2026, and again Dec 18): <https://www.loves.com/locations/330>
-- Love's, store #796 (Newport; read Nov 29, 2026): <https://www.loves.com/locations/796>
-- Love's, store #861 (Loudon; read Nov 29, 2026): <https://www.loves.com/locations/861>
+- Love's, store #330 (Baxter; read twice Dec 12, 2026, again Dec 18, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
+- Love's, store #796 (Newport; read Nov 29, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
+- Love's, store #861 (Loudon; read Nov 29, 2026, and at its long address Dec 21): <https://www.loves.com/locations/861> and <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #344 (Memphis, I-240 Exit 21; read Dec 5, 2026): <https://www.loves.com/locations/344>
 - Love's, store #369 (Dickson; no RV dump listed; read Nov 30, 2026): <https://loves.com/locations/369>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
@@ -109,7 +109,7 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
     - Pilot #412, White Pine (store work notice; lists #4596, #226, #219): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
     - Pilot #4596, White Pine (lists #412 with RV Dump Station, #226, #219): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
 - Pilot Company, Pilot #4598, Niota (its Nearby Locations list gives the services of #722 and #270, with no RV dump station; read Dec 2, 2026): <https://pilotcompany.com/locations/us/tn/niota/507-hwy-309>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 2, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 2 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - TravelCenters of America, TA and Petro stops on I-40 with no RV dump listed (read Dec 2, 2026):
     - TA Denmark #0245 (Exit 68; re-read Dec 5, 2026): <https://www.ta-petro.com/location/tn/ta-denmark/>
     - Petro Kingston Springs #0349 (Exit 188): <https://www.ta-petro.com/location/tn/petro-kingston-springs/>

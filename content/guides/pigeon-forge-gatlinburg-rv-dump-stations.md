@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Pigeon Forge · Gatlinburg · Sevierville
 lede: None of the truck-stop chains we check lists a store in Pigeon Forge, Gatlinburg or Sevierville, and the RV park and RV dealer we checked there don't list a dump. The closest dumps are the Park Service's, inside the national park, and the 24-hour truck stops out on I-40.
 summary: No chain truck stop listed in town, the Park Service's dumps at Sugarlands and Cades Cove, and the 24-hour Love's in Newport off I-40.
-updated: 2026-12-18
+updated: 2026-12-21
 order: 5
 ---
 
@@ -22,14 +22,14 @@ order: 5
 
 {{ stations('grsm-sugarlands', 'grsm-cades-cove') }}
 
-**Cosby and Look Rock: closed for the season.** The park's two other Tennessee campgrounds with dump stations are seasonal, and the Park Service expected both to close for the season on Oct 25, 2026. On Dec 17, Recreation.gov still had no 2027 dates for Cosby, and on Dec 18 it had none for Look Rock. Our [Smokies guide]({{ url('/guides/smokies-rv-dump-stations/') }}) has all four park stations and the park's camping rules.
+**Cosby and Look Rock: closed for the season.** The park's two other Tennessee campgrounds with dump stations are seasonal, and the Park Service expected both to close for the season on Oct 25, 2026. On Dec 21, Recreation.gov and the Park Service's camping page still had no 2027 dates for either one. Our [Smokies guide]({{ url('/guides/smokies-rv-dump-stations/') }}) has all four park stations and the park's camping rules.
 
 ## Out on I-40: 24-hour truck stops
 
 Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. Exit 407 is the Park Service's way in from I-40: TN-66 south, then US-441 through Sevierville and Pigeon Forge into the park.
 
-- **East, Exit 432 (Newport):** Love's #796 lists RV Dump Service, and the store is open 24 hours. It's 25 miles east of Exit 407. Its page also lists RV hookups, RV-friendly parking with 4 back-in spaces, and RV oil changes, tires and mechanical service. We found no notice on its page on Dec 17.
-- **West, Exit 369 (Watt Road, Knoxville):** Petro #0312 lists an RV dump and says it sells fuel 24/7, with no notice on its page on Dec 17. It's 38 miles west of Exit 407, where I-40 and I-75 share the road.
+- **East, Exit 432 (Newport):** Love's #796 lists RV Dump Service, and the store is open 24 hours. It's 25 miles east of Exit 407. Its page also lists RV hookups, RV-friendly parking with 4 back-in spaces, and RV oil changes, tires and mechanical service. We found no notice on its page on Dec 21.
+- **West, Exit 369 (Watt Road, Knoxville):** Petro #0312 lists an RV dump and says it sells fuel 24/7, with no notice on its page on Dec 21. It's 38 miles west of Exit 407, where I-40 and I-75 share the road.
 - **Northeast, I-81 Exit 4 (White Pine):** Pilot #412 lists an RV dump station in its full list of services, but its page still says store and fuel work is underway and some amenities are temporarily unavailable, without saying which. Call or ask inside first. I-81 begins at I-40 near Dandridge, east of Exit 407.
 - **South on I-75, Exit 72 (Loudon):** Love's #861 lists RV Dump Service and is open 24 hours, on the way toward Chattanooga.
 
@@ -60,20 +60,22 @@ A local business could still have a dump we haven't found.
 
 On Dec 17, 2026, we read the Park Service's Frontcountry Camping page for the Smokies (last updated Aug 12, 2026), Recreation.gov's Cades Cove and Cosby pages, Love's store pages for Newport and Loudon, the Petro's Watt Road page, Pilot's White Pine page, TA and Petro's list of Tennessee locations, TVA's camping page, the Kodak Camping World page and the Pigeon Forge KOA's RV sites page. Love's list of its locations, Pilot's Tennessee directory and the two Pilot pages whose Nearby Locations lists give the White Pine store's RV dump station came back as copies saved Dec 16. The Park Service's directions page came back as a copy saved Dec 5, and its Sugarlands page as a copy saved Dec 16. TDOT's June 2015 release about the rebuilt Exit 407 interchange in Sevierville names State Route 66. Look Rock's note comes from our Dec 18 read of its Recreation.gov page.
 
+On Dec 21, 2026, we re-read the Park Service's Frontcountry Camping page, Recreation.gov's Cades Cove, Cosby and Look Rock pages, Love's pages for Newport and Loudon and the Petro's Watt Road page. Nothing on them had changed, and Cosby and Look Rock still had no 2027 dates.
+
 ## Sources
 
 <div class="sources" markdown="1">
-- National Park Service, *Frontcountry Camping*, Great Smoky Mountains (dump stations with drinking water at Cades Cove, Cosby and Look Rock; a station across the road from Sugarlands Visitor Center, about 6 miles from Elkmont; Cades Cove open year-round; last updated Aug 12, 2026; read Dec 17, 2026): <https://home.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
+- National Park Service, *Frontcountry Camping*, Great Smoky Mountains (dump stations with drinking water at Cades Cove, Cosby and Look Rock; a station across the road from Sugarlands Visitor Center, about 6 miles from Elkmont; Cades Cove open year-round; last updated Aug 12, 2026; read Dec 17 and Dec 21, 2026): <https://home.nps.gov/grsm/planyourvisit/frontcountry-camping.htm>
 - National Park Service, *Sugarlands Area* (the park's northern gateway near Gatlinburg; the visitor center is near Newfound Gap Road (US 441) and Fighting Creek Gap Road; last updated Aug 29, 2025; copy saved Dec 16, 2026): <https://www.nps.gov/grsm/planyourvisit/sugarlands.htm>
 - National Park Service, *Directions* (I-40 Exit 407 to TN-66 South, then US-441 through Sevierville and Pigeon Forge into the park; last updated Aug 11, 2022; copy saved Dec 5, 2026): <https://www.nps.gov/grsm/planyourvisit/directions.htm>
 - Tennessee Department of Transportation, news release, June 17, 2015 (the I-40 Exit 407 interchange in Sevierville; State Route 66; read Dec 17, 2026): <https://www.tn.gov/news/2015/6/17/changes-to-i-40-exit-407-nearly-complete-new-diverging-diamond-interchange-.html>
-- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation only; office staffed part of the time from November to April; phone; about 9 miles from Townsend; directions from Maryville; read Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/232488>
-- Recreation.gov, *Cosby Campground* (dump station; no 2027 dates; read Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/232479>
-- Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Dec 13 and Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
-- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; RV hookups and RV parking; no notice; read Dec 17, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
-- Love's, store #861 (Loudon, I-75 Exit 72; RV Dump Service; open 24 hours; no notice; read Dec 17, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
+- Recreation.gov, *Cades Cove Campground* (open year-round; off-season sites by reservation only; office staffed part of the time from November to April; phone; about 9 miles from Townsend; directions from Maryville; read Dec 17 and Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/232488>
+- Recreation.gov, *Cosby Campground* (dump station; no 2027 dates; read Dec 17 and Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/232479>
+- Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Dec 13, Dec 18 and Dec 21, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
+- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; RV hookups and RV parking; no notice; read Dec 17 and Dec 21, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
+- Love's, store #861 (Loudon, I-75 Exit 72; RV Dump Service; open 24 hours; no notice; read Dec 17 and Dec 21, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copy saved Dec 16, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump; fuel 24/7; no notices; read Dec 17, 2026): <https://ta-petro.com/location/tn/petro-knoxville>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump; fuel 24/7; no notices; read Dec 17 and Dec 21, 2026): <https://ta-petro.com/location/tn/petro-knoxville>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations, by name; read Dec 17, 2026): <https://www.ta-petro.com/location/tn/>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copy saved Dec 16, 2026): <https://pilotcompany.com/locations/directory/us/tn>
 - Pilot Company store pages:
