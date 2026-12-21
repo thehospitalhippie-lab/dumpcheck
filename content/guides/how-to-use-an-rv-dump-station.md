@@ -100,6 +100,6 @@ Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}
     - Kodak, 210 East Dumplin Valley Road: <https://rv.campingworld.com/dealer/kodak-tennessee>
     - Murfreesboro, 1005 Beasie Road: <https://rv.campingworld.com/dealer/murfreesboro-tennessee>
     - Nashville, 2618 Music Valley Drive: <https://rv.campingworld.com/dealer/nashville-tennessee>
-- Tennessee Department of Transportation, *Welcome Centers & Rest Areas* (no dump stations at any Welcome Center or rest area; read Dec 12, 2026): <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same statement on Dec 12 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 - Fees, store amenities and who may use each dump come from each station's own official page, listed on its card in [the directory]({{ url('/tennessee/') }}).
 </div>

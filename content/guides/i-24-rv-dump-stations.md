@@ -100,5 +100,5 @@ We read the La Vergne, Murfreesboro, Monteagle, Christiana and Antioch pages on 
 - Recreation.gov, *Bumpus Mills* (dump station; directions from Clarksville; read Dec 6, Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
 - Recreation.gov, *Lock A* (dump station; directions from Ashland City; read Dec 6, Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
-- Tennessee Department of Transportation, *Welcome Center & Rest Areas* (no dump stations at any Welcome Center or rest area; I-24 locations by mile; two-hour limit; no overnight parking; page updated May 28, 2026; read Dec 6, 2026): <https://www.tn.gov/tdot/engineering-operations-division/welcome-center-rest-areas.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; I-24 locations by mile; two-hour limit; no overnight parking; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table on Dec 6 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 </div>

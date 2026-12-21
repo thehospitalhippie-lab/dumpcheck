@@ -136,5 +136,5 @@ On Dec 21, 2026, we re-read the Petro's page, Love's pages for Loudon, Newport a
 - Tennessee State Parks, *Norris Dam Camping* (campgrounds closed for renovation; no dump station listed; read Nov 9, 2026): <https://tnstateparks.com/parks/norris-dam/camping>
 - Tennessee State Parks, *Cove Lake State Park* (renovated campground opening in 2027; read Nov 9, 2026): <https://tnstateparks.com/parks/cove-lake>
 - Tennessee State Parks, *Frozen Head Camping* (no dump stations; read Nov 10, 2026): <https://tnstateparks.com/parks/frozen-head/camping>
-- Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18)): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 </div>

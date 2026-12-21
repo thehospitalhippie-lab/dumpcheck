@@ -86,5 +86,5 @@ On Dec 21, 2026, we re-read the Park Service's Frontcountry Camping page, Recrea
 - Camping World, Kodak, Tennessee store page (210 East Dumplin Valley Rd.; services list with propane, no dump station; read Dec 17, 2026): <https://rv.campingworld.com/dealer/kodak-tennessee>
 - KOA, *Pigeon Forge / Gatlinburg KOA Holiday*, RV sites page (3122 Veterans Blvd.; open all year; no dump station mentioned; read Dec 17, 2026): <https://koa.com/campgrounds/pigeon-forge/site-type/rv-camping-sites/>
 - National Park Service, *Contact Us*, Great Smoky Mountains (recorded park information line, 865-436-1200): <https://www.nps.gov/grsm/contacts.htm>
-- Tennessee Department of Transportation, *Welcome Center & Rest Areas* (no dump stations at any Welcome Center or rest area; updated May 28, 2026; read Dec 16, 2026): <https://tn.gov/tdot/maintenance/welcome-center---rest-areas.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same statement on Dec 16 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 </div>

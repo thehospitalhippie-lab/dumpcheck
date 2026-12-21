@@ -86,5 +86,5 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - Tennessee State Parks, *Indian Mountain Camping* (dump station in the Main Campground; read Nov 10, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/indian-mountain>
 - Tennessee State Parks, *Cove Lake State Park* (renovated campground opening in 2027; read Nov 9, 2026): <https://tnstateparks.com/parks/cove-lake>
 - Campbell County, *Visitors* (I-75 Exit 160 for Jellico and Exit 134 for Caryville; read Dec 3, 2026): <https://campbellcountytn.gov/visitors/>
-- Tennessee Department of Transportation, *Welcome Centers & Rest Areas*: <https://www.tn.gov/tdot/drivers---traffic/welcome-centers---rest-areas-.html>
+- Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18)): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 </div>
