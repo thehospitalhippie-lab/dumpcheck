@@ -14,7 +14,7 @@ order: 2
 **Quick answer:** Plan your dumps around three truck stops that list an RV dump: 24-hour Love's Travel Stops at **Exit 33** (Charleston) and **Exit 72** (Loudon), and the Petro at **Exit 369** (Watt Road) in Knoxville, where I-75 shares the road with I-40. None of the other truck stops we checked on I-75 lists one, though Pilot's Niota page shows only part of its list. North of Knoxville, the only dump station we've verified is at Indian Mountain State Park in Jellico (Exit 160), and you should call it first. Tennessee rest areas don't have dump stations either.
 </div>
 
-Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. Coming north from Georgia, Love's at Exit 33 is the first truck-stop dump we've found in Tennessee. On the Georgia side, 24-hour Love's #735 in Calhoun (Georgia Exit 310) lists RV Dump Service; see our [Georgia list]({{ url('/georgia/') }}). From there it's 39 miles to Love's in Loudon, and the Petro on Watt Road is just past the spot where I-75 joins I-40 west of Knoxville.
+Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. Coming north from Georgia, Love's at Exit 33 is the first truck-stop dump we've found in Tennessee. On the Georgia side, 24-hour Love's #735 in Calhoun (Georgia Exit 310) lists RV Dump Service; our [I-75 in Georgia guide]({{ url('/guides/i-75-georgia-rv-dump-stations/') }}) goes exit by exit to Florida. From there it's 39 miles to Love's in Loudon, and the Petro on Watt Road is just past the spot where I-75 joins I-40 west of Knoxville.
 
 ## Chattanooga to Knoxville
 

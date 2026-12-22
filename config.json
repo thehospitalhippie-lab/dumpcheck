@@ -48,7 +48,11 @@
     },
     "/georgia/": {
       "title": "Georgia RV Dump Station List: Open Now? | DumpCheck",
-      "description": "Georgia RV dump stations we've checked: 24-hour Love's stops on I-75, I-85, I-16 and I-95, plus lake campgrounds. See status, phone and check date."
+      "description": "Georgia RV dump stations we've checked: 24-hour stops on I-75, I-85, I-16 and I-95, plus lake campgrounds. See status, phone and check date."
+    },
+    "/guides/i-75-georgia-rv-dump-stations/": {
+      "title": "I-75 RV Dump Stations in Georgia, Exit by Exit | DumpCheck",
+      "description": "I-75 RV dump stations in Georgia, exit by exit: nine truck stops, two gaps of about 100 miles, and the last dump before Florida. Plan ahead."
     },
     "/guides/nashville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Nashville, TN | DumpCheck",
