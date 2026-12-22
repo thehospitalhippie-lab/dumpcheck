@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-21
+updated: 2026-12-22
 order: 1
 ---
 
@@ -48,7 +48,7 @@ Pilot lists an RV dump station at its store #412, a few miles up I-81 from I-40.
 
 ## Campgrounds a few miles off I-40
 
-Three U.S. Army Corps of Engineers campgrounds near I-40 list dump stations on Recreation.gov (Seven Points checked Dec 20, Long Branch and Floating Mill Dec 18, 2026): Seven Points (Exit 221B, in Hermitage) on J. Percy Priest Lake, and Long Branch (Exit 268) and Floating Mill (Exit 273) on Center Hill Lake. They're campgrounds, not truck stops. None posts season dates or says whether you can dump if you aren't camping there, so call before you exit. More in our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
+Three U.S. Army Corps of Engineers campgrounds near I-40 list dump stations on Recreation.gov (Seven Points checked Dec 20, Long Branch and Floating Mill Dec 22, 2026): Seven Points (Exit 221B, in Hermitage) on J. Percy Priest Lake, and Long Branch (Exit 268) and Floating Mill (Exit 273) on Center Hill Lake. They're campgrounds, not truck stops. None posts season dates or says whether you can dump if you aren't camping there, so call before you exit. More in our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}).
 
 {{ stations('usace-seven-points', 'usace-long-branch', 'usace-floating-mill') }}
 
@@ -102,6 +102,6 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, Dec 11, Dec 17 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - TravelCenters of America, TA and Petro stops with no RV dump listed (read Dec 2, 2026; TA Franklin re-read twice Dec 8 and TA Antioch Dec 20): TA Antioch #0117 (I-24 Exit 62) <https://www.ta-petro.com/location/tn/ta-antioch/>, TA Franklin #0544 (I-65 Exit 61) <https://www.ta-petro.com/location/tn/ta-franklin/>, TA Caryville #0255 (Pioneer, I-75 Exit 141) <https://www.ta-petro.com/location/tn/ta-caryville/>, TA Davy Crockett Travel Center #0201 (Greeneville, I-81 Exit 36) <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>; the I-40 stops are listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
 - Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions; read Dec 16, 2026, and at its plain address Dec 20): <https://www.recreation.gov/camping/campgrounds/232702?tab=info> and <https://recreation.gov/camping/campgrounds/232702>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Dec 18, 2026): <https://www.recreation.gov/camping/campgrounds/232630?tab=info>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read twice Dec 18, 2026, at its plain address): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read twice Dec 18, 2026, and again Dec 22, at its plain address): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
 </div>

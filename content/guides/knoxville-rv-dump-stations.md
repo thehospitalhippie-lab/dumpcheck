@@ -7,7 +7,7 @@ nav: Knoxville
 eyebrow: Knoxville area
 lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81. Most campground dumps nearby are closed or call-first this winter, except Cades Cove in the Smokies.
 summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, Pilot at White Pine, and the campgrounds around Knoxville.
-updated: 2026-12-21
+updated: 2026-12-22
 order: 5
 ---
 
@@ -76,7 +76,7 @@ TVA says its six dam campgrounds are open March 15 to Nov 15. Four are near Knox
 
 {{ stations('tsp-panther-creek', 'tsp-indian-mountain') }}
 
-The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 11, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
+The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 22, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
 
 ### Heading to the Smokies?
 

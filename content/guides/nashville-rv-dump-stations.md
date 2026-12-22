@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-20
+updated: 2026-12-22
 order: 4
 ---
 
@@ -43,7 +43,7 @@ Recreation.gov doesn't post season dates for them (checked Dec 20, 2026), and th
 
 ## Call first: Lock A on Cheatham Lake
 
-Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 19, 2026), so call the campground before you drive out.
+Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 22, 2026), so call the campground before you drive out.
 
 {{ station('usace-lock-a') }}
 
@@ -72,7 +72,7 @@ More state parks near Nashville and private RV parks are next on our list (the f
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS, April 2015): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
-- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14, Dec 19 and Dec 22, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/camping/gateways/384>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

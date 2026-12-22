@@ -219,7 +219,7 @@
     "notes": "A 24-site horse camp, now run by the National Park Service. Recreation.gov says the campground is unstaffed and lists 423-286-7275 for it, and the park's 2027 campground sheet gives a campground office number, 423-286-8368; the phone above is the park's main line. The park's 2027 campground rules say gray water goes to the bathhouse or the dump station, never on the ground.",
     "sources": [
       {
-        "title": "National Park Service: Station Camp Campground, Big South Fork (dump station; open year-round; operated by NPS; 24 sites with water and electric hookups; $30 a night; page updated Nov 19, 2026; read Dec 19, 2026)",
+        "title": "National Park Service: Station Camp Campground, Big South Fork (dump station; open year-round; operated by NPS; 24 sites with water and electric hookups; $30 a night; page updated Nov 19, 2026; read Dec 19 and Dec 22, 2026)",
         "url": "https://www.nps.gov/biso/planyourvisit/station-camp-campground.htm"
       },
       {
@@ -231,11 +231,11 @@
         "url": "https://www.recreation.gov/camping/campgrounds/10004358?tab=info"
       },
       {
-        "title": "National Park Service: Pay.Gov General Use Fees, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; doesn't name the dump station; page updated Dec 12, 2026; read twice Dec 18, 2026)",
-        "url": "https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm"
+        "title": "National Park Service: Pay.Gov General Use Fees, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; doesn't name the dump station; page updated Dec 12, 2026; read twice Dec 18 and again Dec 22, 2026)",
+        "url": "https://www.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm"
       }
     ],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-seven-points",
@@ -395,7 +395,7 @@
     "notes": "Recreation.gov lists the dump station with the hot showers and boat launch. Sites have 50-amp electric hookups. From Ashland City, take Highway 12 west about 8 miles to Cheap Hill, then turn left on Cheatham Dam Road and go about 4 miles. Recreation.gov's number for the Corps at Cheatham Lock and Dam is 615-792-5697.",
     "sources": [
       {
-        "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions; reservable sites only; read Dec 14 and Dec 19, 2026)",
+        "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions; reservable sites only; read Dec 14, Dec 19 and Dec 22, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232627"
       },
       {
@@ -403,7 +403,7 @@
         "url": "https://recreation.gov/camping/gateways/384"
       }
     ],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-salt-lick-creek",
@@ -429,14 +429,14 @@
     "sources": [
       {
         "title": "Recreation.gov: Salt Lick Creek campground page (dump station, drinking water, address, phone, directions)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232697"
+        "url": "https://www.recreation.gov/camping/campgrounds/232697?tab=info"
       },
       {
         "title": "Recreation.gov: Cordell Hull Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
         "url": "https://www.recreation.gov/camping/gateways/385"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-lillydale",
@@ -465,7 +465,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232623?tab=info"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-obey-river",
@@ -491,10 +491,10 @@
     "sources": [
       {
         "title": "Recreation.gov: Obey River Park (dump station, drinking water, gate hours, phones, directions)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232654"
+        "url": "https://www.recreation.gov/camping/campgrounds/232654?tab=campsites"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-willow-grove",
@@ -548,7 +548,7 @@
     "notes": "A small campground: 15 sites with water and electric hookups, plus hot showers, a boat ramp and a marina. From Clarksville, take Highway 79 south 20 miles to Highway 120, follow it 10 miles to Bumpus Mills, then take Tobaccoport Road, Oak Hill Road and Forest Trail (Recreation.gov has the turns). The Corps' Lake Barkley office, in Kentucky: 270-362-4236.",
     "sources": [
       {
-        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions from Clarksville; read Dec 14 and Dec 19, 2026)",
+        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions from Clarksville; read Dec 14, Dec 19 and Dec 22, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232537"
       },
       {
@@ -556,7 +556,7 @@
         "url": "https://www.recreation.gov/camping/gateways/382"
       }
     ],
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "rjourney-clarksville-rv-resort",
@@ -626,7 +626,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "usace-long-branch",
@@ -652,14 +652,14 @@
     "sources": [
       {
         "title": "Recreation.gov: Long Branch campground page (dump station photo, drinking water, address, phone, directions)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232630?tab=info"
+        "url": "https://www.recreation.gov/camping/campgrounds/232630"
       },
       {
         "title": "Recreation.gov: Center Hill Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "loves-white-house-629",

@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Clarksville · I-24 at the Kentucky line
 lede: One place in Clarksville says the public can dump there, Clarksville RV Resort, off I-24 at Exit 1, for $15. None of the truck stops we checked in town lists an RV dump, so the nearest 24-hour one in Tennessee is the Love's in White House, north of Nashville.
 summary: A $15 public dump at an RV park off I-24 Exit 1, no truck-stop dump in town, and the Corps campgrounds and 24-hour Love's nearby.
-updated: 2026-12-19
+updated: 2026-12-22
 order: 5
 ---
 
@@ -71,7 +71,7 @@ Our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has the 
 
 ## How we checked
 
-On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more pages on its site that give the same $15 public price; one of them said the park operates year-round. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, and we read Love's list of all its locations, TA and Petro's Tennessee list and Pilot's two Oak Grove, Ky., store pages. The exit numbers come from TDOT's Region 3 North ramp diagrams (September 2023), read twice. TDOT's rest-area page came back only as a copy saved Dec 13. On Dec 19 we read the park page twice and the other two pages again. The $15 public price is unchanged, both other pages add a fresh-water fill ($5 for the public, free for guests), and none of the three says the park is open year-round: the page that said so on Dec 14 now covers long-term stays instead. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, with no changes. The Tennessee State Parks website didn't load for us on Dec 14 or Dec 19, so the Paris Landing note comes from our last read of the park's page, on Nov 8.
+On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more pages on its site that give the same $15 public price; one of them said the park operates year-round. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, and we read Love's list of all its locations, TA and Petro's Tennessee list and Pilot's two Oak Grove, Ky., store pages. The exit numbers come from TDOT's Region 3 North ramp diagrams (September 2023), read twice. TDOT's rest-area page came back only as a copy saved Dec 13. On Dec 19 we read the park page twice and the other two pages again. The $15 public price is unchanged, both other pages add a fresh-water fill ($5 for the public, free for guests), and none of the three says the park is open year-round: the page that said so on Dec 14 now covers long-term stays instead. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, with no changes. On Dec 22 we re-read the Bumpus Mills and Lock A pages again, with no changes. The Tennessee State Parks website didn't load for us on Dec 14 or Dec 19, so the Paris Landing note comes from our last read of the park's page, on Nov 8.
 
 ## Sources
 
@@ -87,8 +87,8 @@ On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more 
 - Pilot Company store pages. Each page's Nearby Locations section lists three other stores:
     - Flying J #662, Oak Grove, Kentucky (lists Pilot #439 and #49 in Oak Grove and #156 in Madisonville, Ky.; read Dec 14, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/18750-herndon-oak-grove-rd>
     - Pilot #439, Oak Grove, Kentucky (lists Flying J #662, Pilot #49 and #156; read Dec 14, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/12900-fort-campbell-blvd>
-- Recreation.gov, *Bumpus Mills* (dump station; 15 sites with water and electric hookups; directions from Clarksville; phones; read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
-- Recreation.gov, *Lock A* (dump station; directions from Ashland City; phone; read Dec 14 and Dec 19, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
+- Recreation.gov, *Bumpus Mills* (dump station; 15 sites with water and electric hookups; directions from Clarksville; phones; read Dec 14, Dec 19 and Dec 22, 2026): <https://www.recreation.gov/camping/campgrounds/232537>
+- Recreation.gov, *Lock A* (dump station; directions from Ashland City; phone; read Dec 14, Dec 19 and Dec 22, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
 - Tennessee Department of Transportation, *Region 3 North Ramp Diagrams* (I-24 Exit 1, SR-48; Exit 11, SR-76; Exit 44, I-65 North; September 2023; read twice Dec 14, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_North_Ramp%20Diagrams.pdf>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; I-24 Welcome Center at mile 0.4, Montgomery County; two-hour parking limit; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table in a copy saved Dec 13 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 - Tennessee State Parks, *Paris Landing Camping* (dump station in the Main Campground; no campground dates; read Nov 8, 2026): <https://tnstateparks.com/parks/paris-landing/camping>
