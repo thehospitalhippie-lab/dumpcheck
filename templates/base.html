@@ -34,7 +34,7 @@
         <span>{{ site.site_name }}</span>
       </a>
       <nav class="site-nav" aria-label="Main">
-        <a href="{{ url('/tennessee/') }}"{% if page.path == '/tennessee/' %} aria-current="page"{% endif %}>All stations</a>
+        {% for st in site.states %}<a href="{{ url(st.path) }}"{% if page.path == st.path %} aria-current="page"{% endif %}>{{ st.name }}</a>{% endfor %}
         {% for g in guides if g.nav %}<a href="{{ url(g.path) }}"{% if page.path == g.path %} aria-current="page"{% endif %}>{{ g.nav }}</a>{% endfor %}
         <a href="{{ url('/about/') }}"{% if page.path == '/about/' %} aria-current="page"{% endif %}>About</a>
       </nav>

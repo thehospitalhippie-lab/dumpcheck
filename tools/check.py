@@ -8,6 +8,8 @@ Checks:
 - every guide has a Sources section, and no source URL hides an "@" in its host
 - every built HTML page has a <title>, a meta description and exactly one <h1>
 - every internal link resolves to a built file
+- tagged Amazon links have the required disclosure above them, and Harvest Hosts
+  is not mentioned until its approved link is switched on
 """
 import datetime as dt
 import json
@@ -18,9 +20,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
-REGIONS = {"east", "middle", "west"}
+CONFIG = json.loads((ROOT / "config.json").read_text())
+sys.path.insert(0, str(ROOT))
+from build import REGIONS as STATE_REGIONS  # noqa: E402  (one list of regions, kept in build.py)
+STATES = {st["slug"]: {key for key, _ in STATE_REGIONS.get(st["slug"], [])} for st in CONFIG["states"]}
 STATUSES = {"open", "check", "seasonal-closed", "closed"}
-REQUIRED = ["id", "name", "region", "area", "operator", "kind", "where", "status", "status_note",
+REQUIRED = ["id", "name", "state", "region", "area", "operator", "kind", "where", "status", "status_note",
             "season", "access", "fee", "water", "sources", "last_checked"]
 
 problems = []
@@ -38,8 +43,10 @@ def check_stations():
         if sid in seen:
             problems.append(f"{sid}: duplicate id")
         seen.add(sid)
-        if s.get("region") not in REGIONS:
-            problems.append(f"{sid}: bad region {s.get('region')}")
+        if s.get("state") not in STATES:
+            problems.append(f"{sid}: bad state {s.get('state')} (add it to config.json states and build.py REGIONS)")
+        elif s.get("region") not in STATES[s["state"]]:
+            problems.append(f"{sid}: bad region {s.get('region')} for {s['state']}")
         if s.get("status") not in STATUSES:
             problems.append(f"{sid}: bad status {s.get('status')}")
         for src in s.get("sources", []):
@@ -102,8 +109,17 @@ def check_site():
         base = m.group(1)
     for page in OUT.rglob("*.html"):
         p = PageParser()
-        p.feed(page.read_text())
+        html = page.read_text()
+        p.feed(html)
         rel = page.relative_to(OUT)
+        # A tagged Amazon link needs Amazon's own sentence above it.
+        first = re.search(r'href="https://www\.amazon\.com/[^"]*tag=', html)
+        if first and "As an Amazon Associate I earn from qualifying purchases." not in html[:first.start()]:
+            problems.append(f"{rel}: Amazon links need amazon_note() above the first one")
+        # A partner's name stays off the site until its approved link is in config.json.
+        for prog in CONFIG.get("rv_programs", []):
+            if not prog.get("affiliate") and prog["name"] == "Harvest Hosts" and prog["name"].lower() in html.lower():
+                problems.append(f"{rel}: mentions {prog['name']} before they approved it")
         if not p.has_title:
             problems.append(f"{rel}: missing <title>")
         if not p.has_desc:

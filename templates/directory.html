@@ -2,7 +2,7 @@
 {% block head %}<script type="application/ld+json">{{ jsonld | safe }}</script>{% endblock %}
 {% block content %}
 <header class="page-head wrap">
-  <p class="eyebrow">{{ site.state }} · {{ stations|length }} stations · Checked {{ updated_human }}</p>
+  <p class="eyebrow">{{ state.name }} · {{ stations|length }} stations · Checked {{ checked_human }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lede">Each station below is confirmed by an official source, with the date we checked. Stations change, so call ahead if you're running low.</p>
 </header>
@@ -22,7 +22,7 @@
     <div class="cards">{% for s in items %}{% include "_card.html" %}{% endfor %}</div>
   </section>
   {% endfor %}
-  <p class="next-up">More Corps of Engineers and TVA lake campgrounds, more of West Tennessee and more truck stops are next on our list. <a href="{{ url('/suggest/') }}">Know a station we're missing?</a></p>
+  <p class="next-up">{{ state.next_up }} <a href="{{ url('/suggest/') }}">Know a station we're missing?</a></p>
 </div>
 <script>
 (function () {

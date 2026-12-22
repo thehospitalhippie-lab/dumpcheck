@@ -39,13 +39,13 @@ order: 6
 
 ## What to keep in your kit
 
+{{ amazon_note() }}
+
 - {{ amazon('RV sewer hose kit', 'A sewer hose') }} with a twist-on fitting
 - {{ amazon('disposable nitrile gloves', 'Disposable gloves') }}
 - {{ amazon('RV clear elbow sewer adapter', 'A clear elbow') }}, so you can see when the tank runs clear
 - {{ amazon('RV sewer hose support', 'A hose support') }} (optional)
 - A separate rinse hose, labeled for waste only
-
-{% if site.amazon_tag %}<p class="affiliate-note">As an Amazon Associate, DumpCheck earns from qualifying purchases. <a href="{{ url('/disclosures/') }}">Disclosures</a>.</p>{% endif %}
 
 {{ rv_programs() }}
 

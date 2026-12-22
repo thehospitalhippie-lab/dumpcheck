@@ -10,7 +10,7 @@
   </header>
   <div class="prose wrap narrow">
     {{ body | safe }}
-    {% if page.kind == 'guide' %}<p class="back"><a href="{{ url('/tennessee/') }}">← Every station we've checked in {{ site.state }}</a></p>{% endif %}
+    {% if page.kind == 'guide' %}<p class="back"><a href="{{ url(page.home_state.path) }}">← Every station we've checked in {{ page.home_state.name }}</a></p>{% endif %}
   </div>
 </article>
 {% endblock %}

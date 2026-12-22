@@ -28,7 +28,12 @@ from markupsafe import Markup, escape
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
 
-REGIONS = [("east", "East Tennessee"), ("middle", "Middle Tennessee"), ("west", "West Tennessee")]
+# Regions for each state's directory page, in page order. Keys are the state slugs in config.json "states".
+REGIONS = {
+    "tennessee": [("east", "East Tennessee"), ("middle", "Middle Tennessee"), ("west", "West Tennessee")],
+    "georgia": [("north", "North Georgia"), ("central", "West and Central Georgia"), ("south", "South Georgia"),
+                ("coast", "Coastal Georgia")],
+}
 STATUS = {
     "open": ("Open", "The official source shows it operating now."),
     "check": ("Call first", "An official source confirms the station, but not this season's dates or hours."),
@@ -58,7 +63,7 @@ def parse_front_matter(text):
 
 
 def maps_link(s):
-    q = s.get("address") or f"{s['name']}, {s['where']}, Tennessee"
+    q = s.get("address") or f"{s['name']}, {s['where']}, {s['state_name']}"
     return "https://www.google.com/maps/search/?api=1&query=" + quote_plus(q)
 
 
@@ -82,7 +87,16 @@ def main():
 
     stations = json.loads((ROOT / "data" / "stations.json").read_text())
     by_id = {s["id"]: s for s in stations}
+    states = site["states"]
+    state_by_slug = {st["slug"]: st for st in states}
+    site["states_label"] = " and ".join(st["name"] for st in states)
+    for st in states:
+        mine = [s for s in stations if s["state"] == st["slug"]]
+        st["path"] = f"/{st['slug']}/"
+        st["total"] = len(mine)
+        st["counts"] = {k: sum(1 for s in mine if s["status"] == k) for k in STATUS}
     for s in stations:
+        s["state_name"] = state_by_slug[s["state"]]["name"]
         s["maps"] = maps_link(s)
         s["status_label"] = STATUS[s["status"]][0]
 
@@ -127,7 +141,14 @@ def main():
         tag = site.get("amazon_tag", "").strip()
         href = f"https://www.amazon.com/s?k={quote_plus(query)}" + (f"&tag={tag}" if tag else "")
         rel = "sponsored nofollow noopener" if tag else "nofollow noopener"
-        return Markup(f'<a href="{href}" rel="{rel}">{label or query}</a>')
+        return Markup(f'<a href="{href}" rel="{rel}">{label or query} (on Amazon)</a>')
+
+    def amazon_note():
+        # Amazon's required sentence, word for word. Put it above the first Amazon link on a page.
+        if not site.get("amazon_tag", "").strip():
+            return Markup("")
+        return Markup('<p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases. '
+                      f'<a href="{url("/disclosures/")}">Disclosures</a>.</p>')
 
     def rv_programs():
         # Only approved affiliate programs show; nothing renders until Micaiah pastes a link in chat.
@@ -140,10 +161,10 @@ def main():
                       f'<ul>{items}</ul><p class="affiliate-note">These are affiliate links: if you join through one, DumpCheck may earn a commission '
                       f'at no extra cost to you. They never affect which stations we list. <a href="{url("/disclosures/")}">Disclosures</a>.</p></aside>')
 
-    def count(status):
-        return sum(1 for s in stations if s["status"] == status)
+    def count(status, state=None):
+        return sum(1 for s in stations if s["status"] == status and state in (None, s["state"]))
 
-    md_globals = dict(site=site, url=url, station=station, stations=stations_grid, amazon=amazon, count=count, rv_programs=rv_programs)
+    md_globals = dict(site=site, url=url, station=station, stations=stations_grid, amazon=amazon, amazon_note=amazon_note, count=count, rv_programs=rv_programs)
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -178,30 +199,35 @@ def main():
         if meta.get("kind") == "guide":
             jsonld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": meta["title"],
                                  "description": meta.get("description", ""), "dateModified": meta.get("updated", updated_all)})
+        meta["home_state"] = state_by_slug[meta.get("state", states[0]["slug"])]
         write(meta["path"], env.get_template("page.html").render(page=meta, body=html_body, jsonld=jsonld, **common))
         sitemap.append((meta["path"], meta.get("updated", updated_all)))
 
-    # ---------- statewide directory ----------
-    current["page"] = "/tennessee/"
-    page = dict(path="/tennessee/", title=f"RV dump stations in {site['state']}, checked and dated",
-                description=f"Every {site['state']} RV dump station we've checked against an official source: status, season, fee, water, phone and the date we checked.")
-    groups = [(label, [s for s in stations if s["region"] == key]) for key, label in REGIONS]
-    groups = [(label, items) for label, items in groups if items]
+    # ---------- one directory page per state ----------
     order = {"open": 0, "check": 1, "seasonal-closed": 2, "closed": 3}
-    for _, items in groups:
-        items.sort(key=lambda s: (order[s["status"]], s["area"], s["name"]))
-    item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": page["title"],
-                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": s["name"]} for i, s in enumerate(stations)]}
-    write(page["path"], env.get_template("directory.html").render(page=page, groups=groups, stations=stations,
-                                                                  jsonld=json.dumps(item_list), **common))
-    sitemap.append((page["path"], updated_all))
+    for st in states:
+        current["page"] = st["path"]
+        mine = [s for s in stations if s["state"] == st["slug"]]
+        checked = max(s["last_checked"] for s in mine)
+        page = dict(path=st["path"], title=f"RV dump stations in {st['name']}, checked and dated",
+                    description=f"Every {st['name']} RV dump station we've checked against an official source: status, season, fee, water, phone and the date we checked.")
+        groups = [(label, [s for s in mine if s["region"] == key]) for key, label in REGIONS[st["slug"]]]
+        groups = [(label, items) for label, items in groups if items]
+        for _, items in groups:
+            items.sort(key=lambda s: (order[s["status"]], s["area"], s["name"]))
+        item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": page["title"],
+                     "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": s["name"]} for i, s in enumerate(mine)]}
+        write(page["path"], env.get_template("directory.html").render(page=page, state=st, groups=groups, stations=mine,
+                                                                      checked_human=human_date(checked),
+                                                                      jsonld=json.dumps(item_list), **common))
+        sitemap.append((page["path"], updated_all if st is states[0] else checked))
 
     # ---------- home + 404 ----------
     current["page"] = "/"
     page = dict(path="/", title=site["site_name"], description=site["description"])
     open_now = [s for s in stations if s["status"] == "open"]
     write("/", env.get_template("home.html").render(page=page, stations=stations, open_now=open_now,
-                                                     counts={k: count(k) for k in STATUS}, **common))
+                                                     **common))
     sitemap.insert(0, ("/", updated_all))
     page = dict(path="/404.html", title="Page not found", description="This page could not be found.")
     (OUT / "404.html").write_text(env.get_template("404.html").render(page=page, **common))

@@ -3,6 +3,6 @@
 <section class="page-head wrap narrow">
   <h1>Nothing to see here.</h1>
   <p class="lede">That page doesn't exist, or it moved.</p>
-  <p><a class="button" href="{{ url('/tennessee/') }}">See every station we've checked</a></p>
+  <p>{% for st in site.states %}<a class="button" href="{{ url(st.path) }}">{{ st.name }} stations</a> {% endfor %}</p>
 </section>
 {% endblock %}

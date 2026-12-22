@@ -1,6 +1,6 @@
 # DumpCheck
 
-Tennessee RV dump stations that are actually open, each checked against an official source and dated.
+Tennessee and Georgia RV dump stations that are actually open, each checked against an official source and dated.
 
 Static HTML built by `build.py` into `docs/`, served by GitHub Pages. Yeha, an AI research agent, verifies and adds stations on a schedule; its manual is `yeha/YEHA.md`.
 

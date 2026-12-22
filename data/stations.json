@@ -2,6 +2,7 @@
   {
     "id": "grsm-cades-cove",
     "name": "Cades Cove Campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Smokies",
     "operator": "National Park Service",
@@ -46,6 +47,7 @@
   {
     "id": "grsm-sugarlands",
     "name": "Sugarlands dump station (across from the visitor center)",
+    "state": "tennessee",
     "region": "east",
     "area": "Smokies",
     "operator": "National Park Service",
@@ -78,6 +80,7 @@
   {
     "id": "grsm-cosby",
     "name": "Cosby Campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Smokies",
     "operator": "National Park Service",
@@ -118,6 +121,7 @@
   {
     "id": "grsm-look-rock",
     "name": "Look Rock Campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Smokies",
     "operator": "National Park Service",
@@ -158,6 +162,7 @@
   {
     "id": "biso-bandy-creek",
     "name": "Bandy Creek Campground dump station (Big South Fork)",
+    "state": "tennessee",
     "region": "east",
     "area": "Big South Fork",
     "operator": "National Park Service",
@@ -194,6 +199,7 @@
   {
     "id": "biso-station-camp",
     "name": "Station Camp Campground dump station (Big South Fork)",
+    "state": "tennessee",
     "region": "east",
     "area": "Big South Fork",
     "operator": "National Park Service",
@@ -234,6 +240,7 @@
   {
     "id": "usace-seven-points",
     "name": "Seven Points Campground dump station (J. Percy Priest Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "U.S. Army Corps of Engineers",
@@ -278,6 +285,7 @@
   {
     "id": "usace-anderson-road",
     "name": "Anderson Road Campground dump station (J. Percy Priest Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "U.S. Army Corps of Engineers",
@@ -322,6 +330,7 @@
   {
     "id": "usace-poole-knobs",
     "name": "Poole Knobs Campground dump station (J. Percy Priest Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "U.S. Army Corps of Engineers",
@@ -366,6 +375,7 @@
   {
     "id": "usace-lock-a",
     "name": "Lock A Campground dump station (Cheatham Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "U.S. Army Corps of Engineers",
@@ -398,6 +408,7 @@
   {
     "id": "usace-salt-lick-creek",
     "name": "Salt Lick Creek Campground dump station (Cordell Hull Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Cordell Hull Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -430,6 +441,7 @@
   {
     "id": "usace-lillydale",
     "name": "Lillydale Campground dump station (Dale Hollow Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Dale Hollow Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -458,6 +470,7 @@
   {
     "id": "usace-obey-river",
     "name": "Obey River Park campground dump station (Dale Hollow Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Dale Hollow Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -486,6 +499,7 @@
   {
     "id": "usace-willow-grove",
     "name": "Willow Grove Campground dump station (Dale Hollow Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Dale Hollow Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -514,6 +528,7 @@
   {
     "id": "usace-bumpus-mills",
     "name": "Bumpus Mills Campground dump station (Lake Barkley)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Lake Barkley",
     "operator": "U.S. Army Corps of Engineers",
@@ -546,6 +561,7 @@
   {
     "id": "rjourney-clarksville-rv-resort",
     "name": "Clarksville RV Resort dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Clarksville area",
     "operator": "Clarksville RV Resort (RJourney)",
@@ -582,6 +598,7 @@
   {
     "id": "usace-floating-mill",
     "name": "Floating Mill Park campground dump station (Center Hill Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Center Hill Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -614,6 +631,7 @@
   {
     "id": "usace-long-branch",
     "name": "Long Branch Campground dump station (Center Hill Lake)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Center Hill Lake",
     "operator": "U.S. Army Corps of Engineers",
@@ -646,6 +664,7 @@
   {
     "id": "loves-white-house-629",
     "name": "Love's Travel Stop #629 (White House)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "Love's Travel Stops",
@@ -678,6 +697,7 @@
   {
     "id": "loves-jasper-490",
     "name": "Love's Travel Stop #490 (Jasper)",
+    "state": "tennessee",
     "region": "east",
     "area": "Chattanooga area",
     "operator": "Love's Travel Stops",
@@ -706,6 +726,7 @@
   {
     "id": "loves-loudon-861",
     "name": "Love's Travel Stop #861 (Loudon)",
+    "state": "tennessee",
     "region": "east",
     "area": "Knoxville area",
     "operator": "Love's Travel Stops",
@@ -738,6 +759,7 @@
   {
     "id": "loves-mosheim-787",
     "name": "Love's Travel Stop #787 (Mosheim)",
+    "state": "tennessee",
     "region": "east",
     "area": "Greeneville area",
     "operator": "Love's Travel Stops",
@@ -770,6 +792,7 @@
   {
     "id": "loves-jackson-244",
     "name": "Love's Travel Stop #244 (Jackson)",
+    "state": "tennessee",
     "region": "west",
     "area": "Jackson area",
     "operator": "Love's Travel Stops",
@@ -802,6 +825,7 @@
   {
     "id": "loves-holladay-791",
     "name": "Love's Travel Stop #791 (Holladay)",
+    "state": "tennessee",
     "region": "west",
     "area": "Tennessee River area",
     "operator": "Love's Travel Stops",
@@ -830,6 +854,7 @@
   {
     "id": "loves-baxter-330",
     "name": "Love's Travel Stop #330 (Baxter)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Cookeville area",
     "operator": "Love's Travel Stops",
@@ -862,6 +887,7 @@
   {
     "id": "loves-newport-796",
     "name": "Love's Travel Stop #796 (Newport)",
+    "state": "tennessee",
     "region": "east",
     "area": "Newport area",
     "operator": "Love's Travel Stops",
@@ -894,6 +920,7 @@
   {
     "id": "loves-memphis-344",
     "name": "Love's Travel Stop #344 (Memphis)",
+    "state": "tennessee",
     "region": "west",
     "area": "Memphis area",
     "operator": "Love's Travel Stops",
@@ -926,6 +953,7 @@
   {
     "id": "loves-mt-juliet-793",
     "name": "Love's Travel Stop #793 (Mt. Juliet)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "Love's Travel Stops",
@@ -958,6 +986,7 @@
   {
     "id": "loves-columbia-346",
     "name": "Love's Travel Stop #346 (Columbia)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Columbia area",
     "operator": "Love's Travel Stops",
@@ -990,6 +1019,7 @@
   {
     "id": "loves-charleston-364",
     "name": "Love's Travel Stop #364 (Charleston)",
+    "state": "tennessee",
     "region": "east",
     "area": "Cleveland area",
     "operator": "Love's Travel Stops",
@@ -1022,6 +1052,7 @@
   {
     "id": "loves-dyersburg-641",
     "name": "Love's Travel Stop #641 (Dyersburg)",
+    "state": "tennessee",
     "region": "west",
     "area": "Dyersburg area",
     "operator": "Love's Travel Stops",
@@ -1050,6 +1081,7 @@
   {
     "id": "loves-hillsboro-764",
     "name": "Love's Travel Stop #764 (Hillsboro)",
+    "state": "tennessee",
     "region": "middle",
     "area": "Manchester area",
     "operator": "Love's Travel Stops",
@@ -1082,6 +1114,7 @@
   {
     "id": "pilot-white-pine-412",
     "name": "Pilot Travel Center #412 (White Pine)",
+    "state": "tennessee",
     "region": "east",
     "area": "Morristown area",
     "operator": "Pilot Travel Centers",
@@ -1118,6 +1151,7 @@
   {
     "id": "petro-knoxville-312",
     "name": "Petro Knoxville #0312 (Watt Road)",
+    "state": "tennessee",
     "region": "east",
     "area": "Knoxville area",
     "operator": "TravelCenters of America (Petro)",
@@ -1154,6 +1188,7 @@
   {
     "id": "tsp-rock-island",
     "name": "Rock Island State Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Sparta area",
     "operator": "Tennessee State Parks",
@@ -1190,6 +1225,7 @@
   {
     "id": "tsp-cedars-of-lebanon",
     "name": "Cedars of Lebanon State Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Nashville area",
     "operator": "Tennessee State Parks",
@@ -1222,6 +1258,7 @@
   {
     "id": "tsp-tims-ford-main",
     "name": "Tims Ford State Park Main Campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Winchester area",
     "operator": "Tennessee State Parks",
@@ -1254,6 +1291,7 @@
   {
     "id": "tsp-tims-ford-fairview",
     "name": "Tims Ford State Park Fairview Campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Winchester area",
     "operator": "Tennessee State Parks",
@@ -1286,6 +1324,7 @@
   {
     "id": "tsp-reelfoot-lake-south",
     "name": "Reelfoot Lake State Park South Campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Reelfoot Lake",
     "operator": "Tennessee State Parks",
@@ -1318,6 +1357,7 @@
   {
     "id": "tsp-roan-mountain",
     "name": "Roan Mountain State Park campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Roan Mountain",
     "operator": "Tennessee State Parks",
@@ -1350,6 +1390,7 @@
   {
     "id": "tsp-standing-stone",
     "name": "Standing Stone State Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Livingston area",
     "operator": "Tennessee State Parks",
@@ -1382,6 +1423,7 @@
   {
     "id": "tsp-meeman-shelby",
     "name": "Meeman-Shelby Forest State Park campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Memphis area",
     "operator": "Tennessee State Parks",
@@ -1414,6 +1456,7 @@
   {
     "id": "tsp-t-o-fuller",
     "name": "T.O. Fuller State Park campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Memphis area",
     "operator": "Tennessee State Parks",
@@ -1446,6 +1489,7 @@
   {
     "id": "tsp-chickasaw",
     "name": "Chickasaw State Park campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Henderson area",
     "operator": "Tennessee State Parks",
@@ -1474,6 +1518,7 @@
   {
     "id": "tsp-natchez-trace-cub-lake",
     "name": "Natchez Trace State Park Cub Lake Campground 1 dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Wildersville area",
     "operator": "Tennessee State Parks",
@@ -1506,6 +1551,7 @@
   {
     "id": "tsp-paris-landing",
     "name": "Paris Landing State Park campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Kentucky Lake",
     "operator": "Tennessee State Parks",
@@ -1538,6 +1584,7 @@
   {
     "id": "tsp-old-stone-fort",
     "name": "Old Stone Fort State Archaeological Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Manchester area",
     "operator": "Tennessee State Parks",
@@ -1570,6 +1617,7 @@
   {
     "id": "tsp-david-crockett",
     "name": "David Crockett State Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Lawrenceburg area",
     "operator": "Tennessee State Parks",
@@ -1602,6 +1650,7 @@
   {
     "id": "tsp-edgar-evins",
     "name": "Edgar Evins State Park campground dump station",
+    "state": "tennessee",
     "region": "middle",
     "area": "Center Hill Lake",
     "operator": "Tennessee State Parks",
@@ -1634,6 +1683,7 @@
   {
     "id": "tsp-warriors-path",
     "name": "Warriors' Path State Park dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Kingsport area",
     "operator": "Tennessee State Parks",
@@ -1666,6 +1716,7 @@
   {
     "id": "tsp-panther-creek",
     "name": "Panther Creek State Park campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Morristown area",
     "operator": "Tennessee State Parks",
@@ -1702,6 +1753,7 @@
   {
     "id": "tsp-harrison-bay",
     "name": "Harrison Bay State Park campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Chattanooga area",
     "operator": "Tennessee State Parks",
@@ -1734,6 +1786,7 @@
   {
     "id": "tsp-indian-mountain",
     "name": "Indian Mountain State Park campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Jellico area",
     "operator": "Tennessee State Parks",
@@ -1766,6 +1819,7 @@
   {
     "id": "tsp-fort-pillow",
     "name": "Fort Pillow State Historic Park campground dump station",
+    "state": "tennessee",
     "region": "west",
     "area": "Henning area",
     "operator": "Tennessee State Parks",
@@ -1798,6 +1852,7 @@
   {
     "id": "hamilton-chester-frost",
     "name": "Chester Frost Park campground dump stations",
+    "state": "tennessee",
     "region": "east",
     "area": "Chattanooga area",
     "operator": "Hamilton County Parks",
@@ -1834,6 +1889,7 @@
   {
     "id": "eastridge-camp-jordan",
     "name": "Camp Jordan Park RV campground dump station",
+    "state": "tennessee",
     "region": "east",
     "area": "Chattanooga area",
     "operator": "City of East Ridge Parks and Recreation",
@@ -1870,6 +1926,7 @@
   {
     "id": "anderson-county-park",
     "name": "Anderson County Park campground dump stations",
+    "state": "tennessee",
     "region": "east",
     "area": "Norris Lake",
     "operator": "Anderson County Park System",
@@ -1899,6 +1956,333 @@
       {
         "title": "Anderson County, Tennessee: Parks and Recreation page (the county owns the park system; Anderson County Park's campground; address, phone and office hours)",
         "url": "https://andersoncountytn.gov/?p=235"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-calhoun-ga-735",
+    "name": "Love's Travel Stop #735 (Calhoun)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Calhoun",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-75 Exit 310, Calhoun",
+    "address": "1081 Belwood Road SE, Calhoun, GA 30701",
+    "highway": "I-75 Exit 310",
+    "phone": "706-624-8193",
+    "website": "https://www.loves.com/locations/ga/calhoun/loves-travel-stop-calhoun-735",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV hookups, three pull-through RV spaces, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #735, Calhoun, GA (amenities list, I-75 Exit 310, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/calhoun/loves-travel-stop-calhoun-735"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-cordele-ga-801",
+    "name": "Love's Travel Stop #801 (Cordele)",
+    "state": "georgia",
+    "region": "south",
+    "area": "Cordele",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-75 Exit 102 (GA Highway 257), Cordele",
+    "address": "1525 E 8th Ave, Cordele, GA 31015",
+    "highway": "I-75 Exit 102",
+    "phone": "229-947-6205",
+    "website": "https://www.loves.com/locations/ga/cordele/loves-travel-stop-cordele-801",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV-friendly parking, an RV Stop nearby, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #801, Cordele, GA (amenities list, I-75 Exit 102, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/cordele/loves-travel-stop-cordele-801"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-tifton-ga-325",
+    "name": "Love's Travel Stop #325 (Tifton)",
+    "state": "georgia",
+    "region": "south",
+    "area": "Tifton",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-75 Exit 59, Tifton",
+    "address": "178 Southwell Blvd., Tifton, GA 31794",
+    "highway": "I-75 Exit 59",
+    "phone": "229-382-9118",
+    "website": "https://www.loves.com/locations/ga/tifton/loves-travel-stop-tifton-325",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page says this location has limited services. The only one it names is shorter Truck Care hours (7 a.m. to 11 p.m.), so if you're nearly full, call the store first. Love's page also lists RV-friendly parking, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #325, Tifton, GA (amenities list, I-75 Exit 59, phone, store open 24 hours, limited-services notice naming only Truck Care hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/tifton/loves-travel-stop-tifton-325"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-valdosta-ga-550",
+    "name": "Love's Travel Stop #550 (Valdosta)",
+    "state": "georgia",
+    "region": "south",
+    "area": "Valdosta",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-75 Exit 13, Valdosta",
+    "address": "I-75 Old Clyattville Rd, Valdosta, GA 31601",
+    "highway": "I-75 Exit 13",
+    "phone": "229-588-7706",
+    "website": "https://www.loves.com/locations/ga/valdosta/loves-travel-stop-valdosta-550",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV hookups, five back-in RV spaces, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #550, Valdosta, GA (amenities list, I-75 Exit 13, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/valdosta/loves-travel-stop-valdosta-550"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-hogansville-ga-376",
+    "name": "Love's Travel Stop #376 (Hogansville)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Georgia",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-85 Exit 28, Hogansville",
+    "address": "1621 Bass Cross Rd., Hogansville, GA 30230",
+    "highway": "I-85 Exit 28",
+    "phone": "706-637-4311",
+    "website": "https://www.loves.com/locations/ga/hogansville/loves-travel-stop-hogansville-376",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV-friendly parking, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #376, Hogansville, GA (amenities list, I-85 Exit 28, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/hogansville/loves-travel-stop-hogansville-376"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-west-point-ga-771",
+    "name": "Love's Travel Stop #771 (West Point)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Georgia",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-85 Exit 2 (GA Highway 18), West Point",
+    "address": "1917 Hwy 18, West Point, GA 31833",
+    "highway": "I-85 Exit 2",
+    "phone": "706-588-4058",
+    "website": "https://www.loves.com/locations/ga/west-point/loves-travel-stop-west-point-771",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page says this location has limited services. The only one it names is Hardee's closing from midnight to 4 a.m., so if you're nearly full, call the store first. Love's page also lists RV hookups, four back-in RV spaces, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #771, West Point, GA (amenities list, I-85 Exit 2, phone, store open 24 hours, limited-services notice naming only Hardee's hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/west-point/loves-travel-stop-west-point-771"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-ellabell-ga-778",
+    "name": "Love's Travel Stop #778 (Ellabell)",
+    "state": "georgia",
+    "region": "coast",
+    "area": "Savannah area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-16 Exit 143 (Highway 280), Ellabell",
+    "address": "11151 Hwy 280E, Ellabell, GA 31308",
+    "highway": "I-16 Exit 143",
+    "phone": "912-851-5683",
+    "website": "https://www.loves.com/locations/ga/ellabell/loves-travel-stop-ellabell-778",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV-friendly parking, RV oil changes, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #778, Ellabell, GA (amenities list, I-16 Exit 143, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/ellabell/loves-travel-stop-ellabell-778"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "loves-richmond-hill-ga-338",
+    "name": "Love's Travel Stop #338 (Richmond Hill)",
+    "state": "georgia",
+    "region": "coast",
+    "area": "Savannah area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-95 Exit 90, Richmond Hill",
+    "address": "8436 Ford Ave., Richmond Hill, GA 31324",
+    "highway": "I-95 Exit 90",
+    "phone": "912-756-5394",
+    "website": "https://www.loves.com/locations/ga/richmond-hill/loves-travel-stop-richmond-hill-338",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Love's page also lists RV-friendly parking, propane, laundry and a dog park.",
+    "sources": [
+      {
+        "title": "Love's: Store #338, Richmond Hill, GA (amenities list, I-95 Exit 90, phone, store open 24 hours; read Dec 21, 2026)",
+        "url": "https://www.loves.com/locations/ga/richmond-hill/loves-travel-stop-richmond-hill-338"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "usace-watsadler",
+    "name": "Watsadler Campground dump station (Hartwell Lake)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Hartwell Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Watsadler Campground, Hartwell Lake, near Hartwell",
+    "address": "286 Watsadler Road, Hartwell, GA 30643",
+    "highway": "I-85 Exit 177",
+    "phone": "888-893-0678",
+    "website": "https://www.recreation.gov/camping/campgrounds/232735",
+    "status": "open",
+    "status_note": "Recreation.gov says the area is open year-round, and it was taking campers on the day we checked.",
+    "season": "Open year-round",
+    "hours": "Gate open 7 a.m. to 10 p.m.",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campsites have water hookups.",
+    "notes": "Only part of the campground was open for camping when we checked, and Recreation.gov doesn't say whether that affects the dump, so call the Hartwell Lake office (the phone above) if you aren't camping there. From I-85 north, take Exit 177 to Highway 77 toward Hartwell, then Highway 29 north about 4 miles to Watsadler Road.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Watsadler (one dump station, open year-round, gate hours, address, lake office phone, directions, December 2026 site calendar; read Dec 21, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232735"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "usace-bolding-mill",
+    "name": "Bolding Mill Campground dump station (Lake Lanier)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Lanier",
+    "operator": "Hall County Parks & Leisure, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Bolding Mill Campground, Lake Lanier, near Gainesville",
+    "address": "4055 Chestatee Road, Gainesville, GA 30506",
+    "highway": "",
+    "phone": "770-533-7227",
+    "website": "https://www.hallcounty.org/1182/Camping-in-Hall-County",
+    "status": "seasonal-closed",
+    "status_note": "Hall County says the campground is closed for Christmas week, December 19 to 27, 2026. After that it runs year-round.",
+    "season": "Year-round, except Christmas week (closed December 19 to 27, 2026)",
+    "hours": "Gate open 7 a.m. to 10:30 p.m.",
+    "access": "Plan on campers only: Recreation.gov says day use is prohibited, and Hall County sells no day passes for the campground.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station.",
+    "notes": "There are two dump stations, one inside the campground and one outside it, and Recreation.gov says they rotate by year, so ask which one is in use. Electrical work has sites 54 to 97 closed until January 6, 2027. The gate and office also close on Thanksgiving and New Year's Day.",
+    "sources": [
+      {
+        "title": "Hall County, Georgia: Camping Reservations FAQ (2026 closure dates, year-round season, no day passes, address, phone; read Dec 21, 2026)",
+        "url": "https://www.hallcounty.org/m/faq?cat=80"
+      },
+      {
+        "title": "Recreation.gov: Bolding Mill (two dump stations that rotate by year; gate hours; day use prohibited; Hall County runs daily operations; copy saved Dec 21, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232531"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "usace-old-federal",
+    "name": "Old Federal Campground dump station (Lake Lanier)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Lanier",
+    "operator": "Hall County Parks & Leisure, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Old Federal Campground, Lake Lanier, near Flowery Branch",
+    "address": "6219 Old Federal Road, Flowery Branch, GA 30542",
+    "highway": "I-985 Exit 8",
+    "phone": "770-533-7225",
+    "website": "https://www.hallcounty.org/1182/Camping-in-Hall-County",
+    "status": "seasonal-closed",
+    "status_note": "Hall County says the campground is closed for Christmas week, December 19 to 27, 2026. After that it runs year-round.",
+    "season": "Year-round, except Christmas week (closed December 19 to 27, 2026)",
+    "hours": "Gate open 7 a.m. to 10:30 p.m.",
+    "access": "Plan on campers only: Recreation.gov says day use is prohibited and campers must stay overnight, and Hall County sells no day passes for the campground.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station.",
+    "notes": "The gate and office also close on Thanksgiving and New Year's Day. From I-985 Exit 8, turn left on Highway 347 (Friendship Road), right on McEver Road, then left on Jim Crow Road and follow the signs.",
+    "sources": [
+      {
+        "title": "Hall County, Georgia: Camping Reservations FAQ (2026 closure dates, year-round season, no day passes, address, phone; read Dec 21, 2026)",
+        "url": "https://www.hallcounty.org/m/faq?cat=80"
+      },
+      {
+        "title": "Recreation.gov: Old Federal (dump station listed; gate hours; day use prohibited; Hall County runs daily operations; copy saved Dec 21, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232657"
       }
     ],
     "last_checked": "2026-12-21"

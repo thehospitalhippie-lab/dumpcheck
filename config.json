@@ -1,11 +1,22 @@
 {
   "site_name": "DumpCheck",
   "tagline": "RV dump stations that are actually open — checked and dated.",
-  "description": "Tennessee RV dump stations checked against official sources, with the date we checked, the season, the fee and whether there's water. Closed and seasonal stations are marked.",
+  "description": "RV dump stations in Tennessee and Georgia, checked against official sources, with the date we checked, the season, the fee and whether there's water. Closed and seasonal stations are marked.",
   "site_url": "https://thehospitalhippie-lab.github.io",
   "base_path": "/dumpcheck",
   "language": "en-US",
-  "state": "Tennessee",
+  "states": [
+    {
+      "slug": "tennessee",
+      "name": "Tennessee",
+      "next_up": "More Corps of Engineers and TVA lake campgrounds, more of West Tennessee and more truck stops are next on our list."
+    },
+    {
+      "slug": "georgia",
+      "name": "Georgia",
+      "next_up": "Georgia is new here. More truck stops, Corps of Engineers lakes and state parks are next on our list."
+    }
+  ],
   "owner_line": "Made in Nashville, Tennessee.",
   "suggest_form_url": "https://tally.so/r/LDzey1",
   "amazon_tag": "",
@@ -28,12 +39,16 @@
   ],
   "seo": {
     "/": {
-      "title": "RV Dump Stations in Tennessee, Checked & Dated | DumpCheck",
-      "description": "Tennessee RV dump stations checked against official sources, with the date, season, fee and water. Closed stations marked. Don't drive to a dud."
+      "title": "RV Dump Stations in TN & GA, Checked & Dated | DumpCheck",
+      "description": "Tennessee and Georgia RV dump stations checked against official sources, with the date, season, fee and water. Closed ones marked. Don't drive to a dud."
     },
     "/tennessee/": {
       "title": "Tennessee RV Dump Station List: Open Now? | DumpCheck",
       "description": "Every Tennessee RV dump station we've checked: status, season, fee, water, phone and check date. Find an open one before you hit the road."
+    },
+    "/georgia/": {
+      "title": "Georgia RV Dump Station List: Open Now? | DumpCheck",
+      "description": "Georgia RV dump stations we've checked: 24-hour Love's stops on I-75, I-85, I-16 and I-95, plus lake campgrounds. See status, phone and check date."
     },
     "/guides/nashville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Nashville, TN | DumpCheck",
