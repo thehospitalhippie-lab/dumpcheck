@@ -2384,19 +2384,19 @@
     "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry. Pilot #4560, TA Atlanta South and Love's #307 are at the same exit, and none of them lists an RV dump.",
     "sources": [
       {
-        "title": "Pilot Company: Flying J Travel Center #630, Jackson, GA (address, I-75 Exit 201, open 24 hours; phone; read Dec 21, 2026)",
+        "title": "Pilot Company: Flying J Travel Center #630, Jackson, GA (address, I-75 Exit 201, open 24 hours; phone; no notices; read Dec 23, 2026)",
         "url": "https://pilotcompany.com/locations/us/ga/jackson/1125-bucksnort-rd"
       },
       {
-        "title": "Pilot Company: Pilot #4560 store page, Jackson (its Nearby Locations list gives #630's services, including RV Dump Station; read Dec 21, 2026)",
+        "title": "Pilot Company: Pilot #4560 store page, Jackson (its Nearby Locations list gives #630's services, including RV Dump Station; read Dec 23, 2026)",
         "url": "https://pilotcompany.com/locations/us/ga/jackson/2995-ga-36"
       },
       {
-        "title": "Pilot Company: Pilot #267 store page, Byron (its Nearby Locations list gives #630's services, including RV Dump Station; read Dec 21, 2026)",
-        "url": "https://pilotcompany.com/locations/us/ga/byron/2965-highway-247c"
+        "title": "Pilot Company: Pilot #420 store page, Madison (its Nearby Locations list gives #630's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/madison/1881-eatonton-rd"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-23"
   },
   {
     "id": "pilot-cordele-ga-416",
@@ -2463,5 +2463,277 @@
       }
     ],
     "last_checked": "2026-12-21"
+  },
+  {
+    "id": "petro-carnesville-ga-377",
+    "name": "Petro Carnesville #0377",
+    "state": "georgia",
+    "region": "north",
+    "area": "Carnesville",
+    "operator": "TravelCenters of America (Petro)",
+    "kind": "truck-stop",
+    "where": "I-85 Exit 160, Carnesville",
+    "address": "10200 Old Federal Rd., Carnesville, GA 30521",
+    "highway": "I-85 Exit 160",
+    "phone": "706-335-1984",
+    "website": "https://www.ta-petro.com/location/ga/petro-carnesville/",
+    "status": "open",
+    "status_note": "Petro's store page lists an RV dump, with no notices, and says it sells fuel 24/7.",
+    "season": "Year-round",
+    "hours": "Store hours not posted. The page says fuel is sold 24/7.",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Petro's page.",
+    "notes": "Flying J #628, at the same exit, also lists an RV dump station. Petro's page also lists a travel store and a pet area.",
+    "sources": [
+      {
+        "title": "TravelCenters of America: Petro Carnesville #0377 (amenities list includes RV Dump; no notices; address; I-85 Exit 160; phone; fuel 24/7; read twice Dec 23, 2026)",
+        "url": "https://www.ta-petro.com/location/ga/petro-carnesville/"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "flying-j-carnesville-ga-628",
+    "name": "Flying J Travel Center #628 (Carnesville)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Carnesville",
+    "operator": "Pilot Travel Centers",
+    "kind": "truck-stop",
+    "where": "I-85 Exit 160, Carnesville",
+    "address": "10226 Old Federal Rd, Carnesville, GA 30521",
+    "highway": "I-85 Exit 160",
+    "phone": "706-750-9346",
+    "website": "https://pilotcompany.com/locations/us/ga/carnesville/10226-old-federal-rd",
+    "status": "open",
+    "status_note": "Pilot lists an RV Dump Station here, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Pilot's page.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, RV parking spaces, propane and laundry. Petro Carnesville, at the same exit, also lists an RV dump. Pilot #4557, at Exit 166, doesn't list one.",
+    "sources": [
+      {
+        "title": "Pilot Company: Flying J Travel Center #628, Carnesville, GA (address, I-85 Exit 160, phone, open 24 hours; no notices; a copy saved Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/carnesville/10226-old-federal-rd"
+      },
+      {
+        "title": "Pilot Company: Pilot #4557 store page, Carnesville (its Nearby Locations list gives #628's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/carnesville/11156-ga-106"
+      },
+      {
+        "title": "Pilot Company: Flying J #633 store page, Greensboro (its Nearby Locations list gives #628's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/greensboro/3600-ga-77"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "pilot-temple-ga-417",
+    "name": "Pilot Travel Center #417 (Temple)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Georgia",
+    "operator": "Pilot Travel Centers",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 19, Temple",
+    "address": "625 Carrollton St, Temple, GA 30179",
+    "highway": "I-20 Exit 19",
+    "phone": "",
+    "website": "https://pilotcompany.com/locations/us/ga/temple/625-carrollton-st",
+    "status": "open",
+    "status_note": "Pilot lists an RV Dump Station here, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Pilot's page.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry. Flying J #634, at the same exit, also lists one. Pilot's page gives a toll-free number but no local store phone.",
+    "sources": [
+      {
+        "title": "Pilot Company: Pilot Travel Center #417, Temple, GA (address, I-20 Exit 19, open 24 hours; no notices; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/temple/625-carrollton-st"
+      },
+      {
+        "title": "Pilot Company: Pilot #312 store page, Tallapoosa (its Nearby Locations list gives #417's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/tallapoosa/882-ga-100"
+      },
+      {
+        "title": "Pilot Company: Flying J #634 store page, Temple (its Nearby Locations list gives #417's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/temple/650-carrollton-st"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "flying-j-temple-ga-634",
+    "name": "Flying J Travel Center #634 (Temple)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Georgia",
+    "operator": "Pilot Travel Centers",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 19, Temple",
+    "address": "650 Carrollton St, Temple, GA 30179",
+    "highway": "I-20 Exit 19",
+    "phone": "770-562-0560",
+    "website": "https://pilotcompany.com/locations/us/ga/temple/650-carrollton-st",
+    "status": "open",
+    "status_note": "Pilot lists an RV Dump Station here, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Pilot's page.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry. Pilot #417, at the same exit, also lists one.",
+    "sources": [
+      {
+        "title": "Pilot Company: Flying J Travel Center #634, Temple, GA (address, I-20 Exit 19, phone, open 24 hours; no notices; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/temple/650-carrollton-st"
+      },
+      {
+        "title": "Pilot Company: Pilot #312 store page, Tallapoosa (its Nearby Locations list gives #634's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/tallapoosa/882-ga-100"
+      },
+      {
+        "title": "Pilot Company: Pilot #417 store page, Temple (its Nearby Locations list gives #634's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/temple/625-carrollton-st"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "pilot-madison-ga-420",
+    "name": "Pilot Travel Center #420 (Madison)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Madison",
+    "operator": "Pilot Travel Centers",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 114, Madison",
+    "address": "1881 Eatonton Rd, Madison, GA 30650",
+    "highway": "I-20 Exit 114",
+    "phone": "706-343-1455",
+    "website": "https://pilotcompany.com/locations/us/ga/madison/1881-eatonton-rd",
+    "status": "open",
+    "status_note": "Pilot lists an RV Dump Station here, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Pilot's page.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry.",
+    "sources": [
+      {
+        "title": "Pilot Company: Pilot Travel Center #420, Madison, GA (address, I-20 Exit 114, phone, open 24 hours; no notices; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/madison/1881-eatonton-rd"
+      },
+      {
+        "title": "Pilot Company: Flying J #633 store page, Greensboro (its Nearby Locations list gives #420's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/greensboro/3600-ga-77"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "flying-j-greensboro-ga-633",
+    "name": "Flying J Travel Center #633 (Greensboro)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Greensboro",
+    "operator": "Pilot Travel Centers",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 138, Greensboro",
+    "address": "3600 GA-77, Greensboro, GA 30642",
+    "highway": "I-20 Exit 138",
+    "phone": "706-486-4835",
+    "website": "https://pilotcompany.com/locations/us/ga/greensboro/3600-ga-77",
+    "status": "open",
+    "status_note": "Pilot lists an RV Dump Station here, and the store is open 24 hours. On Dec 23, 2026, its page also said gas was temporarily unavailable, with the store open. If your RV runs on gas, plan to fill up somewhere else.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Pilot's page.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane, laundry and EV charging. The gas notice doesn't mention the dump.",
+    "sources": [
+      {
+        "title": "Pilot Company: Flying J Travel Center #633, Greensboro, GA (address, I-20 Exit 138, phone, open 24 hours; gas temporarily unavailable notice; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/greensboro/3600-ga-77"
+      },
+      {
+        "title": "Pilot Company: Pilot #420 store page, Madison (its Nearby Locations list gives #633's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/madison/1881-eatonton-rd"
+      },
+      {
+        "title": "Pilot Company: Pilot #144 store page, Augusta (its Nearby Locations list gives #633's services, including RV Dump Station; read Dec 23, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/augusta/2975-gun-club-rd"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ta-express-thomson-ga-435",
+    "name": "TA Express Thomson #0435",
+    "state": "georgia",
+    "region": "central",
+    "area": "Thomson",
+    "operator": "TravelCenters of America (TA Express)",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 175, Thomson",
+    "address": "2447 Cobbham Road, Thomson, GA 30824",
+    "highway": "I-20 Exit 175",
+    "phone": "706-962-1708",
+    "website": "https://www.ta-petro.com/location/ga/ta-express-thomson/",
+    "status": "open",
+    "status_note": "TA's store page lists an RV dump, with no notices, and says it sells fuel 24/7.",
+    "season": "Year-round",
+    "hours": "Store hours not posted. The page says fuel is sold 24/7.",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on TA's page.",
+    "notes": "TA's page also lists a laundry room and a pet area.",
+    "sources": [
+      {
+        "title": "TravelCenters of America: TA Express Thomson #0435 (amenities list includes RV Dump; no notices; address; I-20 Exit 175; phone; fuel 24/7; read twice Dec 23, 2026)",
+        "url": "https://www.ta-petro.com/location/ga/ta-express-thomson/"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "petro-kingsland-ga-344",
+    "name": "Petro Kingsland #0344",
+    "state": "georgia",
+    "region": "coast",
+    "area": "Kingsland",
+    "operator": "TravelCenters of America (Petro)",
+    "kind": "truck-stop",
+    "where": "I-95 Exit 3, Kingsland",
+    "address": "1105 East King Avenue, Kingsland, GA 31548",
+    "highway": "I-95 Exit 3",
+    "phone": "912-882-3111",
+    "website": "https://www.ta-petro.com/location/ga/petro-kingsland/",
+    "status": "open",
+    "status_note": "Petro's store page lists an RV dump, with no notices, and says it sells fuel 24/7.",
+    "season": "Year-round",
+    "hours": "Store hours not posted. The page says fuel is sold 24/7.",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask inside.",
+    "water": "Not stated on Petro's page.",
+    "notes": "Petro's page also lists a laundry room, a pet area and EV charging. Pilot's two stores at I-95 Exit 1 (#575 and #4562) don't list an RV dump.",
+    "sources": [
+      {
+        "title": "TravelCenters of America: Petro Kingsland #0344 (amenities list includes RV Dump; no notices; address; I-95 Exit 3; phone; fuel 24/7; read twice Dec 23, 2026)",
+        "url": "https://www.ta-petro.com/location/ga/petro-kingsland/"
+      },
+      {
+        "title": "Pilot Company: Flying J #627 store page, Brunswick (its Nearby Locations list gives the services of Pilot #575 and #4562 at I-95 Exit 1, with no RV Dump Station; a copy saved Dec 21, 2026)",
+        "url": "https://pilotcompany.com/locations/us/ga/brunswick/2990-us-17"
+      }
+    ],
+    "last_checked": "2026-12-23"
   }
 ]
