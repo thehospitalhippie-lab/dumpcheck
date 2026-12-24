@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-22
+updated: 2026-12-24
 order: 1
 ---
 
@@ -67,16 +67,16 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 
 <div class="sources" markdown="1">
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; a 35-row table of every Welcome Center and rest area by route and mile, with one Welcome Center on I-155, eastbound at mile 8.7, and none on I-240 or I-269; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read TDOT's rest-area pages at its old tn.gov addresses on Dec 5, Dec 7, twice Dec 12 and Dec 16): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
-- Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8 and again Dec 14, 2026, and at its short address Dec 19): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629> and <https://www.loves.com/locations/629>
-- Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, twice Dec 15 and again Dec 19, 2026): <https://www.loves.com/locations/346>
+- Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8 and again Dec 14, 2026, and at its short address Dec 19 and Dec 24): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629> and <https://www.loves.com/locations/629>
+- Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 8, twice Dec 15 and again Dec 19, 2026, and at both addresses Dec 24): <https://www.loves.com/locations/346> and <https://www.loves.com/locations/tn/columbia/loves-travel-stop-columbia-346>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; read twice Dec 6, 2026, and again Dec 14, Dec 19 and Dec 20): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
-- Love's, store #490 (Jasper, I-24 Exit 158; read Dec 6, twice Dec 15 and again Dec 19, 2026): <https://loves.com/locations/490>
+- Love's, store #490 (Jasper, I-24 Exit 158; read Dec 6, twice Dec 15, and again Dec 19 and Dec 24, 2026): <https://loves.com/locations/490>
 - Love's, store #364 (Charleston, I-75 Exit 33; read Dec 4 and twice Dec 18, 2026, and at its long address Dec 21): <https://www.loves.com/locations/364> and <https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364>
 - Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026, and at its long address Dec 11, Dec 17 and Dec 21): <https://www.loves.com/locations/861> and <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #787 (Mosheim, I-81 Exit 30; read twice Dec 7, 2026, and Dec 16, and at its short address Dec 20): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
 - Love's, store #244 (Jackson, I-40 Exit 87; read Dec 5, 2026): <https://www.loves.com/locations/244>
 - Love's, store #244 at its long address (same page; read Dec 16 and Dec 20, 2026): <https://www.loves.com/locations/tn/jackson/loves-travel-stop-jackson-244>
-- Love's, store #791 (Holladay, I-40 Exit 126; read Dec 5, 2026, and at loves.com/locations/791 twice Dec 15 and again Dec 19): <https://www.loves.com/locations/791> and <https://loves.com/locations/791>
+- Love's, store #791 (Holladay, I-40 Exit 126; read Dec 5, 2026, and at loves.com/locations/791 twice Dec 15, and again Dec 19 and Dec 24): <https://www.loves.com/locations/791> and <https://loves.com/locations/791>
 - Love's, store #330 (Baxter; read twice Dec 12, 2026, again Dec 18, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, store #796 (Newport, I-40 Exit 432; read Dec 7, 2026, and at its long address Dec 17 and Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, store #641 (Dyersburg, I-155 Exit 13; read Dec 5, Dec 16 and Dec 20, 2026): <https://www.loves.com/locations/641>

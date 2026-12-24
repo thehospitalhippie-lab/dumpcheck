@@ -7,7 +7,7 @@ nav: Chattanooga
 eyebrow: Chattanooga area
 lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-16
+updated: 2026-12-24
 order: 5
 ---
 
@@ -90,10 +90,12 @@ On Dec 4 we also read Hamilton County's Chester Frost Park pages, the City of Ea
 
 On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124 (US 27)" in announcing a landscaping project on US 27 from 6th Street to Riverfront Parkway. TDOT's table of Welcome Centers and rest areas (updated May 28, 2026; read Dec 16) lists none on I-124; in Hamilton County it lists only the Welcome Centers on I-24 and I-75 near the Georgia line, and it says none has a dump station. Love's list of its locations (a copy saved Dec 15) still has no store in Chattanooga, and neither does Pilot's directory of its 25 Tennessee locations (a copy saved Nov 3) or TA and Petro's list of 11 (read Dec 14). The Tennessee State Parks website still didn't load for us on Dec 16.
 
+On Dec 24 we re-read Love's Jasper page, Hamilton County's Chester Frost Park pages and the City of East Ridge's two Camp Jordan pages, with no changes, and the Tennessee State Parks website still didn't load.
+
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4 and Dec 6, 2026): <https://loves.com/locations/490>
+- Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4, Dec 6 and Dec 24, 2026): <https://loves.com/locations/490>
 - Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026; a copy saved Dec 15 shows the same 19): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Chattanooga; copy saved Nov 3, 2026): <https://pilotcompany.com/locations/directory/us/tn>
@@ -108,11 +110,12 @@ On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124
 - Pilot Flying J, Pilot Travel Center #4599 (Monteagle, I-24 Exit 135; open 24 hours; full amenities list, no RV dump; read twice Dec 4, 2026): <https://locations.pilotflyingj.com/us/tn/monteagle/640-dixie-lee-avenue>
 - TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; no RV dump listed; read Dec 4, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations, none in Chattanooga; read Dec 4 and Dec 14, 2026): <https://www.ta-petro.com/location/tn/>
-- Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; 228 sites; no sewer hookups; check-in; read Dec 4, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
+- Hamilton County Parks, *Campground Information*, Chester Frost Park (dump stations for campers only; year-round camping; 228 sites; no sewer hookups; check-in; read Dec 4 and Dec 24, 2026): <https://parks.hamiltontn.gov/180/Campground-Information>
 - Hamilton County Parks, Chester Frost Park FAQs (dump stations for campers during their stay; gate closes at 10 p.m.; read Dec 4, 2026): <https://parks.hamiltontn.gov/FAQ.aspx?QID=161>
+- Hamilton County Parks, Chester Frost Park FAQs, full list (campground open all year; dump stations for campers during their stay; gate closes at 10 p.m.; read Dec 24, 2026): <https://parks.hamiltontn.gov/faq.aspx?TID=37>
 - Hamilton County Parks, *Chester Frost Park* (alert names only Vandergriff Park; read Dec 4, 2026): <https://parks.hamiltontn.gov/166/Chester-Frost-Park>
-- City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; water and 30-amp power; pavilion restrooms and showers; read twice Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
-- City of East Ridge Parks and Recreation, booking site, *RV Spot #47* (sewer dump station on site; read Dec 4, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=152>
+- City of East Ridge Parks and Recreation, booking site, *RV Camping Lot* at Camp Jordan Park (sewer dump station on site; water and 30-amp power; pavilion restrooms and showers; read twice Dec 4 and again Dec 24, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=39>
+- City of East Ridge Parks and Recreation, booking site, *RV Spot #47* (sewer dump station on site; read Dec 4 and Dec 24, 2026): <https://eastridge.recdesk.com/Community/Facility/Detail?facilityId=152>
 - City of East Ridge, *City Directory* (Parks and Recreation office at Camp Jordan Arena; phone; read Dec 4, 2026): <https://www.eastridgetn.gov/city_directory.html>
 - Tennessee State Parks, *Harrison Bay Camping* (one central dump station in the Main Campground; read Nov 10, 2026): <https://tnstateparks.com/parks/harrison-bay/camping>
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>

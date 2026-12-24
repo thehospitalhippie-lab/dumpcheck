@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-65
 lede: Two 24-hour Love's Travel Stops on I-65 in Tennessee list an RV dump, at Columbia (Exit 46) and White House (Exit 108). They're 62 miles apart, and none of the truck stops we checked between them, through Franklin and Nashville, lists one.
 summary: Two 24-hour Love's with a dump (Columbia and White House), none through Franklin and Nashville, and a Pilot at Cornersville that doesn't list one.
-updated: 2026-12-08
+updated: 2026-12-24
 order: 2
 ---
 
@@ -59,6 +59,8 @@ Around Nashville, the other dumps we've verified are Love's in Mt. Juliet, on I-
 
 On Dec 8, 2026, we read the store pages for Love's #346 and #629 twice each. Love's own list of all its locations, read Dec 6, names 19 travel stops in Tennessee, and three are on I-65: #346, #429 and #629. We read #429's page twice on Dec 6, and it doesn't list a dump.
 
+On Dec 24, 2026, we re-read the pages for #346 (at both of its addresses on Love's site) and #629. Both still list RV Dump Service and say the store is open 24 hours, with no notice.
+
 Pilot's store pages show only their first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page. On Dec 8 we read the page for Pilot #441 in Decatur, Alabama (I-65 Exit 334) twice: its Nearby list gives the Cornersville store's full services, with no RV dump station. North of Nashville, the pages for Pilot #438 and Flying J #661, just over the line at Franklin, Kentucky (I-65 Exits 6 and 2), each name only the other Pilot company stores in Franklin and Pilot #411 in Lebanon (I-40 Exit 238) as nearby. Around Nashville, the page for Pilot #52 in La Vergne (I-24 Exit 64) names stores in Murfreesboro, Lebanon and Fairview. Extended searches of Pilot's site for stores in Columbia, Pulaski, Goodlettsville and Portland, and in other towns along I-65, returned none.
 
 TA and Petro's list of 11 Tennessee locations, read Dec 7, has one stop on I-65, TA Franklin at Exit 61, and we read its page twice on Dec 8. We also read TDOT's rest-area page on Dec 8. The Tennessee State Parks website didn't load for us on Dec 8, so the David Crockett and Henry Horton notes come from our last reads of the parks' pages, on Nov 8 and 9.
@@ -68,8 +70,8 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #346 (Columbia, I-65 Exit 46; RV Dump Service; store open 24 hours; phone; no notice; read twice Dec 8, 2026): <https://www.loves.com/locations/346> and <https://www.loves.com/locations/tn/columbia/loves-travel-stop-columbia-346>
-- Love's, store #629 (White House, I-65 Exit 108 at Highway 76; RV Dump Service; store open 24 hours; phone; no notice; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
+- Love's, store #346 (Columbia, I-65 Exit 46; RV Dump Service; store open 24 hours; phone; no notice; read twice Dec 8 and again Dec 24, 2026): <https://www.loves.com/locations/346> and <https://www.loves.com/locations/tn/columbia/loves-travel-stop-columbia-346>
+- Love's, store #629 (White House, I-65 Exit 108 at Highway 76; RV Dump Service; store open 24 hours; phone; no notice; read twice Dec 8, 2026, and Dec 24 at its short address): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629> and <https://www.loves.com/locations/629>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:

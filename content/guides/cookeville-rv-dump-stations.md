@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-22
+updated: 2026-12-24
 order: 5
 ---
 
@@ -81,7 +81,7 @@ Recreation.gov doesn't say whether the day-use fee covers a stop to dump, so cal
 
 ## State parks: Rock Island and Standing Stone
 
-**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 22, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
+**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 24, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
 
 {{ station('tsp-rock-island') }}
 
@@ -127,6 +127,8 @@ On Dec 21, 2026, we re-read Love's Baxter page and the Petro's Watt Road page. B
 
 On Dec 22, 2026, we re-read five of the six Corps pages, with no changes. Willow Grove's page came back only as a saved copy from Dec 18, but a second Recreation.gov page for it still lists the dump station. We also re-read Big South Fork's Station Camp page and the park's fee page, which still charges non-campers $5 per vehicle to dump.
 
+On Dec 24, 2026, we re-read Willow Grove's page, which still lists the dump station and drinking water and posts no season. Rock Island's camping page and its 2026 brochure still returned errors on the Tennessee State Parks website.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -151,7 +153,7 @@ On Dec 22, 2026, we re-read five of the six Corps pages, with no changes. Willow
 - Recreation.gov, *Roaring River Park* (Cordell Hull Lake; day-use group shelter; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232693?tab=info>
 - Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station; drinking water; next to Sunset Marina; gate hours; day-use fee; read Dec 12 and Dec 18, 2026, and at its second address Dec 22): <https://www.recreation.gov/camping/campgrounds/232654> and <https://www.recreation.gov/camping/campgrounds/232654?tab=campsites>
 - Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019; drinking water; gate hours; day-use fee; read Dec 12, 2026, and at this address Dec 18 and Dec 22): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
-- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12 and Dec 18, 2026; on Dec 22 it came back only as a saved copy, and its second page, which still lists the dump station and drinking water, loaded): <https://www.recreation.gov/camping/campgrounds/232747> and <https://www.recreation.gov/camping/poi/232747>
+- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12, Dec 18 and Dec 24, 2026; on Dec 22 it came back only as a saved copy, and its second page, which still lists the dump station and drinking water, loaded): <https://www.recreation.gov/camping/campgrounds/232747> and <https://www.recreation.gov/camping/poi/232747>
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Pleasant Grove Recreation Area* (Dale Hollow Lake; day use only; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232675>
 - Tennessee State Parks, *Edgar Evins Camping* (dump station in the middle of the campground; about 20 sites open year-round; campground phones; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>
