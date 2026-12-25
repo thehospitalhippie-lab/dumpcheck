@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Pigeon Forge · Gatlinburg · Sevierville
 lede: None of the truck-stop chains we check lists a store in Pigeon Forge, Gatlinburg or Sevierville, and the RV park and RV dealer we checked there don't list a dump. The closest dumps are the Park Service's, inside the national park, and the 24-hour truck stops out on I-40.
 summary: No chain truck stop listed in town, the Park Service's dumps at Sugarlands and Cades Cove, and the 24-hour Love's in Newport off I-40.
-updated: 2026-12-21
+updated: 2026-12-25
 order: 5
 ---
 
@@ -44,7 +44,7 @@ We list a dump only when an official page or the business's own page confirms it
 - **Truck stops:** Love's list of all its locations has 19 travel stops in Tennessee, and Pilot's directory has 25 Pilot, Flying J and ONE9 stores in 22 Tennessee cities. Neither has one in Sevierville, Kodak, Pigeon Forge or Gatlinburg, and none of the 11 Tennessee locations on TA and Petro's list is named for those towns.
 - **The RV dealer:** Camping World's store in Kodak, at 210 East Dumplin Valley Road, lists propane, RV service and parts, but no dump station.
 - **RV parks:** the Pigeon Forge / Gatlinburg KOA Holiday, at 3122 Veterans Blvd., says it's open all year, but its page doesn't mention a dump station. We haven't found a private park here whose own page says passersby can dump and what it costs. Crowd-sourced maps list some; we'll add one when the park's own page confirms it.
-- **TVA's Douglas Lake campgrounds:** TVA says its Douglas Dam Headwater and Tailwater campgrounds, near Sevierville, are open March 15 to Nov 15, so they're closed now. TVA's camping page doesn't mention dump stations, so we don't list them.
+- **TVA's Douglas Dam campgrounds:** [Douglas Headwater]({{ url('/tennessee/') }}#tva-douglas-headwater), near Sevierville, and [Douglas Tailwater]({{ url('/tennessee/') }}#tva-douglas-tailwater), in Kodak, each have a dump station, but it's for campers, and TVA says both are closed until March 15. Tailwater's page puts it 20 miles from Pigeon Forge and 30 from Gatlinburg.
 
 A local business could still have a dump we haven't found.
 
@@ -61,6 +61,8 @@ A local business could still have a dump we haven't found.
 On Dec 17, 2026, we read the Park Service's Frontcountry Camping page for the Smokies (last updated Aug 12, 2026), Recreation.gov's Cades Cove and Cosby pages, Love's store pages for Newport and Loudon, the Petro's Watt Road page, Pilot's White Pine page, TA and Petro's list of Tennessee locations, TVA's camping page, the Kodak Camping World page and the Pigeon Forge KOA's RV sites page. Love's list of its locations, Pilot's Tennessee directory and the two Pilot pages whose Nearby Locations lists give the White Pine store's RV dump station came back as copies saved Dec 16. The Park Service's directions page came back as a copy saved Dec 5, and its Sugarlands page as a copy saved Dec 16. TDOT's June 2015 release about the rebuilt Exit 407 interchange in Sevierville names State Route 66. Look Rock's note comes from our Dec 18 read of its Recreation.gov page.
 
 On Dec 21, 2026, we re-read the Park Service's Frontcountry Camping page, Recreation.gov's Cades Cove, Cosby and Look Rock pages, Love's pages for Newport and Loudon and the Petro's Watt Road page. Nothing on them had changed, and Cosby and Look Rock still had no 2027 dates.
+
+On Dec 25, 2026, we added the dump stations at TVA's two Douglas Dam campgrounds, from their operator's own site.
 
 ## Sources
 
@@ -87,4 +89,6 @@ On Dec 21, 2026, we re-read the Park Service's Frontcountry Camping page, Recrea
 - KOA, *Pigeon Forge / Gatlinburg KOA Holiday*, RV sites page (3122 Veterans Blvd.; open all year; no dump station mentioned; read Dec 17, 2026): <https://koa.com/campgrounds/pigeon-forge/site-type/rv-camping-sites/>
 - National Park Service, *Contact Us*, Great Smoky Mountains (recorded park information line, 865-436-1200): <https://www.nps.gov/grsm/contacts.htm>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same statement on Dec 16 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
+- Go Camp Tennessee, *Douglas Headwater* and *Douglas Tailwater* campgrounds (dump stations for campers; distances to Pigeon Forge and Gatlinburg; read Dec 25, 2026): <https://gocamptennessee.com/douglas-headwater-campground/> and <https://gocamptennessee.com/douglas-tailwater-campground/>
+- Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
 </div>

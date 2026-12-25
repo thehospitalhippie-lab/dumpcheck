@@ -7,7 +7,7 @@ If anything here conflicts with the scheduled task's own prompt, **the prompt wi
 ## Mission
 
 1. Tell an RVer, fast, where they can dump right now: whether it's open, the season, the fee, whether there's water, and who can use it.
-2. List a station **only when an official source confirms it**: the National Park Service, U.S. Army Corps of Engineers, TVA, Tennessee State Parks, Georgia State Parks, a city or county, or the business's own page.
+2. List a station **only when an official source confirms it**: the National Park Service, U.S. Army Corps of Engineers, U.S. Forest Service, TVA, Tennessee State Parks, Georgia State Parks, a city or county, or the business's own page.
 3. Keep every station **dated**, and mark seasonal stations when their season ends.
 4. Earn honest income from labeled affiliate links (RV gear, memberships) without ever bending a listing.
 
@@ -38,7 +38,7 @@ If anything here conflicts with the scheduled task's own prompt, **the prompt wi
 | `tools/check.py` | Quality gate. **Must pass before every push.** |
 | `yeha/` | backlog, log, signals |
 
-Station keys: `id`, `name`, `state` (tennessee/georgia), `region` (Tennessee: east/middle/west; Georgia: north/central/south/coast), `area`, `operator`, `kind`, `where`, `address`, `highway`, `phone` (615-555-0123 format), `website`, `status`, `status_note`, `season`, `hours`, `access`, `fee`, `water`, `notes`, `sources` [{title, url}], `last_checked`.
+Station keys: `id`, `name`, `state` (tennessee/georgia), `region` (Tennessee: east/middle/west; Georgia: north/central/south/coast), `area`, `operator`, `kind` (truck-stop, state-park, corps, national-park, national-forest, tva, county-park, city-park, private-campground), `where`, `address`, `highway`, `phone` (615-555-0123 format), `website`, `status`, `status_note`, `season`, `hours`, `access`, `fee`, `water`, `notes`, `sources` [{title, url}], `last_checked`.
 
 ## Nightly routine
 
@@ -57,11 +57,19 @@ Station keys: `id`, `name`, `state` (tennessee/georgia), `region` (Tennessee: ea
 
 ## States (added 2026-12-21)
 
-- DumpCheck covers **Tennessee and Georgia**. Micaiah approved Georgia on 2026-12-21. Any other state needs Micaiah's yes in chat first.
+- DumpCheck covers **Tennessee and Georgia**. Micaiah approved Georgia on 2026-12-21. Any other state needs Micaiah's yes in chat first. (Naming the first dump past a state line inside a guide is fine; see "Decisions" below.)
 - **Split the nights.** Season sweeps and corrections come first in both states. After that, alternate: one night on Georgia's backlog, the next on Tennessee's. The last content line in `yeha/log.md` shows whose turn it is. If the state whose turn it is has nothing workable, do the other one.
 - `/tennessee/` and `/georgia/` are built from `states` in `config.json` and `REGIONS` in `build.py`. Never put a Georgia station on a Tennessee count, and check hand-typed counts in the Tennessee guides stay Tennessee-only.
 - **Lake Lanier campgrounds are Corps land run by the counties.** Hall County runs Bolding Mill, Old Federal and Duckett Mill; Forsyth County runs Sawnee and Bald Ridge Creek. Recreation.gov confirms the dump, but only the county posts the dates, so read both.
 - Copies of loves.com pages can be two months old. If the WebFetch note says a page is a stored copy, use its date as the read date, and don't mark a station `open` from a copy more than 30 days old.
+
+## Decisions (Micaiah, in chat, 2026-12-25)
+
+These settle three questions that had been waiting in the backlog. They add to the source list in the nightly task's prompt; they don't loosen the rule that an official page must confirm every dump.
+
+- **Forest Service pages count as official.** That means fs.usda.gov, Recreation.gov's pages for national forest campgrounds, and landbetweenthelakes.us (the official Land Between the Lakes site), in Tennessee and Georgia.
+- **TVA campgrounds: the operator's own pages count.** Go Camp Tennessee (gocamptennessee.com) runs them "in a partnership agreement with TVA." Read its page for the dump, TVA's camping page for the season (March 15 to November 15), and the campground's Campspot booking page for the address. If a campground's page doesn't mention a dump, don't list it.
+- **Guides may name the first dump past a state line, as a pointer.** Use only the chain's own page, say when it was read, and say it's a pointer. A pointer never gets a card, an entry in `data/stations.json` or a place in any count. Re-check pointers whenever the guide is re-checked. Listing stations in a third state still needs Micaiah's yes.
 
 ## Reading sources and getting unstuck (added 2026-11-26)
 

@@ -7,7 +7,7 @@ state: georgia
 eyebrow: Georgia · I-75
 lede: Nine truck stops on I-75 in Georgia list an RV dump, all open 24 hours. But there are two gaps of about 100 miles, one through Atlanta and one through Macon, so dump before you reach them.
 summary: Nine truck stops with a dump, two gaps of about 100 miles (Atlanta and Macon), and the last dump before Florida.
-updated: 2026-12-21
+updated: 2026-12-25
 order: 2
 ---
 
@@ -73,7 +73,7 @@ None of the truck stops we checked between Exits 310 and 201 lists an RV dump.
 
 {{ stations('loves-tifton-ga-325', 'loves-valdosta-ga-550', 'flying-j-lake-park-ga-631') }}
 
-Across the line, the next two Pilot Company stops in Florida, at I-75 Exits 460 and 451 (both Jasper), don't list an RV dump. We don't cover the rest of Florida yet.
+**On into Florida:** the first dump we found is at **Love's #724 in Lake City (Exit 414)**, open 24 hours. Its page lists RV Dump Service but also says the store has limited services, so call 386-752-2466 before you count on it. Before that, the Pilot Company stops at Exits 460 and 451 and the Love's at Exit 451 (all in Jasper) don't list one, and neither does TA Lake City at Exit 414. These are pointers without cards, because we cover Georgia and Tennessee.
 
 ## What about Georgia rest areas?
 
@@ -91,6 +91,8 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 ## How we checked
 
 On Dec 21, 2026, we read the store pages for Love's, Pilot, Flying J, ONE9, TA and Petro truck stops on I-75 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. That worked for every one except Pilot #67 in Cartersville. We may have missed a smaller or independent truck stop. If you know one, [tell us]({{ url('/suggest/') }}).
+
+On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA's page for Lake City.
 
 ## Sources
 
@@ -123,4 +125,7 @@ On Dec 21, 2026, we read the store pages for Love's, Pilot, Flying J, ONE9, TA a
     - Petro Cordele #0523: <https://www.ta-petro.com/location/ga/petro-cordele/>
     - TA Lake Park #0249, Exit 2: <https://www.ta-petro.com/location/ga/ta-lake-park/>
 - Georgia Department of Transportation, *Rest Areas* (I-75 locations; Cook County southbound closed; no dump station mentioned; read Dec 21, 2026): <https://www.dot.ga.gov/GDOT/Pages/restareaswelcomecenters.aspx>
+- Love's, store #724 (Lake City, Florida, I-75 Exit 414; RV Dump Service; store open 24 hours; limited-services notice; phone; read Dec 25, 2026): <https://www.loves.com/locations/724>
+- Love's, store #470 (Jasper, Florida, I-75 Exit 451; no RV Dump Service listed; read Dec 25, 2026): <https://www.loves.com/locations/470>
+- TravelCenters of America, *TA Lake City #0288* (Florida, I-75 Exit 414; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/fl/ta-lake-city/>
 </div>

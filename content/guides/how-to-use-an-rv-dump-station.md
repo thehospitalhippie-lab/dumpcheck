@@ -6,7 +6,7 @@ kind: guide
 eyebrow: How-to
 lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
 summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
-updated: 2026-12-24
+updated: 2026-12-25
 order: 6
 ---
 
@@ -77,7 +77,7 @@ Not in a state park. Tennessee's state park rules, from the Department of Enviro
 
 ### Are dump stations open in winter?
 
-Some are. Of the stations we list, 21 say they're open all winter, mostly 24-hour truck stops, while Cosby and Look Rock in the Smokies are closed for the season. Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) has the full list.
+Some are. Of the Tennessee stations we list, 22 say they're open all winter, mostly 24-hour truck stops. Eleven campground dumps are closed for the season, from Cosby and Look Rock in the Smokies to TVA's campgrounds at Douglas Dam. Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) has the full list.
 
 Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}).
 

@@ -9,7 +9,7 @@
     {
       "slug": "tennessee",
       "name": "Tennessee",
-      "next_up": "More Corps of Engineers and TVA lake campgrounds, more of West Tennessee and more truck stops are next on our list."
+      "next_up": "More lake and national forest campgrounds, more of West Tennessee and more truck stops are next on our list."
     },
     {
       "slug": "georgia",
@@ -48,7 +48,7 @@
     },
     "/georgia/": {
       "title": "Georgia RV Dump Station List: Open Now? | DumpCheck",
-      "description": "Georgia RV dump stations we've checked: truck stops on I-75, I-85, I-20, I-16 and I-95, plus lake campgrounds. See status, phone and check date."
+      "description": "Georgia RV dump stations we've checked: truck stops on I-75, I-85, I-20, I-16 and I-95, plus state parks and lake campgrounds. See status and phone."
     },
     "/guides/i-75-georgia-rv-dump-stations/": {
       "title": "I-75 RV Dump Stations in Georgia, Exit by Exit | DumpCheck",
@@ -56,7 +56,7 @@
     },
     "/guides/i-20-georgia-rv-dump-stations/": {
       "title": "I-20 RV Dump Stations in Georgia, Exit by Exit | DumpCheck",
-      "description": "I-20 RV dump stations in Georgia, exit by exit: seven truck stops, a 95-mile gap through Atlanta, and the last dump before South Carolina. Plan ahead."
+      "description": "I-20 RV dump stations in Georgia, exit by exit: seven truck stops, two state parks and a 95-mile truck-stop gap through Atlanta. Plan ahead."
     },
     "/guides/nashville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Nashville, TN | DumpCheck",
@@ -64,7 +64,7 @@
     },
     "/guides/clarksville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Clarksville, TN | DumpCheck",
-      "description": "RV dump stations near Clarksville, TN: a $15 public dump off I-24 Exit 1, no truck-stop dump in town, and the nearest 24-hour Love's in TN. Call first."
+      "description": "RV dump stations near Clarksville, TN: a $15 public dump off I-24 Exit 1 and a 24-hour Love's just over the Kentucky line. See which to call first."
     },
     "/guides/murfreesboro-rv-dump-stations/": {
       "title": "RV Dump Stations Near Murfreesboro & Smyrna, TN | DumpCheck",
@@ -76,7 +76,7 @@
     },
     "/guides/knoxville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Knoxville, TN | DumpCheck",
-      "description": "RV dump stations near Knoxville: the Petro at Watt Road, 24-hour Love's at Loudon and Newport, and which campgrounds are closed now. See what's open."
+      "description": "RV dump stations near Knoxville: the Petro at Watt Road, 24-hour Love's at Loudon and Newport, and a year-round campground dump. See what's open."
     },
     "/guides/pigeon-forge-gatlinburg-rv-dump-stations/": {
       "title": "RV Dump Stations Near Pigeon Forge & Gatlinburg | DumpCheck",
@@ -88,7 +88,7 @@
     },
     "/guides/memphis-rv-dump-stations/": {
       "title": "RV Dump Stations Near Memphis, TN | DumpCheck",
-      "description": "RV dump stations near Memphis: a 24-hour Love's on I-240 (none on I-55 or I-269), more at Jackson, Holladay and Dyersburg, 7 state parks. See who to call."
+      "description": "RV dump stations near Memphis: a 24-hour Love's on I-240, a Flying J across the river in Arkansas, and 7 West Tennessee state parks. See who to call."
     },
     "/guides/tennessee-state-park-dump-stations/": {
       "title": "Tennessee State Park RV Dump Stations: Open Now",
@@ -108,11 +108,11 @@
     },
     "/guides/i-24-rv-dump-stations/": {
       "title": "I-24 RV Dump Stations in Tennessee, Exit by Exit | DumpCheck",
-      "description": "I-24 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 117 and 158, a $15 RV park at Exit 1, no truck-stop dump through Nashville."
+      "description": "I-24 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 117 and 158, a $15 RV park at Exit 1, and two just over the Kentucky line."
     },
     "/guides/i-26-rv-dump-stations/": {
       "title": "I-26 RV Dump Stations in Tennessee | DumpCheck",
-      "description": "I-26 RV dump stations in Tennessee: no truck stop on I-26 lists one, so here's the 24-hour Love's at I-81 Exit 30 and two state parks. Plan ahead."
+      "description": "I-26 RV dump stations in Tennessee: no truck stop on I-26 lists one, so here's the 24-hour Love's on I-81 and three campgrounds nearby. Plan ahead."
     },
     "/guides/i-40-rv-dump-stations/": {
       "title": "I-40 RV Dump Stations in Tennessee, Exit by Exit | DumpCheck",
@@ -120,15 +120,15 @@
     },
     "/guides/i-65-rv-dump-stations/": {
       "title": "I-65 RV Dump Stations in Tennessee, Exit by Exit | DumpCheck",
-      "description": "I-65 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 46 and 108, and none we found through Franklin and Nashville. Plan ahead."
+      "description": "I-65 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 46 and 108, plus the first dumps we found past each state line. Plan ahead."
     },
     "/guides/i-75-rv-dump-stations/": {
       "title": "I-75 RV Dump Stations in Tennessee, Exit by Exit | DumpCheck",
-      "description": "I-75 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 33 and 72, a Petro in Knoxville, and no truck-stop dump north of it. Plan ahead."
+      "description": "I-75 RV dump stations in Tennessee, exit by exit: 24-hour Love's at Exits 33 and 72, a Petro in Knoxville, and the first one in Kentucky. Plan ahead."
     },
     "/guides/i-81-rv-dump-stations/": {
       "title": "I-81 RV Dump Stations in Tennessee, Exit by Exit | DumpCheck",
-      "description": "I-81 RV dump stations in Tennessee, exit by exit: a 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and none we found past Exit 30. Plan ahead."
+      "description": "I-81 RV dump stations in Tennessee, exit by exit: a 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and the first one we found in Virginia."
     },
     "/guides/i-840-rv-dump-stations/": {
       "title": "I-840 RV Dump Stations Around Nashville | DumpCheck",
@@ -144,7 +144,7 @@
     },
     "/guides/winter-rv-dump-stations-tennessee/": {
       "title": "Winter RV Dump Stations in Tennessee: Open Now | DumpCheck",
-      "description": "Winter RV dump stations in Tennessee: 21 open all winter, from 24-hour Love's stops to Cades Cove, and which ones are closed. Check before you go."
+      "description": "Winter RV dump stations in Tennessee: 22 open all winter, from 24-hour Love's stops to Cades Cove, and which ones are closed. Check before you go."
     }
   },
   "more_help": {

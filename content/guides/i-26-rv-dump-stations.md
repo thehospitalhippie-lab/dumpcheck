@@ -1,17 +1,17 @@
 ---
 title: RV dump stations near I-26 in Tennessee (Kingsport, Johnson City, Erwin)
-description: Where to dump your RV tanks if you're on I-26 in Tennessee, from Kingsport through Johnson City and Erwin to the North Carolina line. We found no truck stop on I-26 that lists an RV dump, so here are the nearest: Love's #787 at I-81 Exit 30, open 24 hours, and two state parks to call first.
+description: Where to dump your RV tanks if you're on I-26 in Tennessee, from Kingsport through Johnson City and Erwin to the North Carolina line. We found no truck stop on I-26 that lists an RV dump, so here are the nearest: Love's #787 at I-81 Exit 30, open 24 hours, plus a national forest campground near Erwin and two state parks to call first.
 path: /guides/i-26-rv-dump-stations/
 kind: guide
 eyebrow: Tennessee · I-26
 lede: We found no truck stop on I-26 in Tennessee that lists an RV dump, and its two Welcome Centers don't have one. The nearest truck-stop dump is a 24-hour Love's on I-81 at Exit 30, 27 miles from where I-26 meets I-81.
-summary: No truck-stop dump on I-26 itself. A 24-hour Love's 27 miles away on I-81, and two state parks to call first.
-updated: 2026-12-10
+summary: No truck-stop dump on I-26 itself. A 24-hour Love's 27 miles away on I-81, a forest campground near Erwin, and two state parks to call first.
+updated: 2026-12-25
 order: 2
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Don't count on a dump on I-26 itself. We found no Love's, Pilot, Flying J, ONE9, TA or Petro store on I-26 in Tennessee, and the Tennessee Department of Transportation (TDOT) says its Welcome Centers have no dump stations. Plan your dump around **Love's #787 at I-81 Exit 30** (Mosheim). It lists RV Dump Service and is open 24 hours. At I-26 Exit 8, take I-81 South toward Knoxville for about 27 miles. Two state parks have dump stations too, Warriors' Path in Kingsport and Roan Mountain, but call either one first.
+**Quick answer:** Don't count on a dump on I-26 itself. We found no Love's, Pilot, Flying J, ONE9, TA or Petro store on I-26 in Tennessee, and the Tennessee Department of Transportation (TDOT) says its Welcome Centers have no dump stations. Plan your dump around **Love's #787 at I-81 Exit 30** (Mosheim). It lists RV Dump Service and is open 24 hours. At I-26 Exit 8, take I-81 South toward Knoxville for about 27 miles. Three campgrounds have dump stations too: Rock Creek, in Cherokee National Forest near Erwin, and the state parks at Warriors' Path (Kingsport) and Roan Mountain. Call any of them first, especially in winter.
 </div>
 
 I-26 crosses the northeast corner of Tennessee, from Kingsport through Johnson City and Unicoi County to the North Carolina line near Flag Pond. TDOT calls the direction toward North Carolina I-26 East, and the direction toward Kingsport I-26 West. Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. I-26 meets I-81 at I-26 Exit 8, which is I-81 Exit 57, in Sullivan County.
@@ -38,6 +38,12 @@ Warriors' Path State Park, in Kingsport, lists a dump station among its amenitie
 
 {{ station('tsp-warriors-path') }}
 
+## Near Erwin: Rock Creek Recreation Area
+
+Rock Creek, a Cherokee National Forest campground, is a short drive from I-26. From the interstate at Erwin, take Main Street to TN-395 and go east 3.5 miles. Recreation.gov lists a dump station there but no season. The Forest Service says the campground opened on May 5 in 2026 and doesn't post a closing date, so don't count on it in winter. Call first: 423-638-4109.
+
+{{ station('usfs-rock-creek') }}
+
 ## Toward Elizabethton: Roan Mountain State Park
 
 Roan Mountain State Park, on Highway 143 in Roan Mountain, has a dump station at campground check-in. When we last read its page, on Nov 7, it said Nov 1 to Apr 15 is the off-season, when most bathhouses are closed, and it didn't say whether the dump stays open. Its upper campground was still closed after Hurricane Helene. Call first: 423-547-3900.
@@ -46,17 +52,17 @@ Roan Mountain State Park, on Highway 143 in Roan Mountain, has a dump station at
 
 ## Heading into Virginia on I-81
 
-If you take I-81 North from I-26 toward Bristol, we haven't found a truck stop on that stretch that lists an RV dump. TDOT's I-81 Welcome Center, at mile 75.3 near the state line, doesn't have one.
+If you take I-81 North from I-26 toward Bristol, we haven't found a truck stop in Tennessee on that stretch that lists an RV dump. The first one we found in Virginia is Flying J #754 at Exit 77 in Wytheville. TDOT's I-81 Welcome Center, at mile 75.3 near the state line, doesn't have one.
 
 ## Not on our list yet
 
-Crowd-sourced lists also name private RV parks and national forest campgrounds near Kingsport, Bristol, Elizabethton and Erwin. We haven't confirmed any of them on an official page, so they're not here.
+Near Bristol, two national forest campgrounds on South Holston Lake have dump stations, but [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak) is closed for the winter and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice. Crowd-sourced lists also name private RV parks near Kingsport, Bristol, Elizabethton and Erwin. We haven't confirmed any of those on an official page, so they're not here.
 
 ## Before you pull off
 
 - **Rest areas won't help.** TDOT says none of its Welcome Centers or rest areas has a dump station. On I-26, that includes the Welcome Centers at mile 5 (Sullivan County) and Exit 46 (Unicoi County). TDOT also limits parking at them to two hours, with no overnight parking. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Ask about the fee.** Love's doesn't post dump prices online, so ask inside before you pull up.
-- **Driving in winter?** Love's #787 is open 24 hours. Roan Mountain is in its off-season, and Warriors' Path posts no season for its dump, so call the parks first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Driving in winter?** Love's #787 is open 24 hours. Roan Mountain is in its off-season, and Warriors' Path and Rock Creek post no winter dates for their dumps, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted exit.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
@@ -69,6 +75,8 @@ Pilot's store pages show only their first eight amenities, so for Pilot, Flying 
 We read TDOT's rest-area page on Dec 10. The I-26 exit numbers come from that page and from two TDOT news releases about ramp work at the I-81 junction (July 2025 and April 2026). The Tennessee State Parks website didn't load for us on Dec 10, so the Warriors' Path and Roan Mountain notes come from our last reads of the parks' pages, on Nov 8 and Nov 7, and the Panther Creek and TA Davy Crockett notes come from our I-81 guide's reads.
 
 We checked the chains that post their amenities online. A truck stop that doesn't, or a private campground near the interstate, may have a dump we haven't confirmed.
+
+On Dec 25, 2026, we added Rock Creek, Little Oak and Jacobs Creek from Recreation.gov and the Forest Service. Recreation.gov and the Forest Service give different I-26 exit numbers for Rock Creek (34 and 36), so we give the road names instead.
 
 ## Sources
 
@@ -92,4 +100,9 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 - Tennessee State Parks, *Roan Mountain Camping* (dump station at check-in; off-season Nov 1 to Apr 15; upper campground closure; read Nov 7, 2026): <https://tnstateparks.com/parks/roan-mountain/camping>
 - Tennessee State Parks, *Roan Mountain State Park* (address and phone; read Nov 7, 2026): <https://tnstateparks.com/parks/roan-mountain>
 - Tennessee State Parks, *Panther Creek State Park* brochure, printed September 2021 (dump station; directions from I-81 Exit 12; read Nov 8, 2026): <https://tnstateparks.com/sites/default/files/2026-04/panther_creek_brochure_2021.pdf>
+- Recreation.gov, *Rock Creek Recreation Area* (dump station on site; phone; directions from Erwin; read Dec 25, 2026): <https://www.recreation.gov/camping/campgrounds/267551>
+- USDA Forest Service, *Rock Creek Recreation Area* (opened May 5, 2026; updated May 11, 2026; a copy saved Dec 1, 2026): <https://www.fs.usda.gov/r08/cherokee/recreation/rock-creek-recreation-area>
+- Recreation.gov, *Little Oak Campground* (closed for the season; dump station winterized; a copy saved Dec 24, 2026): <https://www.recreation.gov/camping/campgrounds/122240>
+- Recreation.gov, *Jacobs Creek Campground (TN)* (closed until further notice; read Dec 25, 2026), and USDA Forest Service, *Jacobs Creek Recreation Area* (trailer dump station; a copy saved Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/10128487> and <https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area>
+- Pilot Company, Flying J #754 (Wytheville, Virginia, I-81 Exit 77; open 24 hours; phone) and Flying J #750's page in Max Meadows (its Nearby Locations list gives #754's services, including RV Dump Station), both read Dec 25, 2026: <https://pilotcompany.com/locations/us/va/wytheville/3249-chapman-rd> and <https://pilotcompany.com/locations/us/va/max-meadows/139-factory-outlet-dr>
 </div>

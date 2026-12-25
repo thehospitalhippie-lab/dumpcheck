@@ -6,12 +6,12 @@ kind: guide
 eyebrow: Tennessee · I-65
 lede: Two 24-hour Love's Travel Stops on I-65 in Tennessee list an RV dump, at Columbia (Exit 46) and White House (Exit 108). They're 62 miles apart, and none of the truck stops we checked between them, through Franklin and Nashville, lists one.
 summary: Two 24-hour Love's with a dump (Columbia and White House), none through Franklin and Nashville, and a Pilot at Cornersville that doesn't list one.
-updated: 2026-12-24
+updated: 2026-12-25
 order: 2
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Plan your dumps around two 24-hour Love's Travel Stops that list RV Dump Service: **#346 at Exit 46** (Columbia, south of Nashville) and **#629 at Exit 108** (White House, north of Nashville). They're 62 miles apart, and none of the truck stops we checked between them lists one, including Love's #429 at Exit 87 (Trinity Lane) and the TA at Exit 61 (Franklin). South of Columbia, the Pilot at Exit 22 (Cornersville) doesn't list one either. Tennessee's two Welcome Centers on I-65 don't have dump stations.
+**Quick answer:** Plan your dumps around two 24-hour Love's Travel Stops that list RV Dump Service: **#346 at Exit 46** (Columbia, south of Nashville) and **#629 at Exit 108** (White House, north of Nashville). They're 62 miles apart, and none of the truck stops we checked between them lists one, including Love's #429 at Exit 87 (Trinity Lane) and the TA at Exit 61 (Franklin). South of Columbia, the Pilot at Exit 22 (Cornersville) doesn't list one either. Just past the lines, **Flying J #661 in Franklin, Kentucky** (Exit 2) and **Love's #381 in Falkville, Alabama** (Exit 322) do, and both are open 24 hours. Tennessee's two Welcome Centers on I-65 don't have dump stations.
 </div>
 
 Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. I-65 enters Tennessee from Alabama in Giles County, near Ardmore, and runs north about 121 miles, past Pulaski, Columbia, Franklin and Nashville, to the Kentucky line in Robertson County.
@@ -25,6 +25,8 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 {{ station('loves-columbia-346') }}
 
 Love's and TA's own lists show no other store of theirs on this stretch, and Pilot's lists turned up only the Cornersville store.
+
+**Coming from Alabama?** Love's #381 in Falkville, at Alabama's Exit 322, lists RV Dump Service and is open 24 hours (256-784-6106; read Dec 25). It's a pointer, not a listing: we cover Tennessee and Georgia, so it doesn't have a card.
 
 **Off the road:** David Crockett State Park, in Lawrenceburg, has a campground dump station. Lawrenceburg is west of Pulaski on US-64, which crosses I-65 at Exit 14. When we last read the park's page, on Nov 8, it gave Campground 1's season as Mar 1 to Nov 3 and said Campground 2 is open year-round, but it didn't say which one has the dump. Call first. The park is also 15 miles east of the Natchez Trace Parkway on US-64, and our [Natchez Trace guide]({{ url('/guides/natchez-trace-parkway-rv-dump-stations/') }}) covers the parkway, whose campgrounds have no dump stations. Henry Horton State Park, in Chapel Hill, doesn't list a dump station on its camping page, and its RV sites have no sewer hookups, so don't plan on it.
 
@@ -44,6 +46,7 @@ Around Nashville, the other dumps we've verified are Love's in Mt. Juliet, on I-
 - **Exit 108, White House (Highway 76):** Love's #629 lists RV Dump Service and is open 24 hours, with no notice on its page. It's 21 miles north of Trinity Lane. Love's page also lists RV-friendly parking, RV oil changes, RV motorhome mechanical and tire service, propane and a dog park.
 - **Exit 108 to the Kentucky line, about 13 miles:** we haven't found another truck stop that lists a dump. Love's and TA's lists show no store of theirs on this stretch, and Pilot's lists turned up no Pilot, Flying J or ONE9 store on I-65 in Tennessee north of Nashville.
 - **Mile 121, southbound:** TDOT's Welcome Center at the Kentucky line, in Robertson County, has no dump station.
+- **Kentucky Exit 2, Franklin, about 15 miles past White House:** Pilot lists an RV Dump Station at Flying J #661, on US-31W, open 24 hours. Pilot #438 and the ONE9 at Kentucky's Exit 6 don't list one. This is a pointer without a card, from copies of Pilot's pages saved Dec 22 and Dec 24.
 
 {{ station('loves-white-house-629') }}
 
@@ -60,6 +63,8 @@ Around Nashville, the other dumps we've verified are Love's in Mt. Juliet, on I-
 On Dec 8, 2026, we read the store pages for Love's #346 and #629 twice each. Love's own list of all its locations, read Dec 6, names 19 travel stops in Tennessee, and three are on I-65: #346, #429 and #629. We read #429's page twice on Dec 6, and it doesn't list a dump.
 
 On Dec 24, 2026, we re-read the pages for #346 (at both of its addresses on Love's site) and #629. Both still list RV Dump Service and say the store is open 24 hours, with no notice.
+
+On Dec 25, 2026, we added the nearest dumps we found just past each state line: Love's #381 in Falkville, Alabama, from its own page, and Flying J #661 in Franklin, Kentucky, from Pilot's pages.
 
 Pilot's store pages show only their first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighboring store's page. On Dec 8 we read the page for Pilot #441 in Decatur, Alabama (I-65 Exit 334) twice: its Nearby list gives the Cornersville store's full services, with no RV dump station. North of Nashville, the pages for Pilot #438 and Flying J #661, just over the line at Franklin, Kentucky (I-65 Exits 6 and 2), each name only the other Pilot company stores in Franklin and Pilot #411 in Lebanon (I-40 Exit 238) as nearby. Around Nashville, the page for Pilot #52 in La Vergne (I-24 Exit 64) names stores in Murfreesboro, Lebanon and Fairview. Extended searches of Pilot's site for stores in Columbia, Pulaski, Goodlettsville and Portland, and in other towns along I-65, returned none.
 
@@ -86,4 +91,6 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 - Tennessee State Parks, *Henry Horton Camping* (no dump station listed; no sewer hookups; read Nov 9, 2026): <https://tnstateparks.com/parks/henry-horton/camping>
 - National Park Service, Natchez Trace Parkway, *Campgrounds on or Adjacent to the Parkway* (David Crockett State Park, milepost 369.9, 15 miles east on US-64; updated Sept 14, 2026; read Dec 15, 2026): <https://home.nps.gov/natr/planyourvisit/campgrounds-on-or-adjacent-to-the-parkway.htm>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
+- Love's, store #381 (Falkville, Alabama, I-65 Exit 322; RV Dump Service; store open 24 hours; phone; no notice; read Dec 25, 2026): <https://www.loves.com/locations/381>
+- Pilot Company, Flying J #661 (Franklin, Kentucky, I-65 Exit 2; open 24 hours; a copy saved Dec 24, 2026) and Pilot #438's page (its Nearby Locations list gives #661's services, including RV Dump Station; a copy saved Dec 22, 2026): <https://pilotcompany.com/locations/us/ky/franklin/4380-nashville-rd> and <https://pilotcompany.com/locations/us/ky/franklin/2940-scottsville-rd>
 </div>

@@ -1,18 +1,18 @@
 ---
 title: RV dump stations near Memphis and in West Tennessee
-description: Verified RV dump stations in and around Memphis and across West Tennessee. Love's Travel Stops in Memphis (I-240 Exit 21), Jackson (I-40 Exit 87), Holladay (I-40 Exit 126) and Dyersburg (I-155 Exit 13) list RV dump service and are open 24 hours. We found no truck-stop dump on I-55 or I-269 in Tennessee. T.O. Fuller and Meeman-Shelby Forest state parks near Memphis, and five more West Tennessee state parks, have dump stations too, but call first.
+description: Verified RV dump stations in and around Memphis and across West Tennessee. Love's Travel Stops in Memphis (I-240 Exit 21), Jackson (I-40 Exit 87), Holladay (I-40 Exit 126) and Dyersburg (I-155 Exit 13) list RV dump service and are open 24 hours. We found no truck-stop dump on I-55 or I-269 in Tennessee, but Flying J stops just over the lines in West Memphis, Arkansas, and Olive Branch, Mississippi, list one. T.O. Fuller and Meeman-Shelby Forest state parks near Memphis, and five more West Tennessee state parks, have dump stations too, but call first.
 path: /guides/memphis-rv-dump-stations/
 kind: guide
 nav: Memphis
 eyebrow: Memphis and West Tennessee
 lede: Four 24-hour Love's stops and seven state park campgrounds, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240. We found none on I-55 or I-269.
 summary: Love's in Memphis, Jackson, Holladay and Dyersburg around the clock, plus T.O. Fuller, Meeman-Shelby and five more state parks.
-updated: 2026-12-24
+updated: 2026-12-25
 order: 5
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** In Memphis, the dump we've verified that's open around the clock is **Love's #344** on I-240 at Exit 21 (Lamar Avenue). It lists RV Dump Service and is open 24 hours. We found no truck-stop dump on I-55 or I-269 in Tennessee. Two state parks near the city have campground dump stations: **T.O. Fuller** in southwest Memphis and **Meeman-Shelby Forest**, north of town near Millington. Neither posts campground dates or says whether you can dump if you aren't camping there, so call first. Farther out, Love's stops in **Jackson** (I-40 Exit 87), **Holladay** (I-40 Exit 126) and **Dyersburg** (I-155 Exit 13) list RV Dump Service and are open 24 hours too.
+**Quick answer:** In Memphis, the dump we've verified that's open around the clock is **Love's #344** on I-240 at Exit 21 (Lamar Avenue). It lists RV Dump Service and is open 24 hours. We found no truck-stop dump on I-55 or I-269 in Tennessee, but just over the lines, Flying J stops in **West Memphis, Arkansas** (I-40 Exit 280/I-55 Exit 4) and **Olive Branch, Mississippi** (US-78 Exit 6) list one and are open 24 hours. Two state parks near the city have campground dump stations: **T.O. Fuller** in southwest Memphis and **Meeman-Shelby Forest**, north of town near Millington. Neither posts campground dates or says whether you can dump if you aren't camping there, so call first. Farther out, Love's stops in **Jackson** (I-40 Exit 87), **Holladay** (I-40 Exit 126) and **Dyersburg** (I-155 Exit 13) list RV Dump Service and are open 24 hours too.
 </div>
 
 ## Open around the clock: four Love's stops
@@ -90,12 +90,20 @@ None of the truck stops we checked on I-55 or I-269 in Tennessee lists an RV dum
 - **I-269, through Shelby and Fayette counties:** no truck-stop dump, and TDOT lists no Welcome Center or rest area on it. The nearest truck-stop dump we list is the same Love's on I-240.
 - **I-155, Dyersburg:** Love's #641 at Exit 13 (Highway 78) lists RV Dump Service and is open 24 hours. It's the only store on I-155 from the chains we check. TDOT's I-155 Welcome Center, eastbound 8.7 miles east of the Mississippi River, has no dump.
 
+**Just over the state lines**, two Flying J stops list an RV Dump Station, and both are open 24 hours:
+
+- **West Memphis, Arkansas (I-40 Exit 280/I-55 Exit 4):** Flying J #607, across the river from Memphis. Phone: 870-735-8200. The Petro and the Pilot at the same exit don't list one.
+- **Olive Branch, Mississippi (US-78 Exit 6):** Flying J #677, southeast of the city. Phone: 662-895-1001.
+
+These are pointers, not listings. We cover Tennessee and Georgia, so they don't get a card or regular re-checks. Call before you count on one.
+
 Pilot's own directory of its Tennessee stores lists none in Memphis, its suburbs or Dyersburg. The Tennessee ones closest to Memphis are on I-40 at Mason (Exit 42) and Jackson (Exit 85), and neither lists an RV dump.
 
 {{ stations('loves-memphis-344', 'loves-dyersburg-641') }}
 
 ## Not open right now, or no dump
 
+- **Pickwick Dam Campground (TVA), near Savannah:** [its dump station]({{ url('/tennessee/') }}#tva-pickwick-dam) is free for campers, but the campground is closed until March 15.
 - **Pickwick Landing State Park:** the camping page lists a dump station in the Main Campground, but the park said that campground was still closed after weather damage, with renovations coming, and posted no reopening date. The Bruton Branch Campground was open, but the park doesn't list a dump station there (checked Nov 10).
 - **Nathan Bedford Forrest State Park:** the dump station is at the Happy Hollow Campground, which is closed for structural renovations. The park expected to reopen it in early 2027 (checked Nov 10).
 - **Big Hill Pond State Park:** the camping page says the campground has no dump station, and the campground is closed for renovations (checked Nov 10).
@@ -117,6 +125,8 @@ We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on D
 For I-55, I-269 and I-155, we used the chains' own lists on Dec 16. Love's list of its locations (a copy saved Dec 15) still names 19 Tennessee travel stops, with #344 the only one in Memphis and #641 the only one in Dyersburg. Pilot's directory of its Tennessee locations (a copy saved Nov 3) lists 25 Pilot, Flying J and ONE9 stores in 22 cities; the only West Tennessee ones are on I-40, at Mason, Jackson and Holladay. Searches of Pilot's site found no Tennessee store in Arlington, Bartlett, Collierville, Lakeland, Millington, Covington, Ripley, Dyersburg or Newbern, and Pilot's West Memphis, Ark., page (a copy saved Dec 8) still names Mason as its only nearby Tennessee store. TA and Petro's list of 11 Tennessee locations (read Dec 14) has none in Memphis or Dyersburg. TDOT's table of Welcome Centers and rest areas (updated May 28, 2026; read Dec 16) lists one Welcome Center on I-55 and one on I-155, none on I-240 or I-269, and says none has a dump station. TDOT's West Tennessee construction report for Oct 21–28, 2026 (a copy saved Oct 29) puts I-269 work in Fayette County and calls Exit 13 on I-155 the SR-78 exit, and its September 2025 Shelby County paving plan lists I-269 among the county's interstates.
 
 The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27 (most recently Dec 24), so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
+
+On Dec 25, 2026, we read Pilot's pages for West Memphis, Arkansas, and Olive Branch, Mississippi, the Petro page for West Memphis, and the operator's page for TVA's Pickwick Dam Campground.
 
 ## Sources
 
@@ -152,4 +162,9 @@ The Tennessee State Parks website didn't load for us on Dec 5, or on any night w
 - Tennessee Department of Transportation, *West Tennessee Construction October 21–28, 2026* (I-269 resurfacing in Fayette County; I-240 and I-55 work in Shelby County; the I-155 ramp to SR-78 at Exit 13; copy saved Oct 29, 2026): <https://www.tn.gov/tdot/news/2026/10/21/west-tennessee-construction-october-21--28--2026.html>
 - Tennessee Department of Transportation, *Paving Plan for Shelby County Roads and Interstates* (Sept 10, 2025; names I-240, I-269 and I-40 among the county's corridors): <https://www.tn.gov/tdot/news/2025/9/10/paving-plan-for-shelby-county-roads-and-interstates.html>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
+- Pilot Company, Flying J #607 (West Memphis, Arkansas, I-40 Exit 280/I-55 Exit 4; open 24 hours; phone; its Nearby Locations list gives Olive Branch #677's services, including RV Dump Station; read Dec 25, 2026): <https://pilotcompany.com/locations/us/ar/west-memphis/3400-service-loop-rd>
+- Pilot Company, Flying J #677 (Olive Branch, Mississippi, US-78 Exit 6; open 24 hours; phone; its Nearby Locations list gives West Memphis #607's services, including RV Dump Station; a copy saved Dec 18, 2026): <https://pilotcompany.com/locations/us/ms/olive-branch/4740-bethel-rd>
+- TravelCenters of America, *Petro W. Memphis #0311* (Arkansas, I-40 Exit 280/I-55 Exit 4; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/ar/petro-w-memphis/>
+- Go Camp Tennessee, *Pickwick Dam Campground* (dump station free for campers; season March 15 to Nov 15; read Dec 25, 2026): <https://gocamptennessee.com/pickwick-dam-campground/>
+- Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
 </div>

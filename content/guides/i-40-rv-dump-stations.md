@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-40
 lede: Five truck stops on I-40 list an RV dump: four 24-hour Love's Travel Stops and the Petro at Knoxville's Watt Road exit. The longest stretch with none is 154 miles, from Holladay to Baxter, so plan your stops.
 summary: Five truck stops with a dump (four 24-hour Love's and a Petro), the Corps campgrounds a few miles off, and the stops with none.
-updated: 2026-12-24
+updated: 2026-12-25
 order: 2
 ---
 
@@ -19,6 +19,7 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 ## West Tennessee: Memphis to the Tennessee River
 
 - **Memphis:** the truck-stop dump we've verified is on I-240, not I-40. Love's #344 at I-240 Exit 21 (Highway 78) lists RV Dump Service and is open 24 hours. Two Memphis-area state parks, T.O. Fuller and Meeman-Shelby Forest, have dump stations too, but call first. Our [Memphis guide]({{ url('/guides/memphis-rv-dump-stations/') }}) has them and the rest of West Tennessee.
+- **Arkansas Exit 280, West Memphis, just across the river:** Pilot lists an RV Dump Station at Flying J #607, open 24 hours (870-735-8200). It's a pointer, not a listing: we cover Tennessee and Georgia, so it doesn't have a card.
 - **Exit 42, Mason:** Pilot #1490 doesn't list an RV dump.
 - **Exit 68, Denmark:** TA #0245 doesn't list one.
 - **Exit 85, Jackson:** Pilot #366 doesn't list one.
@@ -56,17 +57,18 @@ Stopping in Nashville? Our [Nashville guide]({{ url('/guides/nashville-rv-dump-s
 Between Exit 280 and Exit 432, the one truck stop on I-40 we've found with an RV dump is the Petro at Exit 369 (Watt Road) in Knoxville. Two detours onto other interstates have one too.
 
 - **Exit 320, Crossville:** Pilot #114 doesn't list an RV dump.
-- **Exit 364, Lenoir City:** Love's #480 doesn't list one either. Its page lists RV-friendly parking, but no RV dump.
+- **Exit 364, Lenoir City:** Love's #480 doesn't list one either. Its page lists RV-friendly parking, but no RV dump. Also near Lenoir City, on Fort Loudoun Lake, Yarberry Campground says it's open year-round and has a dump station. Call 865-986-3993 first if you aren't camping there.
 - **Exit 369, Knoxville (Watt Road):** Petro #0312 lists an RV dump. Its page says it sells fuel 24/7 but doesn't post store hours or a dump fee, so ask inside. At the same exit, TA #0269 doesn't list one, and Pilot #722 lists RV fuel lanes and RV parking, but no RV dump.
 - **Exit 374, Knoxville (Lovell Road):** Pilot #270 doesn't list one.
 - **Detour south on I-75:** Love's #861 in Loudon, at I-75 Exit 72, lists RV Dump Service and is open 24 hours. I-75 splits from I-40 just west of Knoxville. Our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) goes exit by exit.
 - **Exit 398, Knoxville:** Pilot #219 doesn't list one.
-- **Exit 407, Sevierville (TN-66):** the Park Service's way to Gatlinburg, through Sevierville and Pigeon Forge. Love's and Pilot have no store in Sevierville, Kodak, Pigeon Forge or Gatlinburg, and none of TA and Petro's Tennessee locations is named for those towns. In the national park, the Park Service lists a dump across from Sugarlands Visitor Center, near Gatlinburg (call first), and Cades Cove Campground is open year-round; our [Pigeon Forge and Gatlinburg guide]({{ url('/guides/pigeon-forge-gatlinburg-rv-dump-stations/') }}) has both.
+- **Exit 407, Sevierville (TN-66):** the Park Service's way to Gatlinburg, through Sevierville and Pigeon Forge. Love's and Pilot have no store in Sevierville, Kodak, Pigeon Forge or Gatlinburg, and none of TA and Petro's Tennessee locations is named for those towns. In the national park, the Park Service lists a dump across from Sugarlands Visitor Center, near Gatlinburg (call first), and Cades Cove Campground is open year-round; our [Pigeon Forge and Gatlinburg guide]({{ url('/guides/pigeon-forge-gatlinburg-rv-dump-stations/') }}) has both. Two TVA campgrounds at Douglas Dam have dumps for campers, but they're closed until March 15.
 - **Exit 417, Dandridge:** ONE9 #226 doesn't list one.
 - **Detour north on I-81:** Pilot #412, at I-81 Exit 4 in White Pine, lists an RV dump station. Its page says store and fuel work is underway and some amenities are temporarily unavailable, without saying which, so call first. Pilot #4596, at the same exit, doesn't list one. Our [I-81 guide]({{ url('/guides/i-81-rv-dump-stations/') }}) goes exit by exit from there to Virginia.
 - **Exit 432, Newport:** Love's #796 lists RV Dump Service.
+- **On into North Carolina:** dump at Newport first. TA Candler (North Carolina Exit 37) doesn't list one, and we haven't found one on that side yet. Pilot's page for Waynesville (Exit 24) shows only its first eight amenities, none of them an RV dump.
 
-{{ stations('petro-knoxville-312', 'loves-loudon-861', 'pilot-white-pine-412', 'loves-newport-796') }}
+{{ stations('petro-knoxville-312', 'tva-yarberry', 'loves-loudon-861', 'pilot-white-pine-412', 'loves-newport-796') }}
 
 Stopping in Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) adds the campgrounds around town and which ones are closed this winter.
 
@@ -81,6 +83,8 @@ Stopping in Knoxville? Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-s
 ## How we checked
 
 We read each truck stop's own page on the Love's, Pilot Company and TravelCenters of America (TA and Petro) websites. Pilot's store pages show only the first few amenities, so for each Pilot, Flying J and ONE9 store we used the full list of services Pilot gives for it under "Nearby Locations" on its neighbors' pages. Pilot calls the amenity "RV Dump Station"; Petro calls it "RV Dump." We read the Pilot pages and two Love's pages (Memphis and Dickson) on Nov 30, 2026, and the other Love's pages on Nov 29. On Dec 1 we added Love's in Lenoir City and Mt. Juliet and re-read Love's in Baxter and Pilot's two White Pine stores; nothing had changed. On Dec 2 we read all 11 Tennessee pages on TA and Petro's website, each one twice. Petro #0312 at Exit 369 is the only one that lists an RV dump. TA's Knoxville East page shows no address or amenities, so we couldn't place or check it. The same night, Pilot's Niota page still listed no RV dump for Pilot #722 or #270. On Dec 5 we re-read the West Tennessee stops: the Love's pages for Memphis, Jackson and Holladay, Pilot's Jackson and Holladay pages (which give Mason's, Jackson's and the Holladay ONE9's full lists) and TA's Denmark page. None of their dump listings had changed. On Dec 12 we re-read Love's in Baxter, Pilot's Cookeville and Gordonsville pages (which give the full lists for Gordonsville, Cookeville, Crossville and Lebanon) and both Cookeville TA pages; none of their dump listings had changed either. On Dec 24 we re-read Love's in Holladay: it still lists RV Dump Service and says the store is open 24 hours, with no notice. The campground notes come from Recreation.gov (Seven Points Dec 9; Long Branch and Floating Mill Dec 22), the Corps' lake page (Nov 10) and the Natchez Trace camping page (Nov 8).
+
+On Dec 25, 2026, we added Yarberry Campground and TVA's Douglas Dam campgrounds from their operator's site, and checked the first truck stops past each state line on Pilot's and TA's own pages.
 
 ## Sources
 
@@ -127,4 +131,10 @@ We read each truck stop's own page on the Love's, Pilot Company and TravelCenter
 - National Park Service, Great Smoky Mountains, *Directions* (I-40 Exit 407 to TN-66 South, then US-441 through Sevierville and Pigeon Forge into the park; last updated Aug 11, 2022; copy saved Dec 5, 2026): <https://www.nps.gov/grsm/planyourvisit/directions.htm>
 - Love's, *All Locations* and Pilot Company, *Pilot Flying J Locations in Tennessee* (19 Love's travel stops and 25 Pilot, Flying J and ONE9 stores in Tennessee, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copies saved Dec 16, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations> and <https://pilotcompany.com/locations/directory/us/tn>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
+- Pilot Company, Flying J #607 (West Memphis, Arkansas, I-40 Exit 280/I-55 Exit 4; open 24 hours; phone; its Nearby Locations list gives Olive Branch #677's services, including RV Dump Station; read Dec 25, 2026): <https://pilotcompany.com/locations/us/ar/west-memphis/3400-service-loop-rd>
+- TravelCenters of America, *TA Candler #0221* (North Carolina, I-40 Exit 37; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/nc/ta-candler/>
+- Pilot Company, Pilot #393 (Waynesville, North Carolina, I-40 Exit 24; eight amenities shown, none an RV dump; read Dec 25, 2026): <https://pilotcompany.com/locations/us/nc/waynesville/3712-crabtree-rd>
+- Go Camp Tennessee, *Yarberry Campground* (dump station; open year-round; daily hours; phone; a copy saved Dec 23, 2026): <https://gocamptennessee.com/yarberry-campground/>
+- Go Camp Tennessee, *Douglas Headwater* and *Douglas Tailwater* campgrounds (dump stations for campers; read Dec 25, 2026): <https://gocamptennessee.com/douglas-headwater-campground/> and <https://gocamptennessee.com/douglas-tailwater-campground/>
+- Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
 </div>

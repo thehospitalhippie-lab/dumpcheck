@@ -1,17 +1,17 @@
 ---
 title: RV dump stations near Clarksville, Tennessee
-description: Where to dump your RV tanks around Clarksville, Tennessee. Clarksville RV Resort, off I-24 at Exit 1, says the public can use its dump station for $15. None of the truck stops we checked in Clarksville lists an RV dump; the nearest 24-hour one in Tennessee is Love's in White House (I-65 Exit 108). Two Corps of Engineers campgrounds list dumps too, but call first.
+description: Where to dump your RV tanks around Clarksville, Tennessee. Clarksville RV Resort, off I-24 at Exit 1, says the public can use its dump station for $15. None of the truck stops we checked in Clarksville lists an RV dump, but a 24-hour Love's just over the line in Oak Grove, Kentucky (I-24 Exit 86) does. Two Corps of Engineers campgrounds list dumps too, but call first.
 path: /guides/clarksville-rv-dump-stations/
 kind: guide
 eyebrow: Clarksville · I-24 at the Kentucky line
-lede: One place in Clarksville says the public can dump there, Clarksville RV Resort, off I-24 at Exit 1, for $15. None of the truck stops we checked in town lists an RV dump, so the nearest 24-hour one in Tennessee is the Love's in White House, north of Nashville.
-summary: A $15 public dump at an RV park off I-24 Exit 1, no truck-stop dump in town, and the Corps campgrounds and 24-hour Love's nearby.
-updated: 2026-12-24
+lede: One place in Clarksville says the public can dump there, Clarksville RV Resort, off I-24 at Exit 1, for $15. None of the truck stops we checked in town lists an RV dump, but a 24-hour Love's just over the line in Oak Grove, Kentucky, does.
+summary: A $15 public dump at an RV park off I-24 Exit 1, a 24-hour Love's just over the Kentucky line, and the campgrounds nearby.
+updated: 2026-12-25
 order: 5
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** In Clarksville, **Clarksville RV Resort** (1270 Tylertown Road, off I-24 at Exit 1) says its dump station is open to the public for **$15** and free for its registered guests. It doesn't post dump hours, and its page shows the office closed on some weekdays, so call 931-774-7901 first. None of the truck stops we checked in Clarksville lists an RV dump. The nearest 24-hour truck-stop dump in Tennessee is **Love's #629 in White House** (I-65 Exit 108), north of Nashville, and **Love's #793 in Mt. Juliet** (I-840 Exit 67), east of Nashville, lists one too. Two Corps of Engineers campgrounds, **Bumpus Mills** on Lake Barkley and **Lock A** on Cheatham Lake, list dump stations but post no season, so call those first too. Tennessee's rest areas and Welcome Centers, including the I-24 Welcome Center at the Kentucky line, don't have dump stations.
+**Quick answer:** In Clarksville, **Clarksville RV Resort** (1270 Tylertown Road, off I-24 at Exit 1) says its dump station is open to the public for **$15** and free for its registered guests. It doesn't post dump hours, and its page shows the office closed on some weekdays, so call 931-774-7901 first. None of the truck stops we checked in Clarksville lists an RV dump, but **Love's #782 in Oak Grove, Kentucky** (I-24 Exit 86), just over the state line, does, and it's open 24 hours. The nearest 24-hour truck-stop dump in Tennessee is **Love's #629 in White House** (I-65 Exit 108), north of Nashville. Two Corps of Engineers campgrounds, **Bumpus Mills** on Lake Barkley and **Lock A** on Cheatham Lake, list dump stations but post no season, so call those first too. Tennessee's rest areas and Welcome Centers, including the I-24 Welcome Center at the Kentucky line, don't have dump stations.
 </div>
 
 ## In town: Clarksville RV Resort, I-24 Exit 1
@@ -34,7 +34,16 @@ We check the chains that post their amenities online. None of them lists an RV d
 
 A local station could still have a dump we haven't found.
 
-## 24-hour truck-stop dumps nearby
+## Just over the line: Oak Grove, Kentucky
+
+Two truck stops at Kentucky's I-24 Exit 86 list an RV dump, and both are open 24 hours. They're the closest truck-stop dumps to Clarksville we've found.
+
+- **Love's #782**, 11700 Fort Campbell Blvd., Oak Grove: lists RV Dump Service and RV-friendly parking, with no notice on its page when we read it on Dec 25. Phone: 270-640-6053.
+- **Flying J #662**, 18750 Herndon Oak Grove Road, Oak Grove: Pilot lists an RV Dump Station and RV fuel lanes there (from copies of its pages saved Dec 18).
+
+These are pointers, not listings. DumpCheck covers Tennessee and Georgia, so Kentucky stops don't get a card or regular re-checks. Call before you count on one.
+
+## 24-hour truck-stop dumps in Tennessee
 
 Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them.
 
@@ -58,7 +67,9 @@ Our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has the 
 ## Farther out
 
 - **Paris Landing State Park**, on Kentucky Lake at Buchanan, is also on Highway 79. Its campground has a dump station, but when we last read its page, on Nov 8, the park didn't post campground dates, so call first. It's in our [Memphis and West Tennessee guide]({{ url('/guides/memphis-rv-dump-stations/') }}).
-- **Land Between the Lakes:** we haven't checked its campgrounds yet.
+- **Land Between the Lakes, Dover:** the Forest Service lists a dump station at its South Welcome Station, 1268 Woodlands Trace. It posts no hours, season or fee for the dump, and the welcome station itself posts hours for March through November only. Call 931-232-7956 first. Piney Campground's own page doesn't mention a dump.
+
+{{ station('usfs-lbl-south-welcome') }}
 
 ## Before you pull off
 
@@ -66,12 +77,11 @@ Our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has the 
 - **Ask about the fee.** Clarksville RV Resort charges the public $15. Love's doesn't post dump prices online, so ask inside. Recreation.gov posts no dump fee for Bumpus Mills or Lock A.
 - **Driving in winter?** The Love's stops are open 24 hours, all year. Clarksville RV Resort doesn't post a season, so call first, and the Corps campgrounds don't post one either. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Headed to Nashville?** Our [Nashville guide]({{ url('/guides/nashville-rv-dump-stations/') }}) has the Percy Priest Lake campgrounds and Cedars of Lebanon State Park too.
-- **Out-of-state stops aren't listed.** DumpCheck covers Tennessee only, so this page doesn't include truck stops over the Kentucky line.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## How we checked
 
-On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more pages on its site that give the same $15 public price; one of them said the park operates year-round. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, and we read Love's list of all its locations, TA and Petro's Tennessee list and Pilot's two Oak Grove, Ky., store pages. The exit numbers come from TDOT's Region 3 North ramp diagrams (September 2023), read twice. TDOT's rest-area page came back only as a copy saved Dec 13. On Dec 19 we read the park page twice and the other two pages again. The $15 public price is unchanged, both other pages add a fresh-water fill ($5 for the public, free for guests), and none of the three says the park is open year-round: the page that said so on Dec 14 now covers long-term stays instead. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, with no changes. On Dec 22 we re-read the Bumpus Mills and Lock A pages again, with no changes. On Dec 24 we read the park page and the other two pages again (still $15 to dump and $5 to fill a fresh-water tank for the public, and still no season posted) and re-read Love's page for White House, with no changes. The Tennessee State Parks website didn't load for us on Dec 14, Dec 19 or Dec 24, so the Paris Landing note comes from our last read of the park's page, on Nov 8.
+On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more pages on its site that give the same $15 public price; one of them said the park operates year-round. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, and we read Love's list of all its locations, TA and Petro's Tennessee list and Pilot's two Oak Grove, Ky., store pages. The exit numbers come from TDOT's Region 3 North ramp diagrams (September 2023), read twice. TDOT's rest-area page came back only as a copy saved Dec 13. On Dec 19 we read the park page twice and the other two pages again. The $15 public price is unchanged, both other pages add a fresh-water fill ($5 for the public, free for guests), and none of the three says the park is open year-round: the page that said so on Dec 14 now covers long-term stays instead. The same night we re-read Recreation.gov's pages for Bumpus Mills and Lock A and Love's pages for White House, Mt. Juliet and Hillsboro, with no changes. On Dec 22 we re-read the Bumpus Mills and Lock A pages again, with no changes. On Dec 24 we read the park page and the other two pages again (still $15 to dump and $5 to fill a fresh-water tank for the public, and still no season posted) and re-read Love's page for White House, with no changes. On Dec 25 we added the Oak Grove, Kentucky, truck stops from Love's and Pilot's own pages, and Land Between the Lakes' South Welcome Station from the recreation area's official rules page. The Tennessee State Parks website didn't load for us on Dec 14, Dec 19 or Dec 24, so the Paris Landing note comes from our last read of the park's page, on Nov 8.
 
 ## Sources
 
@@ -92,4 +102,9 @@ On Dec 14, 2026, we read Clarksville RV Resort's park page twice, plus two more 
 - Tennessee Department of Transportation, *Region 3 North Ramp Diagrams* (I-24 Exit 1, SR-48; Exit 11, SR-76; Exit 44, I-65 North; September 2023; read twice Dec 14, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_North_Ramp%20Diagrams.pdf>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; I-24 Welcome Center at mile 0.4, Montgomery County; two-hour parking limit; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table in a copy saved Dec 13 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 - Tennessee State Parks, *Paris Landing Camping* (dump station in the Main Campground; no campground dates; read Nov 8, 2026): <https://tnstateparks.com/parks/paris-landing/camping>
+- Love's, store #782 (Oak Grove, Kentucky, I-24 Exit 86; RV Dump Service; store open 24 hours; phone; no notice; read Dec 25, 2026): <https://www.loves.com/locations/782>
+- Pilot Company, Pilot #439 store page, Oak Grove, Kentucky (its Nearby Locations list gives Flying J #662's services, including RV Dump Station; a copy saved Dec 18, 2026): <https://pilotcompany.com/locations/us/ky/oak-grove/12900-fort-campbell-blvd>
+- Land Between the Lakes National Recreation Area, *Rules and Regulations* (official site of the USDA Forest Service's recreation area; dump stations at the North and South Welcome Stations and Golden Pond; a copy saved Dec 25, 2026): <https://www.landbetweenthelakes.us/help-center/rules-and-regulations/>
+- Land Between the Lakes National Recreation Area, *Visitor Center and Welcome Stations* (South Welcome Station's address, phone and hours; read Dec 25, 2026): <https://www.landbetweenthelakes.us/help-center/visitor-center/>
+- Land Between the Lakes National Recreation Area, *Piney Campground* (open March to November; no dump station mentioned; read Dec 25, 2026): <https://www.landbetweenthelakes.us/visit/piney-campground/>
 </div>

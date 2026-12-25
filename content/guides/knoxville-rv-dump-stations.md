@@ -1,18 +1,18 @@
 ---
 title: RV dump stations near Knoxville
-description: Verified RV dump stations around Knoxville, Tennessee. In town, the Petro at Watt Road (I-40/I-75 Exit 369) lists an RV dump and sells fuel 24/7. Out of town, 24-hour Love's stops at Loudon (I-75 Exit 72) and Newport (I-40 Exit 432) list RV dump service, and Pilot at White Pine (I-81 Exit 4) lists one too, but call it first. None of the other Knoxville truck stops we checked lists a dump, and TVA's campgrounds near Knoxville are closed until March 15.
+description: Verified RV dump stations around Knoxville, Tennessee. In town, the Petro at Watt Road (I-40/I-75 Exit 369) lists an RV dump and sells fuel 24/7. Out of town, 24-hour Love's stops at Loudon (I-75 Exit 72) and Newport (I-40 Exit 432) list RV dump service, and Pilot at White Pine (I-81 Exit 4) lists one too, but call it first. Near Lenoir City, Yarberry Campground on Fort Loudoun Lake has a dump station and is open year-round. None of the other Knoxville truck stops we checked lists a dump, and the TVA dam campgrounds near Knoxville are closed until March 15.
 path: /guides/knoxville-rv-dump-stations/
 kind: guide
 nav: Knoxville
 eyebrow: Knoxville area
-lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81. Most campground dumps nearby are closed or call-first this winter, except Cades Cove in the Smokies.
-summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, Pilot at White Pine, and the campgrounds around Knoxville.
-updated: 2026-12-24
+lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81. Most campground dumps nearby are closed or call-first this winter. The exceptions are Yarberry, near Lenoir City, and Cades Cove in the Smokies.
+summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, a year-round campground dump near Lenoir City, and which lake campgrounds are closed.
+updated: 2026-12-25
 order: 5
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** In Knoxville, the one truck stop we've found that lists an RV dump is **Petro #0312 at Watt Road** (I-40/I-75 Exit 369), on the west side of town. Its page says it sells fuel 24/7. Out of town, **Love's #861 in Loudon** (I-75 Exit 72) and **Love's #796 in Newport** (I-40 Exit 432) list RV Dump Service and are open 24 hours. **Pilot #412 in White Pine** (I-81 Exit 4) lists an RV dump station too, but its page says some amenities are out during store work, so call first. None of the other Knoxville truck stops we checked lists a dump. TVA's campgrounds near Knoxville are closed until March 15, and Anderson County Park's short-term camping season on Norris Lake ended Dec 1.
+**Quick answer:** In Knoxville, the one truck stop we've found that lists an RV dump is **Petro #0312 at Watt Road** (I-40/I-75 Exit 369), on the west side of town. Its page says it sells fuel 24/7. Out of town, **Love's #861 in Loudon** (I-75 Exit 72) and **Love's #796 in Newport** (I-40 Exit 432) list RV Dump Service and are open 24 hours. **Pilot #412 in White Pine** (I-81 Exit 4) lists an RV dump station too, but its page says some amenities are out during store work, so call first. None of the other Knoxville truck stops we checked lists a dump. Southwest of town, **Yarberry Campground** on Fort Loudoun Lake is open year-round and has a dump station, but call first if you aren't camping there. The TVA dam campgrounds near Knoxville are closed until March 15, and Anderson County Park's short-term camping season on Norris Lake ended Dec 1.
 </div>
 
 ## In Knoxville: the Petro at Watt Road
@@ -55,6 +55,12 @@ Heading north toward Kentucky on I-75? None of the truck stops we checked betwee
 
 ## Campgrounds around Knoxville
 
+### Yarberry, Fort Loudoun Lake: open year-round
+
+Yarberry Campground, near Lenoir City, says it's open year-round, daily from 6 a.m. to 10 p.m., with a dump station and a honey wagon (pump-out) service. It doesn't post a dump fee or say whether you can dump if you aren't camping there, so call 865-986-3993 first. Day-use parking is $10, plus tax.
+
+{{ station('tva-yarberry') }}
+
 ### Anderson County Park, Norris Lake: call first
 
 Anderson County's park system lists two dump stations at Anderson County Park, on Norris Lake in Andersonville, north of Knoxville. The county says its short-term campsites are open March 1 to Dec 1, so that season is over, and reservations for short-term sites open Jan 1. It doesn't post a season or a fee for the dump stations, or say whether you can dump if you aren't camping there. Call or text the park office (865-253-3364) before you go. The county lists office hours of 7 a.m. to 3:30 p.m., Monday through Friday.
@@ -63,7 +69,13 @@ Anderson County's park system lists two dump stations at Anderson County Park, o
 
 ### TVA campgrounds: closed until March 15
 
-TVA says its six dam campgrounds are open March 15 to Nov 15. Four are near Knoxville: Melton Hill (near Lenoir City), Douglas Dam Headwater and Tailwater (near Sevierville) and Cherokee Dam (near Jefferson City). A company called Vista Recreation runs them for TVA. TVA's camping page doesn't mention dump stations, so we don't list them.
+TVA says its six dam campgrounds are open March 15 to Nov 15. Their operator's site, Go Camp Tennessee, says these three have dump stations for campers:
+
+- **[Melton Hill Dam]({{ url('/tennessee/') }}#tva-melton-hill)**, near Lenoir City: free for campers.
+- **[Douglas Headwater]({{ url('/tennessee/') }}#tva-douglas-headwater)**, near Sevierville: for campers.
+- **[Douglas Tailwater]({{ url('/tennessee/') }}#tva-douglas-tailwater)**, in Kodak: free for campers.
+
+[Loyston Point]({{ url('/tennessee/') }}#tva-loyston-point), on Norris Lake, has a "fill and dump station" and posts the same season. Cherokee Dam's page, near Jefferson City, doesn't mention a dump, so we don't list it.
 
 ### State parks
 
@@ -91,7 +103,7 @@ Private RV parks and KOAs around Knoxville are on our list too. We'll add one on
 ## Before you go
 
 - **Ask about the fee.** Love's, Pilot and Petro don't post dump prices online. Anderson County doesn't post a dump fee either.
-- **Traveling in winter?** The Love's stops are open 24 hours, all year, and the Petro sells fuel 24/7. Cades Cove is the only campground in this guide whose current official page says it's open all winter; Panther Creek's year-round note is in a 2021 brochure. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Traveling in winter?** The Love's stops are open 24 hours, all year, and the Petro sells fuel 24/7. Yarberry and Cades Cove are the only campgrounds in this guide whose current pages say they're open all winter; Panther Creek's year-round note is in a 2021 brochure. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
@@ -105,6 +117,8 @@ On Dec 11 we also read Anderson County Park's own pages and the county governmen
 On Dec 17, 2026, we re-read the Petro's page, Love's pages for Loudon and Newport, Pilot's White Pine page (its store work notice is unchanged), TA and Petro's Tennessee list, Anderson County Park's page, TVA's camping page, Recreation.gov's Cades Cove page and the Park Service's Frontcountry Camping page. Nothing on them had changed. The Tennessee State Parks website still returned errors.
 
 On Dec 21, 2026, we re-read the Petro's page, Love's pages for Loudon, Newport and Baxter, Anderson County Park's page, Recreation.gov's Cades Cove page and the Park Service's Frontcountry Camping page. Nothing on them had changed, and the Tennessee State Parks website still returned an error.
+
+On Dec 25, 2026, we added Yarberry, Melton Hill, both Douglas Dam campgrounds and Loyston Point from their operator's own site, and re-read TVA's camping page, which still gives the March 15 to Nov 15 season.
 
 ## Sources
 
@@ -137,4 +151,7 @@ On Dec 21, 2026, we re-read the Petro's page, Love's pages for Loudon, Newport a
 - Tennessee State Parks, *Cove Lake State Park* (renovated campground opening in 2027; read Nov 9, 2026): <https://tnstateparks.com/parks/cove-lake>
 - Tennessee State Parks, *Frozen Head Camping* (no dump stations; read Nov 10, 2026): <https://tnstateparks.com/parks/frozen-head/camping>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; two-hour limit; no overnight parking; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18)): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
+- Go Camp Tennessee, *Yarberry Campground* (dump station and honey wagon; open year-round; daily hours; phone; a copy saved Dec 23, 2026): <https://gocamptennessee.com/yarberry-campground/>
+- Go Camp Tennessee campground pages, read Dec 25, 2026: *Melton Hill Dam* (dump station free for campers) <https://gocamptennessee.com/melton-hill-dam-campground/>, *Douglas Headwater* (dump station for campers) <https://gocamptennessee.com/douglas-headwater-campground/>, *Douglas Tailwater* (dump station free for campers) <https://gocamptennessee.com/douglas-tailwater-campground/>, *Loyston Point* (fill and dump station) <https://gocamptennessee.com/loyston-point-campground/> and *Cherokee Dam* (no dump mentioned) <https://gocamptennessee.com/cherokee-dam-campground/>
+- Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
 </div>

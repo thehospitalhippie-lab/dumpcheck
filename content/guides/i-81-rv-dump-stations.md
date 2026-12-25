@@ -1,17 +1,17 @@
 ---
 title: RV dump stations on I-81 in Tennessee, exit by exit
-description: Where to dump your RV tanks on I-81 in Tennessee, from I-40 to the Virginia line at Bristol. Love's #787 at Exit 30 (Mosheim) lists RV dump service and is open 24 hours. Pilot #412 at Exit 4 (White Pine) lists one too, but call first. From Exit 30 to Virginia, we haven't found a truck stop that lists one.
+description: Where to dump your RV tanks on I-81 in Tennessee, from I-40 to the Virginia line at Bristol. Love's #787 at Exit 30 (Mosheim) lists RV dump service and is open 24 hours. Pilot #412 at Exit 4 (White Pine) lists one too, but call first. From Exit 30 to Virginia, we haven't found a truck stop that lists one, and the first we found in Virginia is at Exit 77.
 path: /guides/i-81-rv-dump-stations/
 kind: guide
 eyebrow: Tennessee · I-81
 lede: We found two truck stops on I-81 in Tennessee that list an RV dump, a 24-hour Love's at Exit 30 and a Pilot at Exit 4, where store work means you should call first. From Exit 30 to the Virginia line, about 45 miles, we haven't found one.
 summary: A 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and no truck-stop dump we could find from Greeneville to Virginia.
-updated: 2026-12-07
+updated: 2026-12-25
 order: 2
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Plan your dump around **Love's #787 at Exit 30** (Mosheim, between Morristown and Greeneville). It lists RV Dump Service and is open 24 hours. **Pilot #412 at Exit 4** (White Pine, a few miles up I-81 from I-40) lists an RV dump station too, but its page says store and fuel work is underway and some amenities are temporarily unavailable, so call first. From Exit 30 to the Virginia line, we haven't found a truck stop that lists one (the Pilot at Exit 36 shows only part of its list). Warriors' Path State Park in Kingsport has a dump station; call the park first. Tennessee's rest areas and Welcome Centers don't have dump stations.
+**Quick answer:** Plan your dump around **Love's #787 at Exit 30** (Mosheim, between Morristown and Greeneville). It lists RV Dump Service and is open 24 hours. **Pilot #412 at Exit 4** (White Pine, a few miles up I-81 from I-40) lists an RV dump station too, but its page says store and fuel work is underway and some amenities are temporarily unavailable, so call first. From Exit 30 to the Virginia line, we haven't found a truck stop that lists one (the Pilot at Exit 36 shows only part of its list). Warriors' Path State Park in Kingsport has a dump station; call the park first. In Virginia, the first one we found is **Flying J #754 at Exit 77** (Wytheville), so going north, dump at Exit 30. Tennessee's rest areas and Welcome Centers don't have dump stations.
 </div>
 
 Tennessee numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. I-81 starts at I-40 near Dandridge and runs northeast past Morristown, Greeneville and Kingsport to the Virginia line at Bristol.
@@ -39,10 +39,13 @@ The closest dump station we've verified is at a state park in Kingsport:
 
 - **Warriors' Path State Park:** the park lists a dump station among its amenities, but when we last read its page, on Nov 8, it didn't say where in the park the dump is or when it's open. Its reservation page said then that the main gate opens at 5 a.m. and closes at 10 p.m. Call the park first.
 - **Mile 75.3 southbound, Sullivan County:** TDOT's I-81 Welcome Center, at the Virginia end, has no dump station.
+- **Near Bristol, South Holston Lake:** two Cherokee National Forest campgrounds have dump stations, but neither helps this winter. [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak) is closed for the season with its dump winterized, and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice after Hurricane Helene.
 
 {{ station('tsp-warriors-path') }}
 
 Private RV parks and KOAs near Baileyton, Kingsport and Bristol are on our list too. We'll add one once the park's own page clearly confirms who can dump there and what it costs.
+
+**On into Virginia:** the first truck-stop dump we found is Flying J #754 at Exit 77 in Wytheville, open 24 hours (276-228-7110). Virginia numbers I-81's exits by mile from the Tennessee line, so that's about 77 miles past it, and about 120 miles past Mosheim. Petro Glade Spring (Exit 29) doesn't list one. These are pointers without cards, because we cover Tennessee and Georgia.
 
 At Exit 57, I-26 heads east through Johnson City and Erwin to North Carolina, and west into Kingsport. We found no truck-stop dump on it, so our [I-26 guide]({{ url('/guides/i-26-rv-dump-stations/') }}) lists the nearest ones.
 
@@ -73,6 +76,8 @@ Pilot's store pages show only their first eight amenities, so for Pilot, Flying 
 
 TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-81, TA Davy Crockett at Exit 36, and we read its page that night. We also read TDOT's rest-area page on Dec 7. The Tennessee State Parks website didn't load for us on Dec 7, so the Panther Creek and Warriors' Path notes come from our last reads of the parks' pages, on Nov 8.
 
+On Dec 25, 2026, we added the two South Holston Lake campgrounds from Recreation.gov and the Forest Service, and checked Pilot's and TA's pages for the first truck stops in Virginia.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -92,4 +97,8 @@ TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-
 - Tennessee State Parks reservations, *Camping at Warriors' Path* (main gate hours; read Nov 8, 2026): <https://reserve.tnstateparks.com/warriors-path/camping>
 - TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Tennessee Department of Transportation, *Repair Work Prompts I-81 NB to I-26 EB Ramp Closure in Sullivan County* (April 17, 2026; I-81 Exit 57A to I-26 East): <https://www.tn.gov/tdot/news/2026/4/17/repair-work-prompts-i-81-nb-to-i-26-eb-ramp-closure-in-sullivan-county.html>
+- Pilot Company, Flying J #754 (Wytheville, Virginia, I-81 Exit 77; open 24 hours; phone) and Flying J #750's page in Max Meadows (its Nearby Locations list gives #754's services, including RV Dump Station), both read Dec 25, 2026: <https://pilotcompany.com/locations/us/va/wytheville/3249-chapman-rd> and <https://pilotcompany.com/locations/us/va/max-meadows/139-factory-outlet-dr>
+- TravelCenters of America, *Petro Glade Spring #0372* (Virginia, I-81 Exit 29; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/va/petro-glade-spring/>
+- Recreation.gov, *Little Oak Campground* (closed for the season; dump station winterized; a copy saved Dec 24, 2026): <https://www.recreation.gov/camping/campgrounds/122240>
+- Recreation.gov, *Jacobs Creek Campground (TN)* (closed until further notice; read Dec 25, 2026), and USDA Forest Service, *Jacobs Creek Recreation Area* (trailer dump station; a copy saved Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/10128487> and <https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area>
 </div>

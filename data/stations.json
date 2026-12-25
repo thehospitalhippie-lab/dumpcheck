@@ -1961,6 +1961,492 @@
     "last_checked": "2026-12-21"
   },
   {
+    "id": "tva-yarberry",
+    "name": "Yarberry Campground dump station (Fort Loudoun Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Knoxville area",
+    "operator": "Go Camp Tennessee",
+    "kind": "tva",
+    "where": "Yarberry Campground, Fort Loudoun Lake, near Lenoir City (southwest of Knoxville)",
+    "address": "4825 Yarberry Road, Lenoir City, TN 37772",
+    "highway": "",
+    "phone": "865-986-3993",
+    "website": "https://gocamptennessee.com/yarberry-campground/",
+    "status": "open",
+    "status_note": "The campground's own page says it's open year-round and has a dump station.",
+    "season": "Year-round",
+    "hours": "Campground open daily, 6 a.m. to 10 p.m.",
+    "access": "Not stated. If you aren't camping there, call and ask first.",
+    "fee": "Not posted. Day-use parking is $10, plus tax.",
+    "water": "Not stated for the dump station. Campsites have water hookups.",
+    "notes": "The campground also offers a honey wagon (pump-out) service.",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Yarberry Campground (dump station and honey wagon; open year-round; daily hours; phone; day-use fee; a copy saved Dec 23, 2026)",
+        "url": "https://gocamptennessee.com/yarberry-campground/"
+      },
+      {
+        "title": "Campspot: Yarberry Campground's booking page (address; dump station; a copy saved Dec 5, 2026)",
+        "url": "https://www.campspot.com/park/yarberry-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-melton-hill",
+    "name": "Melton Hill Dam Campground dump station",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Knoxville area",
+    "operator": "Go Camp Tennessee, in partnership with TVA",
+    "kind": "tva",
+    "where": "Melton Hill Dam Campground, Melton Hill Lake, near Lenoir City",
+    "address": "201 Campground Rd., Lenoir City, TN 37772",
+    "highway": "",
+    "phone": "865-361-0436",
+    "website": "https://gocamptennessee.com/melton-hill-dam-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. TVA says the campground is open March 15 to November 15.",
+    "season": "March 15 to November 15",
+    "hours": "",
+    "access": "Campers. The campground says the dump is for those who are camping.",
+    "fee": "Free for campers.",
+    "water": "Not stated for the dump station. Campsites have water hookups.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Melton Hill Dam Campground (dump station free for campers; phone; posted season March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/melton-hill-dam-campground/"
+      },
+      {
+        "title": "Tennessee Valley Authority: Camping (its six dam campgrounds, Melton Hill among them, are open March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://www.tva.com/river/recreation/camping.htm"
+      },
+      {
+        "title": "Campspot: Melton Hill Dam Campground's booking page (address; dump station; read Dec 25, 2026)",
+        "url": "https://www.campspot.com/park/melton-hill-dam-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-douglas-headwater",
+    "name": "Douglas Headwater Campground dump station (Douglas Dam)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Sevierville area",
+    "operator": "Go Camp Tennessee, in partnership with TVA",
+    "kind": "tva",
+    "where": "Douglas Headwater Campground, Douglas Lake, near Sevierville",
+    "address": "1680 Boat Launch Rd., Sevierville, TN 37876",
+    "highway": "",
+    "phone": "865-361-1379",
+    "website": "https://gocamptennessee.com/douglas-headwater-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. TVA says the campground is open March 15 to November 15.",
+    "season": "March 15 to November 15",
+    "hours": "",
+    "access": "Campers. The campground says the dump is for those who are camping.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station. 54 campsites have water hookups.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Douglas Headwater Campground (dump station for campers; phone; posted season March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/douglas-headwater-campground/"
+      },
+      {
+        "title": "Tennessee Valley Authority: Camping (its six dam campgrounds, Douglas Headwater among them, are open March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://www.tva.com/river/recreation/camping.htm"
+      },
+      {
+        "title": "Campspot: Douglas Headwater Campground's booking page (address; dump station; read Dec 25, 2026)",
+        "url": "https://www.campspot.com/park/dougles-headwater-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-douglas-tailwater",
+    "name": "Douglas Tailwater Campground dump station (Douglas Dam)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Sevierville area",
+    "operator": "Go Camp Tennessee, in partnership with TVA",
+    "kind": "tva",
+    "where": "Douglas Tailwater Campground, on the French Broad River below Douglas Dam, Kodak",
+    "address": "829 Riverview Way, Kodak, TN 37764",
+    "highway": "",
+    "phone": "865-361-1522",
+    "website": "https://gocamptennessee.com/douglas-tailwater-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. TVA says the campground is open March 15 to November 15.",
+    "season": "March 15 to November 15",
+    "hours": "",
+    "access": "Campers. The campground says the dump is for campers.",
+    "fee": "Free for campers.",
+    "water": "Not stated for the dump station. 58 campsites have water hookups.",
+    "notes": "The campground says it is 20 miles from Pigeon Forge and 30 miles from Gatlinburg.",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Douglas Tailwater Campground (dump station free for campers; phone; posted season March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/douglas-tailwater-campground/"
+      },
+      {
+        "title": "Tennessee Valley Authority: Camping (its six dam campgrounds, Douglas Tailwater among them, are open March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://www.tva.com/river/recreation/camping.htm"
+      },
+      {
+        "title": "Campspot: Douglas Tailwater Campground's booking page (address; dump station; a copy saved Dec 24, 2026)",
+        "url": "https://www.campspot.com/park/dougles-tailwater-campground-kodak-tn"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-loyston-point",
+    "name": "Loyston Point Campground dump station (Norris Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Norris Lake",
+    "operator": "Go Camp Tennessee",
+    "kind": "tva",
+    "where": "Loyston Point Campground, Norris Lake, Andersonville (north of Knoxville)",
+    "address": "730 Loyston Point Road, Andersonville, TN 37705",
+    "highway": "",
+    "phone": "865-494-9369",
+    "website": "https://gocamptennessee.com/loyston-point-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The campground posts a season of March 15 to November 15.",
+    "season": "March 15 to November 15 (dates posted for 2025)",
+    "hours": "",
+    "access": "Not stated. If you aren't camping there, call and ask first.",
+    "fee": "Not posted. Day use costs $10 per car for non-campers.",
+    "water": "Yes, by the campground's description: \"a fill and dump station.\"",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Loyston Point Campground (fill and dump station; 2025 season dates; phone; day-use fee; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/loyston-point-campground/"
+      },
+      {
+        "title": "Campspot: Loyston Point Campground's booking page (address; dump station; read Dec 25, 2026)",
+        "url": "https://www.campspot.com/park/loyston-point-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-fooshee-pass",
+    "name": "Fooshee Pass Campground dump station (Watts Bar Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Watts Bar Lake",
+    "operator": "Go Camp Tennessee, in partnership with TVA",
+    "kind": "tva",
+    "where": "Fooshee Pass Campground, Watts Bar Lake, Ten Mile",
+    "address": "185 Sandy Bottoms Lane, Ten Mile, TN 37880",
+    "highway": "",
+    "phone": "865-361-1233",
+    "website": "https://gocamptennessee.com/fooshee-pass-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The campground posts a season of March 15 to November 15.",
+    "season": "March 15 to November 15 (dates posted for 2025)",
+    "hours": "",
+    "access": "Not stated. If you aren't camping there, call and ask first.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station. All campsites have water hookups.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Fooshee Pass Campground (dump station; 2025 season dates; phone; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/fooshee-pass-campground/"
+      },
+      {
+        "title": "Campspot: Fooshee Pass Campground's booking page (address; read Dec 25, 2026)",
+        "url": "https://www.campspot.com/park/fooshee-pass-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "tva-pickwick-dam",
+    "name": "Pickwick Dam Campground dump station",
+    "state": "tennessee",
+    "region": "west",
+    "area": "Tennessee River area",
+    "operator": "Go Camp Tennessee, in partnership with TVA",
+    "kind": "tva",
+    "where": "Pickwick Dam Campground, on the Tennessee River below Pickwick Dam, near Savannah",
+    "address": "1845 Wharf Road, Savannah, TN 38372",
+    "highway": "",
+    "phone": "865-361-9492",
+    "website": "https://gocamptennessee.com/pickwick-dam-campground/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. TVA says the campground is open March 15 to November 15.",
+    "season": "March 15 to November 15",
+    "hours": "",
+    "access": "Campers. The campground says the dump is for campers to use.",
+    "fee": "Free for campers.",
+    "water": "Not stated for the dump station. 93 campsites have water hookups.",
+    "notes": "This is TVA's campground, not Pickwick Landing State Park, whose main campground was closed when we last checked.",
+    "sources": [
+      {
+        "title": "Go Camp Tennessee: Pickwick Dam Campground (dump station free for campers; phone; posted season March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://gocamptennessee.com/pickwick-dam-campground/"
+      },
+      {
+        "title": "Tennessee Valley Authority: Camping (its six dam campgrounds, Pickwick Dam among them, are open March 15 to November 15; read Dec 25, 2026)",
+        "url": "https://www.tva.com/river/recreation/camping.htm"
+      },
+      {
+        "title": "Campspot: Pickwick Dam Campground's booking page (address; dump station; read Dec 25, 2026)",
+        "url": "https://www.campspot.com/park/pickwick-dam-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-lbl-south-welcome",
+    "name": "South Welcome Station dump station (Land Between the Lakes)",
+    "state": "tennessee",
+    "region": "middle",
+    "area": "Clarksville area",
+    "operator": "USDA Forest Service (Land Between the Lakes)",
+    "kind": "national-forest",
+    "where": "South Welcome Station, Land Between the Lakes National Recreation Area, Dover",
+    "address": "1268 Woodlands Trace National Scenic Byway, Dover, TN 37058",
+    "highway": "",
+    "phone": "931-232-7956",
+    "website": "https://www.landbetweenthelakes.us/help-center/visitor-center/",
+    "status": "check",
+    "status_note": "The official rules page lists a dump station here, but no hours or season for it. The welcome station posts no December to February hours, so call before you count on it.",
+    "season": "Not stated for the dump. The welcome station posts hours for March through November only.",
+    "hours": "Welcome station: 9 a.m. to 5 p.m., daily April to October, and Wednesday to Sunday in March and November. No dump hours posted.",
+    "access": "Not stated.",
+    "fee": "Not stated.",
+    "water": "Not stated.",
+    "notes": "The same rules page lists two more dumps in the Kentucky part of the park: the North Welcome Station, and Golden Pond, just south of the Hunter Check Station.",
+    "sources": [
+      {
+        "title": "Land Between the Lakes National Recreation Area (official site): Rules and Regulations (dump stations at the North and South Welcome Stations and Golden Pond; page updated April 30, 2026; a copy saved Dec 25, 2026)",
+        "url": "https://www.landbetweenthelakes.us/help-center/rules-and-regulations/"
+      },
+      {
+        "title": "USDA Forest Service, Land Between the Lakes: camping rules, revised January 2025 (the same dump stations; read Dec 25, 2026)",
+        "url": "https://www.landbetweenthelakes.us/wp-content/uploads/2025/09/FINAL_CampingRulesRegs_2025.pdf"
+      },
+      {
+        "title": "Land Between the Lakes: Visitor Center and Welcome Stations (address, phone and hours; read Dec 25, 2026)",
+        "url": "https://www.landbetweenthelakes.us/help-center/visitor-center/"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-little-oak",
+    "name": "Little Oak Campground dump station (South Holston Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Bristol area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "Little Oak Campground, South Holston Lake, Cherokee National Forest, near Bristol",
+    "address": "1051 Little Oak Rd, Bristol, TN 37620",
+    "highway": "",
+    "phone": "423-735-1500",
+    "website": "https://www.recreation.gov/camping/campgrounds/122240",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The campground says its dump station is winterized.",
+    "season": "Seasonal. No opening date posted.",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "Off for the winter. The campground says its hydrants are winterized too.",
+    "notes": "From Bristol, take US-421 south 12 miles, turn right on Camp Tom Howard Road (it becomes Forest Road 87), go about 6.5 miles, then turn right on Road 87G for 1.5 miles.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Little Oak Campground (closed for the season; dump station winterized; address, phone, directions; a copy saved Dec 24, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/122240"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-jacobs-creek",
+    "name": "Jacobs Creek Campground dump station (South Holston Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Bristol area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "Jacobs Creek Campground, South Holston Lake, Cherokee National Forest, near Bristol",
+    "address": "300 Jacob's Creek Rd, Bristol, TN 37620",
+    "highway": "",
+    "phone": "423-735-1547",
+    "website": "https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area",
+    "status": "closed",
+    "status_note": "Closed until further notice. Hurricane Helene damaged the campground, and the Forest Service says there is still no timeframe for repairs.",
+    "season": "Closed until further notice",
+    "hours": "",
+    "access": "Closed.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station.",
+    "notes": "The phone number is the one the Forest Service gives for questions about the closure.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Jacobs Creek Campground (closed until further notice; no timeframe for repairs; address; phones; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/10128487"
+      },
+      {
+        "title": "USDA Forest Service: Jacobs Creek Recreation Area (trailer dump station; closure; a copy saved Dec 17, 2026)",
+        "url": "https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-rock-creek",
+    "name": "Rock Creek Recreation Area dump station (Erwin)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Erwin area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "Rock Creek Recreation Area, Cherokee National Forest, off TN-395 near Erwin",
+    "address": "",
+    "highway": "I-26 at Erwin",
+    "phone": "423-638-4109",
+    "website": "https://www.recreation.gov/camping/campgrounds/267551",
+    "status": "check",
+    "status_note": "Recreation.gov lists a dump station here but no season. The Forest Service says the campground opened May 5 in 2026 and doesn't post a closing date, so don't count on it in winter. Call first.",
+    "season": "Opened May 5 in 2026. No closing date posted.",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed. Day use is $2 per vehicle.",
+    "water": "Not stated for the dump station.",
+    "notes": "From I-26 at Erwin, take Main Street to TN-395 and go east 3.5 miles. The two official pages give different exit numbers (34 and 36).",
+    "sources": [
+      {
+        "title": "Recreation.gov: Rock Creek Recreation Area (dump station on site; phone; directions; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/267551"
+      },
+      {
+        "title": "USDA Forest Service: Rock Creek Recreation Area (opened May 5, 2026; fees; directions; updated May 11, 2026; a copy saved Dec 1, 2026)",
+        "url": "https://www.fs.usda.gov/r08/cherokee/recreation/rock-creek-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-indian-boundary",
+    "name": "Indian Boundary Campground dump station",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Tellico Plains area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "Indian Boundary Recreation Area, Cherokee National Forest, off the Cherohala Skyway near Tellico Plains",
+    "address": "",
+    "highway": "",
+    "phone": "423-253-8400",
+    "website": "https://www.recreation.gov/camping/campgrounds/232215",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Forest Service says the campground is open from mid-April through the end of October.",
+    "season": "Mid-April through October",
+    "hours": "",
+    "access": "The official pages don't say whether non-campers may use it.",
+    "fee": "No dump fee listed. Day use is $3 per vehicle.",
+    "water": "Yes. The campground asks you to fill your RV at the dump station before you go in.",
+    "notes": "Recreation.gov says the campground road is built for vehicles up to 26 feet long, so check before you bring a bigger rig. From I-75, take TN-68 to Tellico Plains, then the Cherohala Skyway (TN-165) and Forest Road 345.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Indian Boundary (fill your RV at the dump station before entering; 26-foot road limit; phone; directions; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232215"
+      },
+      {
+        "title": "USDA Forest Service: Indian Boundary campground map (RV dump station; open mid-April through the end of October; a copy saved Oct 9, 2026)",
+        "url": "https://www.fs.usda.gov/sites/nfs/files/r08/cherokee/publication/Indian%20Boundary%20Recreation%20Area%20Campground%20Map.pdf"
+      },
+      {
+        "title": "USDA Forest Service: Indian Boundary Recreation Area (on-site dump station; fees; updated March 30, 2026; a copy saved Dec 8, 2026)",
+        "url": "https://www.fs.usda.gov/r08/cherokee/recreation/indian-boundary-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-chilhowee",
+    "name": "Chilhowee Campground dump station (Ocoee)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Ocoee area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "End of Loop E, Chilhowee Campground, Cherokee National Forest, near Benton",
+    "address": "",
+    "highway": "",
+    "phone": "423-338-3300",
+    "website": "https://www.recreation.gov/camping/campgrounds/251723",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Forest Service says the campground is open from early April to late October.",
+    "season": "Early April to late October",
+    "hours": "",
+    "access": "The official pages don't say whether non-campers may use it.",
+    "fee": "No dump fee listed. Day use is $3 per vehicle.",
+    "water": "Not stated for the dump station. Water hydrants are throughout the campground.",
+    "notes": "Don't follow GPS up Benton Springs Road. The Forest Service says it's unpaved and dangerous for RVs. From the US-64 and US-411 junction, go east 7 miles, then take Forest Road 77 for 7.5 miles. The overflow camping area stays open all year.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Chilhowee Campground (RV dump station at the end of E Loop; phone; directions; a copy saved Dec 24, 2026)",
+        "url": "https://recreation.gov/camping/campgrounds/251723?tab=info"
+      },
+      {
+        "title": "USDA Forest Service: Chilhowee campground map (RV dump station; open early April to late October; a copy saved Oct 26, 2026)",
+        "url": "https://www.fs.usda.gov/sites/nfs/files/r08/cherokee/publication/Chilhowee%20Recreation%20Area%20Campground%20Map.pdf"
+      },
+      {
+        "title": "USDA Forest Service: Chilhowee Recreation Area (fees; directions; updated March 30, 2026; a copy saved Dec 14, 2026)",
+        "url": "https://www.fs.usda.gov/r08/cherokee/recreation/chilhowee-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-parksville-lake",
+    "name": "Parksville Lake RV Campground dump station (Ocoee)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Ocoee area",
+    "operator": "USDA Forest Service (Cherokee National Forest)",
+    "kind": "national-forest",
+    "where": "Near the entrance, Parksville Lake RV Campground, Highway 30, Cherokee National Forest, near Benton",
+    "address": "",
+    "highway": "",
+    "phone": "423-338-3300",
+    "website": "https://www.recreation.gov/camping/campgrounds/251438",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season. The only dates the Forest Service posts are old: February 23, 2024, to January 20, 2025. Call before you go.",
+    "season": "No current dates posted. The last ones posted ran from late February to mid-January.",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "Not stated for the dump station. Water hydrants are throughout the campground.",
+    "notes": "From the US-64 and US-411 junction, go east on US-64 about 9.5 miles, then take Highway 30 a quarter mile. RV sites are on the left.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Parksville Lake RV Campground (RV dump station near the entrance; phone; directions; a copy saved Dec 24, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/251438"
+      },
+      {
+        "title": "USDA Forest Service: Parksville Lake Campground (old season dates; fees; updated April 15, 2026; a copy saved Nov 9, 2026)",
+        "url": "https://www.fs.usda.gov/r08/cherokee/recreation/parksville-lake-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
     "id": "loves-calhoun-ga-735",
     "name": "Love's Travel Stop #735 (Calhoun)",
     "state": "georgia",
@@ -2805,5 +3291,195 @@
       }
     ],
     "last_checked": "2026-12-23"
+  },
+  {
+    "id": "usfs-lake-russell-ga",
+    "name": "Lake Russell Recreation Area dump station (Mt. Airy)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Cornelia area",
+    "operator": "USDA Forest Service (Chattahoochee-Oconee National Forests)",
+    "kind": "national-forest",
+    "where": "Just outside Loop A, Lake Russell Recreation Area campground, Mt. Airy",
+    "address": "3059 Lake Russell Road, Mt. Airy, GA 30563",
+    "highway": "",
+    "phone": "706-754-6221",
+    "website": "https://www.recreation.gov/camping/campgrounds/273781",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season. The Forest Service lists the campground as year-round, but the newest copy of that page we could read was saved Nov 2, so call first.",
+    "season": "Listed as year-round (in a copy saved Nov 2, 2026)",
+    "hours": "",
+    "access": "The official pages don't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not clear. Recreation.gov says there are water hydrants throughout the campground, but the Forest Service page says there's no drinking water at the site.",
+    "notes": "Campsites have no hookups. This is the Forest Service's Lake Russell near Cornelia, not the Corps of Engineers' Richard B. Russell Lake.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Lake Russell Recreation Area (dump station near Loop A; address; phone; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/273781"
+      },
+      {
+        "title": "USDA Forest Service: Lake Russell Recreation Area Campground (dump station just outside Loop A; year-round; updated March 16, 2026; a copy saved Nov 2, 2026)",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/lake-russell-recreation-area-campground"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-lake-rabun-ga",
+    "name": "Lake Rabun Beach Recreation Area dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Clayton area",
+    "operator": "USDA Forest Service (Chattahoochee-Oconee National Forests)",
+    "kind": "national-forest",
+    "where": "Lake Rabun Beach Recreation Area campground, Lakemont (south of Clayton)",
+    "address": "4726 Lake Rabun Road, Lakemont, GA 30552",
+    "highway": "",
+    "phone": "706-782-6798",
+    "website": "https://www.recreation.gov/camping/campgrounds/273352?tab=info",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season. Last winter the campground was closed from October 28 to April 1, and no dates are posted for this winter, so call first.",
+    "season": "No dates posted for this winter. Last winter it closed October 28, 2025, and reopened April 1, 2026.",
+    "hours": "",
+    "access": "The official pages don't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. Most campsites have water.",
+    "notes": "Pulling a trailer? Recreation.gov gives a separate, better route by US-76, Charlie Mountain Road, Bridge Creek Road and Burton Dam Road.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Lake Rabun Beach Recreation Area (dump station; address; phone; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/273352?tab=info"
+      },
+      {
+        "title": "USDA Forest Service: Lake Rabun Beach Recreation Area (last winter's closing and reopening dates; updated April 17, 2026; a copy saved Dec 3, 2026)",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/lake-rabun-beach-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "usfs-lake-sinclair-ga",
+    "name": "Lake Sinclair Campground dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Eatonton area",
+    "operator": "USDA Forest Service (Chattahoochee-Oconee National Forests)",
+    "kind": "national-forest",
+    "where": "Lake Sinclair Campground, Oconee National Forest, near Eatonton",
+    "address": "100 Putnam Beach Rd. SW, Eatonton, GA 31024",
+    "highway": "",
+    "phone": "706-485-7110",
+    "website": "https://www.recreation.gov/camping/campgrounds/10322686",
+    "status": "closed",
+    "status_note": "The dump station is closed until further notice for repairs. The campground itself is open year-round.",
+    "season": "Dump closed until further notice",
+    "hours": "",
+    "access": "Closed.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station.",
+    "notes": "It's about 33 miles south of I-20 Exit 114 by the Forest Service's directions. Dump at Pilot #420 at that exit before you head down.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Lake Sinclair Campground (dump station closed until further notice for repairs; address; phone; directions; a copy saved Dec 16, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/10322686"
+      },
+      {
+        "title": "USDA Forest Service: Lake Sinclair Recreation Area (dump station temporarily closed for repair; open year-round; a copy saved Dec 1, 2026)",
+        "url": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/lake-sinclair-recreation-area"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-vogel",
+    "name": "Vogel State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Blairsville area",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Vogel State Park, south of Blairsville",
+    "address": "405 Vogel State Park Road, Blairsville, GA 30512",
+    "highway": "",
+    "phone": "706-745-2628",
+    "website": "https://gastateparks.reserveamerica.com/camping/vogel-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530201",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. The Forest Service points its own campers here, so it's worth asking.",
+    "fee": "The Forest Service says there's a \"nominal fee.\" Georgia State Parks doesn't post a price, and every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Vogel State Park (dump station; open year-round; ParkPass; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/vogel-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530201"
+      },
+      {
+        "title": "Recreation.gov: Lake Winfield Scott, a Forest Service campground (no dump there; points to Vogel's, with a nominal fee; read Dec 25, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/234469?tab=campsites"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-hard-labor-creek",
+    "name": "Hard Labor Creek State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Rutledge",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Hard Labor Creek State Park, Rutledge, about 6 miles from I-20 Exit 105",
+    "address": "5 Hard Labor Creek Road, Rutledge, GA 30663",
+    "highway": "I-20 Exit 105",
+    "phone": "706-557-3001",
+    "website": "https://gastateparks.reserveamerica.com/camping/hard-labor-creek-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530166",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Hard Labor Creek State Park (dump station; open year-round; ParkPass; I-20 Exit 105, about 6 miles; address; phone; a copy saved Dec 16, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/hard-labor-creek-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530166"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-mistletoe",
+    "name": "Mistletoe State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Appling",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Mistletoe State Park, Appling, about 11 miles from I-20 Exit 175",
+    "address": "3725 Mistletoe Road, Appling, GA 30802",
+    "highway": "I-20 Exit 175",
+    "phone": "706-541-0321",
+    "website": "https://gastateparks.reserveamerica.com/camping/mistletoe-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530180",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "From Exit 175, go north 7.9 miles, then turn left on Mistletoe Road for 3 miles.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Mistletoe State Park (dump station; open year-round; ParkPass; directions from I-20 Exit 175; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/mistletoe-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530180"
+      }
+    ],
+    "last_checked": "2026-12-25"
   }
 ]
