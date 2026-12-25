@@ -84,6 +84,7 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 - **Ask about the fee.** Love's and Pilot don't post dump prices online, so ask inside before you pull up.
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and the next one may be 100 miles away. Phone numbers are on the cards above where the store posts one.
 - **Coming from Tennessee?** Our [I-75 in Tennessee guide]({{ url('/guides/i-75-rv-dump-stations/') }}) covers the road from Kentucky to Chattanooga.
+- **Crossing Atlanta on I-20?** Our [I-20 in Georgia guide]({{ url('/guides/i-20-georgia-rv-dump-stations/') }}) goes exit by exit from Alabama to South Carolina.
 - **Leaving I-75?** See [every station we've checked in Georgia]({{ url('/georgia/') }}), including stops on I-85, I-20, I-16 and I-95.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
