@@ -154,7 +154,6 @@ Build new pages to fit this map so related searches share one page and every pag
 - **Google AdSense:** needs a custom domain first. Then paste the `ca-pub-…` ID in chat → `config.json` `adsense_client`.
 - **Harvest Hosts / Good Sam:** apply to their creator/affiliate programs; paste approved links in chat → `config.json` `rv_programs` (set `affiliate: true`).
 - **Amazon Associates** tag → `config.json` `amazon_tag` (gear links in the how-to guide turn into affiliate links).
-- **Report form email field:** the live Tally form ("DumpCheck — report a station") asks for an optional email "only if you'd like a reply," but DumpCheck sends no email. Decide whether you'll reply yourself or drop the field. Yeha doesn't edit the form. (Noted 2026-11-10; 0 submissions so far.)
 - Optional RV programs to apply to later: Good Sam, Harvest Hosts, RV gear brands. Paste approved links in chat; Yeha never adds them on its own.
 
 ## Done
