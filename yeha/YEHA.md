@@ -65,7 +65,7 @@ Station keys: `id`, `name`, `state` (tennessee/georgia), `region` (Tennessee: ea
 
 ## Decisions (Micaiah, in chat, 2026-12-25)
 
-These settle three questions that had been waiting in the backlog. They add to the source list in the nightly task's prompt; they don't loosen the rule that an official page must confirm every dump.
+These settle three questions that had been waiting in the backlog. The nightly task's saved prompt has named the Forest Service since 2026-12-25, with Micaiah's yes. The rest add to that prompt's source list; they don't loosen the rule that an official page must confirm every dump.
 
 - **Forest Service pages count as official.** That means fs.usda.gov, Recreation.gov's pages for national forest campgrounds, and landbetweenthelakes.us (the official Land Between the Lakes site), in Tennessee and Georgia.
 - **TVA campgrounds: the operator's own pages count.** Go Camp Tennessee (gocamptennessee.com) runs them "in a partnership agreement with TVA." Read its page for the dump, TVA's camping page for the season (March 15 to November 15), and the campground's Campspot booking page for the address. If a campground's page doesn't mention a dump, don't list it.

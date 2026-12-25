@@ -14,7 +14,7 @@
     {
       "slug": "georgia",
       "name": "Georgia",
-      "next_up": "Georgia is new here. More truck stops, Corps of Engineers lakes and state parks are next on our list."
+      "next_up": "Georgia is new here. I-85 truck stops, more Corps of Engineers lakes and the Savannah area are next on our list."
     }
   ],
   "owner_line": "Made in Nashville, Tennessee.",
@@ -48,15 +48,19 @@
     },
     "/georgia/": {
       "title": "Georgia RV Dump Station List: Open Now? | DumpCheck",
-      "description": "Georgia RV dump stations we've checked: truck stops on I-75, I-85, I-20, I-16 and I-95, plus state parks and lake campgrounds. See status and phone."
+      "description": "Georgia RV dump stations we've checked: 38 state parks, truck stops on I-75, I-85, I-20, I-16 and I-95, and lake campgrounds. See status and phone."
     },
     "/guides/i-75-georgia-rv-dump-stations/": {
       "title": "I-75 RV Dump Stations in Georgia, Exit by Exit | DumpCheck",
-      "description": "I-75 RV dump stations in Georgia, exit by exit: nine truck stops, two gaps of about 100 miles, and the last dump before Florida. Plan ahead."
+      "description": "I-75 RV dump stations in Georgia, exit by exit: nine truck stops, a state park inside the Atlanta gap, and the last dump before Florida."
     },
     "/guides/i-20-georgia-rv-dump-stations/": {
       "title": "I-20 RV Dump Stations in Georgia, Exit by Exit | DumpCheck",
-      "description": "I-20 RV dump stations in Georgia, exit by exit: seven truck stops, two state parks and a 95-mile truck-stop gap through Atlanta. Plan ahead."
+      "description": "I-20 RV dump stations in Georgia, exit by exit: seven truck stops, three state parks and a 95-mile truck-stop gap through Atlanta. Plan ahead."
+    },
+    "/guides/georgia-state-park-dump-stations/": {
+      "title": "Georgia State Park RV Dump Stations: Open Now | DumpCheck",
+      "description": "38 Georgia state parks with an RV dump station, checked on official pages: 26 open year-round, 12 to call first. See the ones closest to I-75 and I-20."
     },
     "/guides/nashville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Nashville, TN | DumpCheck",

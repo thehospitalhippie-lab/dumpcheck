@@ -55,11 +55,12 @@ Between Exits 19 and 114, we couldn't confirm a single truck-stop dump.
 
 - **Exit 114, then south to Eatonton:** don't plan on [Lake Sinclair Campground]({{ url('/georgia/') }}#usfs-lake-sinclair-ga). Its dump station is closed until further notice for repairs. Use Pilot #420 at Exit 114 instead.
 - **Exit 138, Greensboro:** Flying J #633 lists an RV Dump Station. On Dec 23, its page also said gas was temporarily unavailable, with the store open. That notice didn't mention the dump. On Dec 25 we could load only that Dec 23 copy of its page, so if your RV runs on gas, plan to fill up somewhere else.
+- **Exit 148, Crawfordville:** A.H. Stephens State Park, about 2 miles north of I-20, has a dump station, and Georgia State Parks says the park is open year-round. If you aren't camping there, call 706-456-2602 first. Every vehicle needs a ParkPass.
 - **Exit 172, Thomson:** Love's #354 lists RV Dump Service.
 - **Exit 175, Thomson:** TA Express Thomson lists an RV dump. **This is the last truck stop we found before South Carolina.** About 11 miles north of the same exit, Mistletoe State Park has a dump station and is open year-round, but call 706-541-0321 first if you aren't camping there.
 - **Exit 200, Augusta:** Pilot #144 doesn't list one.
 
-{{ stations('flying-j-greensboro-ga-633', 'loves-thomson-ga-354', 'ta-express-thomson-ga-435', 'gsp-mistletoe') }}
+{{ stations('flying-j-greensboro-ga-633', 'gsp-a-h-stephens', 'loves-thomson-ga-354', 'ta-express-thomson-ga-435', 'gsp-mistletoe') }}
 
 **On into South Carolina:** the first dump we found is at **Love's #424 in Lexington (Exit 51)**. It lists RV Dump Service and is open 24 hours (803-957-7856). South Carolina numbers its exits by mile too, so that's about 51 miles past the line. Before that, Pilot #4568 at Graniteville (Exit 11) doesn't list one. These are pointers without cards, because we cover Georgia and Tennessee.
 
@@ -76,12 +77,13 @@ Campers have reported dump stations at some Georgia welcome centers. **We can't 
 - **Ask about the fee.** Love's, Pilot and TA don't post dump prices online, so ask inside before you pull up.
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and the stretch through Atlanta is 95 miles. Phone numbers are on the cards above where the store posts one.
 - **Crossing Atlanta on I-75 instead?** Our [I-75 in Georgia guide]({{ url('/guides/i-75-georgia-rv-dump-stations/') }}) goes exit by exit. The dumps it lists closest to Atlanta are at Exit 310 (Calhoun) and Exit 201 (Jackson).
+- **Would you rather dump at a park?** See [Georgia state parks with a dump station]({{ url('/guides/georgia-state-park-dump-stations/') }}).
 - **Leaving I-20?** See [every station we've checked in Georgia]({{ url('/georgia/') }}).
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## How we checked
 
-On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the store pages of the three on I-20 (Waco, Madison and Thomson), Pilot's directory of its 36 Georgia locations, and the store pages for the Pilot, Flying J, ONE9, TA and Petro truck stops on or near I-20 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. Some pages loaded only as copies saved earlier, and the sources below say which. TA's list of its Georgia stores loaded only as a copy saved Oct 8, 2026. Later the same day we added Hard Labor Creek and Mistletoe from Georgia State Parks' own reservation pages, Lake Sinclair from Recreation.gov and the Forest Service, and the first stops past each state line from Love's pages. We may have missed a smaller or independent truck stop, and we haven't checked every state park or lake campground along I-20 yet. If you know one, [tell us]({{ url('/suggest/') }}).
+On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the store pages of the three on I-20 (Waco, Madison and Thomson), Pilot's directory of its 36 Georgia locations, and the store pages for the Pilot, Flying J, ONE9, TA and Petro truck stops on or near I-20 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. Some pages loaded only as copies saved earlier, and the sources below say which. TA's list of its Georgia stores loaded only as a copy saved Oct 8, 2026. Later the same day we added Hard Labor Creek, A.H. Stephens and Mistletoe from Georgia State Parks' own reservation pages, Lake Sinclair from Recreation.gov and the Forest Service, and the first stops past each state line from Love's pages. We may have missed a smaller or independent truck stop, and we haven't checked every lake campground along I-20 yet. If you know one, [tell us]({{ url('/suggest/') }}).
 
 ## Sources
 
@@ -112,6 +114,7 @@ On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the stor
 - Georgia Department of Transportation, *Rest Areas* (I-20 rest areas at mileposts 103, 108 and 181; no dump station mentioned; a copy saved Dec 25, 2026): <https://www.dot.ga.gov/GDOT/Pages/restareaswelcomecenters.aspx>
 - Explore Georgia, *Georgia Visitor Information Centers* (Tallapoosa and Augusta centers on I-20; holiday closings; no dump station mentioned; read Dec 25, 2026): <https://exploregeorgia.org/georgia-welcome-centers>
 - Georgia State Parks & Historic Sites reservations, *Hard Labor Creek State Park* (dump station; open year-round; ParkPass; about 6 miles from I-20 Exit 105; phone; a copy saved Dec 16, 2026): <https://gastateparks.reserveamerica.com/camping/hard-labor-creek-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530166>
+- Georgia State Parks & Historic Sites reservations, *A.H. Stephens State Park* (dump station; open year-round; ParkPass; 2 miles from I-20 Exit 148; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/a-h-stephens-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530145>
 - Georgia State Parks & Historic Sites reservations, *Mistletoe State Park* (dump station; open year-round; ParkPass; directions from I-20 Exit 175; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/mistletoe-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530180>
 - Recreation.gov, *Lake Sinclair Campground* (dump station closed until further notice; directions from I-20 Exit 114; a copy saved Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/10322686>
 - Love's, store #818 (Heflin, Alabama, I-20 Exit 205; RV Dump Service; RV hookups; store open 24 hours; phone; no notice; read Dec 25, 2026): <https://www.loves.com/locations/al/heflin/loves-travel-stop-heflin-818>

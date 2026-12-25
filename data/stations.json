@@ -3481,5 +3481,1164 @@
       }
     ],
     "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-black-rock-mountain",
+    "name": "Black Rock Mountain State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Mountain City",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Black Rock Mountain State Park, Mountain City, about 3 miles north of Clayton",
+    "address": "3085 Black Rock Mountain Parkway, Mountain City, GA 30562",
+    "highway": "",
+    "phone": "706-746-2141",
+    "website": "https://gastateparks.reserveamerica.com/camping/black-rock-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530146",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The park warns of a steep grade, and it may close in icy weather. Check the forecast before you climb in an RV.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Black Rock Mountain State Park (dump station; open year-round; ParkPass; steep grade; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/black-rock-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530146"
+      },
+      {
+        "title": "Georgia State Parks: Black Rock Mountain State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/BlackRockMountain"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-cloudland-canyon",
+    "name": "Cloudland Canyon State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Rising Fawn",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Cloudland Canyon State Park, Rising Fawn, east of I-59 Exit 11 and Trenton",
+    "address": "122 Cloudland Canyon Park Road, Rising Fawn, GA 30738",
+    "highway": "I-59 Exit 11",
+    "phone": "706-657-4050",
+    "website": "https://gastateparks.reserveamerica.com/camping/cloudland-canyon-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530148",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Cloudland Canyon State Park (dump station; open year-round; ParkPass; I-59 Exit 11; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/cloudland-canyon-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530148"
+      },
+      {
+        "title": "Georgia State Parks: Cloudland Canyon State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/CloudlandCanyon"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-don-carter",
+    "name": "Don Carter State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Gainesville",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Don Carter State Park on Lake Lanier, north of Gainesville, reached from I-985 Exit 24",
+    "address": "5000 North Browning Bridge Road, Gainesville, GA 30506",
+    "highway": "I-985 Exit 24",
+    "phone": "678-450-7726",
+    "website": "https://gastateparks.reserveamerica.com/camping/don-carter-state-park/r/campgroundDetails.do?contractCode=GA&parkId=531350",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The boat ramps and docks are closed for low water. The notice does not mention the campground or the dump.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Don Carter State Park (dump station; open year-round; ParkPass; I-985 Exit 24; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/don-carter-state-park/r/campgroundDetails.do?contractCode=GA&parkId=531350"
+      },
+      {
+        "title": "Georgia State Parks: Don Carter State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/DonCarter"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-fort-mountain",
+    "name": "Fort Mountain State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Chatsworth",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Fort Mountain State Park, 8 miles east of Chatsworth on Highway 52",
+    "address": "181 Fort Mountain Park Road, Chatsworth, GA 30705",
+    "highway": "",
+    "phone": "706-422-1932",
+    "website": "https://gastateparks.reserveamerica.com/camping/fort-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530158",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Fort Mountain State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/fort-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530158"
+      },
+      {
+        "title": "Georgia State Parks: Fort Mountain State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/FortMountain"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-fort-yargo",
+    "name": "Fort Yargo State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Winder",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Fort Yargo State Park, Winder, about 1 mile south of town on GA-81",
+    "address": "2019 Fort Yargo Avenue, Winder, GA 30680",
+    "highway": "",
+    "phone": "770-867-3489",
+    "website": "https://gastateparks.reserveamerica.com/camping/fort-yargo-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530159",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Fort Yargo State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/fort-yargo-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530159"
+      },
+      {
+        "title": "Georgia State Parks: Fort Yargo State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.org/FortYargo"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-james-h-floyd",
+    "name": "James H. \"Sloppy\" Floyd State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Summerville",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "James H. \"Sloppy\" Floyd State Park, Summerville",
+    "address": "2800 Sloppy Floyd Lake Road, Summerville, GA 30747",
+    "highway": "",
+    "phone": "706-857-0826",
+    "website": "https://gastateparks.reserveamerica.com/camping/james-h-sloppy-floyd-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530171",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: James H. \"Sloppy\" Floyd State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/james-h-sloppy-floyd-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530171"
+      },
+      {
+        "title": "Georgia State Parks: James H. \"Sloppy\" Floyd State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/JamesHFloyd"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-moccasin-creek",
+    "name": "Moccasin Creek State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Burton",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Moccasin Creek State Park on Lake Burton, 20 miles north of Clarkesville on Highway 197",
+    "address": "3655 Highway 197, Clarkesville, GA 30523",
+    "highway": "",
+    "phone": "706-947-3194",
+    "website": "https://gastateparks.reserveamerica.com/camping/moccasin-creek-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530181",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 13, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Moccasin Creek State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 13, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/moccasin-creek-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530181"
+      },
+      {
+        "title": "Georgia State Parks: Moccasin Creek State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/MoccasinCreek"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-red-top-mountain",
+    "name": "Red Top Mountain State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Acworth",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Red Top Mountain State Park on Lake Allatoona, about 2 miles east of I-75 Exit 285",
+    "address": "50 Lodge Road SE, Acworth, GA 30102",
+    "highway": "I-75 Exit 285",
+    "phone": "770-975-0055",
+    "website": "https://gastateparks.reserveamerica.com/camping/red-top-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530364",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Red Top Mountain State Park (dump station; open year-round; ParkPass; 2 miles from I-75 Exit 285; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/red-top-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530364"
+      },
+      {
+        "title": "Georgia State Parks: Red Top Mountain State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/RedTopMountain"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-richard-b-russell",
+    "name": "Richard B. Russell State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Elberton",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Richard B. Russell State Park, northeast of Elberton",
+    "address": "2650 Russell State Park Drive, Elberton, GA 30635",
+    "highway": "",
+    "phone": "706-213-2045",
+    "website": "https://gastateparks.reserveamerica.com/camping/richard-b-russell-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530188",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Richard B. Russell State Park (dump station; open year-round; ParkPass; phone; a copy saved Dec 6, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/richard-b-russell-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530188"
+      },
+      {
+        "title": "Georgia State Parks: Richard B. Russell State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/RichardBRussell"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-tallulah-gorge",
+    "name": "Tallulah Gorge State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Tallulah Falls",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Tallulah Gorge State Park, Tallulah Falls",
+    "address": "338 Jane Hurt Yarn Drive, Tallulah Falls, GA 30573",
+    "highway": "",
+    "phone": "706-754-7981",
+    "website": "https://gastateparks.reserveamerica.com/camping/tallulah-gorge-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530196",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Nov 19, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The campground office has its own number: 706-754-7979.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Tallulah Gorge State Park (dump station; open year-round; ParkPass; phone; a copy saved Nov 19, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/tallulah-gorge-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530196"
+      },
+      {
+        "title": "Georgia State Parks: Tallulah Gorge State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/TallulahGorge"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-tugaloo",
+    "name": "Tugaloo State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lavonia",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Tugaloo State Park on Lake Hartwell, Lavonia, reached from I-85 Exit 173",
+    "address": "1763 Tugaloo State Park Road, Lavonia, GA 30553",
+    "highway": "I-85 Exit 173",
+    "phone": "706-356-4362",
+    "website": "https://gastateparks.reserveamerica.com/camping/tugaloo-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530198",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Tugaloo State Park (dump station; open year-round; ParkPass; I-85 Exit 173; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/tugaloo-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530198"
+      },
+      {
+        "title": "Georgia State Parks: Tugaloo State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/Tugaloo"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-victoria-bryant",
+    "name": "Victoria Bryant State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Royston",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Victoria Bryant State Park, near Royston, about 10 miles from I-85 Exit 160 on Highway 51",
+    "address": "1105 Bryant Park Road, Royston, GA 30662",
+    "highway": "I-85 Exit 160",
+    "phone": "706-245-6270",
+    "website": "https://gastateparks.reserveamerica.com/camping/victoria-bryant-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530200",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Victoria Bryant State Park (dump station; open year-round; ParkPass; directions from I-85 Exits 160 and 173; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/victoria-bryant-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530200"
+      },
+      {
+        "title": "Georgia State Parks: Victoria Bryant State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/VictoriaBryant"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-watson-mill-bridge",
+    "name": "Watson Mill Bridge State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Comer",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Watson Mill Bridge State Park, near Comer",
+    "address": "650 Watson Mill Road, Comer, GA 30629",
+    "highway": "",
+    "phone": "706-783-5349",
+    "website": "https://gastateparks.reserveamerica.com/camping/watson-mill-bridge-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530202",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "Do not take an RV over the covered bridge: it has a 9-foot clearance and a 3-ton limit. The park tells RV campers to come in from Highway 22.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Watson Mill Bridge State Park (dump station; open year-round; ParkPass; covered bridge limits; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/watson-mill-bridge-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530202"
+      },
+      {
+        "title": "Georgia State Parks: Watson Mill Bridge State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/WatsonMillBridge"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-unicoi",
+    "name": "Unicoi State Park dump station",
+    "state": "georgia",
+    "region": "north",
+    "area": "Helen",
+    "operator": "Unicoi State Park & Lodge",
+    "kind": "state-park",
+    "where": "Unicoi State Park & Lodge, Helen, near the Little Brook camping area",
+    "address": "1788 Highway 356, Helen, GA 30545",
+    "highway": "",
+    "phone": "706-878-2201",
+    "website": "https://www.unicoilodge.com/ga-state-park/camping/",
+    "status": "check",
+    "status_note": "The park's campground FAQ says it has a dump station near the Little Brook camping area. It doesn't give dump hours or dates.",
+    "season": "The park is open year-round, 7 a.m. to 10 p.m. No dates are given for the dump.",
+    "hours": "",
+    "access": "The FAQ doesn't say whether non-campers may use it. Call first.",
+    "fee": "Not posted. The park charges $10 per vehicle for a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Unicoi State Park & Lodge, Campground FAQ (dump station near Little Brook; the file sits in a March 2025 folder; read Dec 25, 2026)",
+        "url": "https://unicoilodge.com/wp-content/uploads/2025/03/Campground-FAQ.pdf"
+      },
+      {
+        "title": "Unicoi State Park & Lodge, Camping (48 RV sites; park open year-round, 7 a.m. to 10 p.m.; $10 ParkPass; address; phone; read Dec 25, 2026)",
+        "url": "https://www.unicoilodge.com/ga-state-park/camping/"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-a-h-stephens",
+    "name": "A.H. Stephens State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Crawfordville",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "A.H. Stephens State Park, Crawfordville, about 2 miles north of I-20 Exit 148",
+    "address": "456 Alexander Street NW, Crawfordville, GA 30631",
+    "highway": "I-20 Exit 148",
+    "phone": "706-456-2602",
+    "website": "https://gastateparks.reserveamerica.com/camping/a-h-stephens-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530145",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: A.H. Stephens State Park (dump station; open year-round; ParkPass; 2 miles from I-20 Exit 148; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/a-h-stephens-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530145"
+      },
+      {
+        "title": "Georgia State Parks: A.H. Stephens State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/AHStephens"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-chattahoochee-bend",
+    "name": "Chattahoochee Bend State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Newnan",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Chattahoochee Bend State Park, west of Newnan",
+    "address": "425 Bobwhite Way, Newnan, GA 30263",
+    "highway": "",
+    "phone": "770-254-7271",
+    "website": "https://gastateparks.reserveamerica.com/camping/chattahoochee-bend-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530483",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Chattahoochee Bend State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/chattahoochee-bend-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530483"
+      },
+      {
+        "title": "Georgia State Parks: Chattahoochee Bend State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/ChattahoocheeBend"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-dames-ferry",
+    "name": "Dames Ferry dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Juliette",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Dames Ferry campground on Lake Juliette, on Highway 87",
+    "address": "9546 GA Highway 87, Juliette, GA 31046",
+    "highway": "",
+    "phone": "478-994-7945",
+    "website": "https://gastateparks.reserveamerica.com/camping/dames-ferry/r/campgroundDetails.do?contractCode=GA&parkId=535300",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Dames Ferry (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/dames-ferry/r/campgroundDetails.do?contractCode=GA&parkId=535300"
+      },
+      {
+        "title": "Georgia State Parks: Dames Ferry (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/DamesFerry"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-elijah-clark",
+    "name": "Elijah Clark State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Lincolnton",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Elijah Clark State Park on Clarks Hill Lake, about 6 miles northeast of Lincolnton on US 378",
+    "address": "2959 McCormick Highway, Lincolnton, GA 30817",
+    "highway": "",
+    "phone": "706-359-3458",
+    "website": "https://gastateparks.reserveamerica.com/camping/elijah-clark-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530151",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The boat ramps are unusable because the lake is low. The notice does not mention the campground or the dump.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Elijah Clark State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/elijah-clark-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530151"
+      },
+      {
+        "title": "Georgia State Parks: Elijah Clark State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/ElijahClark"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-f-d-roosevelt",
+    "name": "F.D. Roosevelt State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Pine Mountain",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "F.D. Roosevelt State Park, Pine Mountain",
+    "address": "2970 GA Highway 190, Pine Mountain, GA 31822",
+    "highway": "",
+    "phone": "706-663-4858",
+    "website": "https://gastateparks.reserveamerica.com/camping/f-d-roosevelt-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530153",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 21, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: F.D. Roosevelt State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 21, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/f-d-roosevelt-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530153"
+      },
+      {
+        "title": "Georgia State Parks: F.D. Roosevelt State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/FDRoosevelt"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-hamburg",
+    "name": "Hamburg State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Mitchell",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Hamburg State Park, about 6 miles northeast of Warthen",
+    "address": "6071 Hamburg State Park Road, Mitchell, GA 30820",
+    "highway": "",
+    "phone": "478-552-2393",
+    "website": "https://gastateparks.reserveamerica.com/camping/hamburg-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530165",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Hamburg State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/hamburg-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530165"
+      },
+      {
+        "title": "Georgia State Parks: Hamburg State Park (also says the campground has a dump station; no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/Hamburg"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-high-falls",
+    "name": "High Falls State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Jackson",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "High Falls State Park, about 2 miles from I-75 Exit 198",
+    "address": "76 High Falls Park Drive, Jackson, GA 30233",
+    "highway": "I-75 Exit 198",
+    "phone": "478-993-3053",
+    "website": "https://gastateparks.reserveamerica.com/camping/high-falls-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530168",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: High Falls State Park (dump station; open year-round; ParkPass; 2 miles from I-75 Exit 198; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/high-falls-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530168"
+      },
+      {
+        "title": "Georgia State Parks: High Falls State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/HighFalls"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-indian-springs",
+    "name": "Indian Springs State Park dump station",
+    "state": "georgia",
+    "region": "central",
+    "area": "Flovilla",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Indian Springs State Park, Flovilla, about 15 miles from I-75 Exit 188",
+    "address": "678 Lake Clark Road, Flovilla, GA 30216",
+    "highway": "I-75 Exit 188",
+    "phone": "770-504-2277",
+    "website": "https://gastateparks.reserveamerica.com/camping/indian-springs-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530170",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 9, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Indian Springs State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 9, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/indian-springs-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530170"
+      },
+      {
+        "title": "Georgia State Parks: Indian Springs State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/IndianSprings"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-florence-marina",
+    "name": "Florence Marina State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Omaha",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Florence Marina State Park on Lake Walter F. George, Omaha",
+    "address": "218 Florence Road, Omaha, GA 31821",
+    "highway": "",
+    "phone": "229-838-4244",
+    "website": "https://gastateparks.reserveamerica.com/camping/florence-marina-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530154",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 3, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Florence Marina State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 3, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/florence-marina-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530154"
+      },
+      {
+        "title": "Georgia State Parks: Florence Marina State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/FlorenceMarina"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-general-coffee",
+    "name": "General Coffee State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Nicholls",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "General Coffee State Park, about 6 miles east of Douglas on Highway 32",
+    "address": "46 John Coffee Road, Nicholls, GA 31554",
+    "highway": "",
+    "phone": "912-384-7082",
+    "website": "https://gastateparks.reserveamerica.com/camping/general-coffee-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530160",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round. But the park is reporting flooded roads after heavy rain, so call before you go. It says the campground can still be reached.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: General Coffee State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/general-coffee-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530160"
+      },
+      {
+        "title": "Georgia State Parks: General Coffee State Park (roadway flooding; campground accessible; free changes for Dec 23–26 stays; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/GeneralCoffee"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-george-l-smith",
+    "name": "George L. Smith State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Twin City",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "George L. Smith State Park, about 4 miles southeast of Twin City",
+    "address": "371 George L. Smith State Park Road, Twin City, GA 30471",
+    "highway": "",
+    "phone": "478-763-2759",
+    "website": "https://gastateparks.reserveamerica.com/camping/george-l-smith-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530161",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: George L. Smith State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/george-l-smith-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530161"
+      },
+      {
+        "title": "Georgia State Parks: George L. Smith State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/GeorgeLSmith"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-jack-hill",
+    "name": "Jack Hill State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Reidsville",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Jack Hill State Park, Reidsville, reached from I-16 Exits 98 and 104",
+    "address": "162 Park Lane, Reidsville, GA 30453",
+    "highway": "I-16 Exits 98 and 104",
+    "phone": "912-557-7744",
+    "website": "https://gastateparks.reserveamerica.com/camping/jack-hill-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530164",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 31, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Jack Hill State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 31, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/jack-hill-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530164"
+      },
+      {
+        "title": "Georgia State Parks: Jack Hill State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.org/JackHill"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-kolomoki-mounds",
+    "name": "Kolomoki Mounds State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Blakely",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Kolomoki Mounds State Park, about 6 miles north of Blakely",
+    "address": "205 Indian Mounds Road, Blakely, GA 39823",
+    "highway": "",
+    "phone": "229-724-2150",
+    "website": "https://gastateparks.reserveamerica.com/camping/kolomoki-mounds-state-historic-park/r/campgroundDetails.do?contractCode=GA&parkId=530175",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Kolomoki Mounds State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/kolomoki-mounds-state-historic-park/r/campgroundDetails.do?contractCode=GA&parkId=530175"
+      },
+      {
+        "title": "Georgia State Parks: Kolomoki Mounds State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/KolomokiMounds"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-laura-s-walker",
+    "name": "Laura S. Walker State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Waycross",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Laura S. Walker State Park, near Waycross",
+    "address": "5653 Laura Walker Road, Waycross, GA 31503",
+    "highway": "",
+    "phone": "912-287-4900",
+    "website": "https://gastateparks.reserveamerica.com/camping/laura-s-walker-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530177",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Laura S. Walker State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/laura-s-walker-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530177"
+      },
+      {
+        "title": "Georgia State Parks: Laura S. Walker State Park (no campground closure posted; address; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/LauraSWalker"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-magnolia-springs",
+    "name": "Magnolia Springs State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Millen",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Magnolia Springs State Park, about 5 miles north of Millen on US 25",
+    "address": "1053 Magnolia Springs Drive, Millen, GA 30442",
+    "highway": "",
+    "phone": "478-982-1660",
+    "website": "https://gastateparks.reserveamerica.com/camping/magnolia-springs-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530179",
+    "status": "check",
+    "status_note": "The park's trail map marks a dump station, and Georgia State Parks says all its campgrounds have one. But the park's reservation page doesn't list it, so call to confirm.",
+    "season": "The park is open year-round. The dump station itself isn't confirmed on its reservation page.",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks: Magnolia Springs trail map (dump station in the legend; address; phone; no date on the map; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/sites/default/files/parks/pdf/trailmaps/MagnoliaSprings_TrailMap.pdf"
+      },
+      {
+        "title": "Georgia State Parks, Camping (\"All campgrounds have dump stations\"; read Dec 25, 2026)",
+        "url": "https://gastateparks.org/Camping"
+      },
+      {
+        "title": "Georgia State Parks reservations: Magnolia Springs State Park (open year-round; RV sites; no dump station listed; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/magnolia-springs-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530179"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-okefenokee",
+    "name": "Okefenokee State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Fargo",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Okefenokee State Park, 18 miles northeast of Fargo at the end of Highway 177",
+    "address": "17515 Highway 177, Fargo, GA 31631",
+    "highway": "",
+    "phone": "912-637-5274",
+    "website": "https://gastateparks.reserveamerica.com/camping/okefenokee-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530194",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The gates lock from 10 p.m. to 7 a.m. Highway 177 is a 17-mile dead-end road and is being repaved, so expect delays.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Okefenokee State Park (dump station; open year-round; ParkPass; gate hours; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/okefenokee-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530194"
+      },
+      {
+        "title": "Georgia State Parks: Okefenokee State Park (Highway 177 repaving; gates lock at 10 p.m.; no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/Okefenokee"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-reed-bingham",
+    "name": "Reed Bingham State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Adel",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Reed Bingham State Park, Adel, about 6 miles from I-75 Exit 39",
+    "address": "542 Reed Bingham Road, Adel, GA 31620",
+    "highway": "I-75 Exit 39",
+    "phone": "229-896-3551",
+    "website": "https://gastateparks.reserveamerica.com/camping/reed-bingham-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530186",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Sep 29, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Reed Bingham State Park (dump station; open year-round; ParkPass; phone; a copy saved Sep 29, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/reed-bingham-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530186"
+      },
+      {
+        "title": "Georgia State Parks: Reed Bingham State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.org/ReedBingham"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-seminole",
+    "name": "Seminole State Park dump station",
+    "state": "georgia",
+    "region": "south",
+    "area": "Donalsonville",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Seminole State Park on Lake Seminole, 16 miles south of Donalsonville on Highway 253",
+    "address": "7870 State Park Drive, Donalsonville, GA 39845",
+    "highway": "",
+    "phone": "229-861-3137",
+    "website": "https://gastateparks.reserveamerica.com/camping/seminole-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530190",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but its details page loaded only as a copy saved Oct 8, 2026. The park's own page showed no campground closure when we checked, so call to confirm.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "The park says its campsites have reopened, with new electric and plumbing at the RV sites. It does not mention the dump.",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Seminole State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 8, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/seminole-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530190"
+      },
+      {
+        "title": "Georgia State Parks: Seminole State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.org/Seminole"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-crooked-river",
+    "name": "Crooked River State Park dump station",
+    "state": "georgia",
+    "region": "coast",
+    "area": "St. Marys",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Crooked River State Park, St. Marys, about 8 miles from I-95",
+    "address": "6222 Charlie Smith Sr. Highway, St. Marys, GA 31558",
+    "highway": "",
+    "phone": "912-882-5256",
+    "website": "https://gastateparks.reserveamerica.com/camping/crooked-river-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530149",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Crooked River State Park (dump station; open year-round; ParkPass; 8 miles from I-95; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/crooked-river-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530149"
+      },
+      {
+        "title": "Georgia State Parks: Crooked River State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026)",
+        "url": "https://gastateparks.org/CrookedRiver"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-fort-mcallister",
+    "name": "Fort McAllister State Park dump station",
+    "state": "georgia",
+    "region": "coast",
+    "area": "Richmond Hill",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Fort McAllister State Park, Richmond Hill, about 10 miles east of I-95 on Spur 144",
+    "address": "3894 Fort McAllister Road, Richmond Hill, GA 31324",
+    "highway": "",
+    "phone": "912-727-2339",
+    "website": "https://gastateparks.reserveamerica.com/camping/fort-mcallister-state-historic-site/r/campgroundDetails.do?contractCode=GA&parkId=530156",
+    "status": "open",
+    "status_note": "Georgia State Parks lists a dump station here and says the park is open year-round.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you leave the interstate.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Fort McAllister State Park (dump station; open year-round; ParkPass; 10 miles from I-95; phone; read Dec 25, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/fort-mcallister-state-historic-site/r/campgroundDetails.do?contractCode=GA&parkId=530156"
+      },
+      {
+        "title": "Georgia State Parks: Fort McAllister State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026)",
+        "url": "https://gastateparks.org/FortMcAllister"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "gsp-skidaway-island",
+    "name": "Skidaway Island State Park dump station",
+    "state": "georgia",
+    "region": "coast",
+    "area": "Savannah",
+    "operator": "Georgia State Parks & Historic Sites",
+    "kind": "state-park",
+    "where": "Skidaway Island State Park, near Savannah, reached from I-95 Exit 94",
+    "address": "52 Diamond Causeway, Savannah, GA 31411",
+    "highway": "I-95 Exit 94",
+    "phone": "912-598-2300",
+    "website": "https://gastateparks.reserveamerica.com/camping/skidaway-island-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530191",
+    "status": "check",
+    "status_note": "Georgia State Parks lists a dump station here, but part of the campground has been under renovation since Feb. 2, 2026. The park expected that to take a year and doesn't say whether the dump is affected.",
+    "season": "Year-round",
+    "hours": "",
+    "access": "Georgia State Parks doesn't say whether non-campers may use it. Call before you drive over.",
+    "fee": "Not posted. Every vehicle needs a ParkPass.",
+    "water": "Not stated for the dump station.",
+    "notes": "",
+    "sources": [
+      {
+        "title": "Georgia State Parks reservations: Skidaway Island State Park (dump station; open year-round; ParkPass; phone; a copy saved Dec 7, 2026)",
+        "url": "https://gastateparks.reserveamerica.com/camping/skidaway-island-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530191"
+      },
+      {
+        "title": "Georgia State Parks: Skidaway Island State Park (partial campground renovation from Feb 2, 2026; address; phone; a copy saved Dec 23, 2026)",
+        "url": "https://gastateparks.org/SkidawayIsland"
+      }
+    ],
+    "last_checked": "2026-12-25"
   }
 ]

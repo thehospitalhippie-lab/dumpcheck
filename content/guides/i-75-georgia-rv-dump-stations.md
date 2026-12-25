@@ -1,18 +1,18 @@
 ---
 title: RV dump stations on I-75 in Georgia, exit by exit
-description: Where to dump your RV tanks on I-75 in Georgia, from Tennessee to the Florida line. Nine truck stops list an RV dump, at Exits 326, 320, 310, 201, 102, 101, 59, 13 and 2. There are two gaps of about 100 miles, one through Atlanta and one through Macon.
+description: Where to dump your RV tanks on I-75 in Georgia, from Tennessee to the Florida line. Nine truck stops list an RV dump, at Exits 326, 320, 310, 201, 102, 101, 59, 13 and 2. There are two gaps of about 100 miles between them, one through Atlanta and one through Macon. Red Top Mountain State Park, about 2 miles off Exit 285, has a dump inside the Atlanta gap.
 path: /guides/i-75-georgia-rv-dump-stations/
 kind: guide
 state: georgia
 eyebrow: Georgia · I-75
-lede: Nine truck stops on I-75 in Georgia list an RV dump, all open 24 hours. But there are two gaps of about 100 miles, one through Atlanta and one through Macon, so dump before you reach them.
+lede: Nine truck stops on I-75 in Georgia list an RV dump, all open 24 hours. But there are two gaps of about 100 miles, one through Atlanta and one through Macon, so dump before you reach them. Two state parks, each about 2 miles off the highway, are backups.
 summary: Nine truck stops with a dump, two gaps of about 100 miles (Atlanta and Macon), and the last dump before Florida.
 updated: 2026-12-25
 order: 2
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Heading south to Florida, the truck stops that list an RV dump are at **Exits 326** (Dalton), **320** (Resaca, ask first), **310** (Calhoun), **201** (Jackson), **102 and 101** (Cordele), **59** (Tifton), **13** (Valdosta) and **2** (Lake Park). Dump at Exit 310 before Atlanta, because we found no other until Exit 201, 109 miles later. Dump again at Exit 201, because the next one is 99 miles on, at Exit 102. **Exit 2 is the last one before Florida.**
+**Quick answer:** Heading south to Florida, the truck stops that list an RV dump are at **Exits 326** (Dalton), **320** (Resaca, ask first), **310** (Calhoun), **201** (Jackson), **102 and 101** (Cordele), **59** (Tifton), **13** (Valdosta) and **2** (Lake Park). Dump at Exit 310 before Atlanta, because the next truck stop with one is at Exit 201, 109 miles later. The backup in between is **Red Top Mountain State Park**, about 2 miles off Exit 285. It has a dump station and is open year-round, but call 770-975-0055 first if you aren't camping there. Dump again at Exit 201, because the next truck stop with one is 99 miles on, at Exit 102. **Exit 2 is the last one before Florida.**
 </div>
 
 Georgia numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. This guide runs north to south. Heading home from Florida? Read it from the bottom up.
@@ -43,35 +43,38 @@ This is the easy stretch: three dumps in 16 miles.
 
 {{ stations('pilot-dalton-ga-421', 'flying-j-resaca-ga-632', 'loves-calhoun-ga-735') }}
 
-## Calhoun through Atlanta to Jackson: 109 miles without one
+## Calhoun through Atlanta to Jackson: 109 miles without a truck-stop dump
 
 None of the truck stops we checked between Exits 310 and 201 lists an RV dump.
 
 - **Exit 296, Cartersville:** TA Cartersville doesn't list one. Pilot #67's page shows only its first eight amenities, and an RV dump isn't one of them. We couldn't find its full list, so ask inside.
+- **Exit 285, Acworth:** Red Top Mountain State Park, about 2 miles east of I-75, has a dump station, and Georgia State Parks says the park is open year-round. It doesn't say whether you can dump without camping, and every vehicle needs a ParkPass, so call 770-975-0055 before you exit.
 - **Exit 283, Emerson:** Love's #359 has RV-friendly parking, but no RV dump listed.
 - **Exit 201, Jackson:** four big truck stops share this exit, and only **Flying J #630**, on Bucksnort Road, lists an RV dump. Pilot #4560, TA Atlanta South and Love's #307 don't.
 
-{{ station('flying-j-jackson-ga-630') }}
+{{ stations('gsp-red-top-mountain', 'flying-j-jackson-ga-630') }}
 
-## Jackson through Macon to Cordele: 99 miles without one
+## Jackson through Macon to Cordele: 99 miles without a truck-stop dump
 
+- **Exit 198, Jackson:** High Falls State Park, about 2 miles off I-75, has a dump station and is open year-round. If you aren't camping there, call 478-993-3053 first.
 - **Exit 153, Macon:** Love's #698 lists RV hookups and RV parking, but not a dump. Don't assume that a stop with hookups has one.
 - **Exit 146, Byron:** Pilot #267 doesn't list one.
 - **Exit 109, Vienna:** ONE9 #398 doesn't list one.
 - **Exit 102, Cordele:** Love's #801 lists RV Dump Service.
 - **Exit 101, Cordele:** Pilot #416 lists an RV Dump Station, so you have a backup one mile away. Petro Cordele, also on I-75, doesn't list one.
 
-{{ stations('loves-cordele-ga-801', 'pilot-cordele-ga-416') }}
+{{ stations('gsp-high-falls', 'loves-cordele-ga-801', 'pilot-cordele-ga-416') }}
 
 ## Cordele to the Florida line
 
 - **Exit 60, Tifton:** Pilot #192 doesn't list one. Use Exit 59 instead.
 - **Exit 59, Tifton:** Love's #325 lists RV Dump Service.
+- **Exit 39, Adel:** Reed Bingham State Park, about 6 miles off I-75, lists a dump station, but the page we could load was an older copy. Call 229-896-3551 first.
 - **Exit 13, Valdosta:** Love's #550 lists RV Dump Service, plus RV hookups.
 - **Exit 11, Valdosta:** Pilot #4561 doesn't list one.
 - **Exit 2, Lake Park:** Flying J #631 lists an RV Dump Station. TA Lake Park, at the same exit, doesn't. **This is the last one before Florida.**
 
-{{ stations('loves-tifton-ga-325', 'loves-valdosta-ga-550', 'flying-j-lake-park-ga-631') }}
+{{ stations('loves-tifton-ga-325', 'gsp-reed-bingham', 'loves-valdosta-ga-550', 'flying-j-lake-park-ga-631') }}
 
 **On into Florida:** the first dump we found is at **Love's #724 in Lake City (Exit 414)**, open 24 hours. Its page lists RV Dump Service but also says the store has limited services, so call 386-752-2466 before you count on it. Before that, the Pilot Company stops at Exits 460 and 451 and the Love's at Exit 451 (all in Jasper) don't list one, and neither does TA Lake City at Exit 414. These are pointers without cards, because we cover Georgia and Tennessee.
 
@@ -85,6 +88,7 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and the next one may be 100 miles away. Phone numbers are on the cards above where the store posts one.
 - **Coming from Tennessee?** Our [I-75 in Tennessee guide]({{ url('/guides/i-75-rv-dump-stations/') }}) covers the road from Kentucky to Chattanooga.
 - **Crossing Atlanta on I-20?** Our [I-20 in Georgia guide]({{ url('/guides/i-20-georgia-rv-dump-stations/') }}) goes exit by exit from Alabama to South Carolina.
+- **Would you rather dump at a park?** See [Georgia state parks with a dump station]({{ url('/guides/georgia-state-park-dump-stations/') }}).
 - **Leaving I-75?** See [every station we've checked in Georgia]({{ url('/georgia/') }}), including stops on I-85, I-20, I-16 and I-95.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
@@ -92,7 +96,7 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 
 On Dec 21, 2026, we read the store pages for Love's, Pilot, Flying J, ONE9, TA and Petro truck stops on I-75 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. That worked for every one except Pilot #67 in Cartersville. We may have missed a smaller or independent truck stop. If you know one, [tell us]({{ url('/suggest/') }}).
 
-On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA's page for Lake City.
+On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA's page for Lake City. The same day we added Red Top Mountain, High Falls and Reed Bingham from Georgia State Parks' own pages.
 
 ## Sources
 
@@ -125,6 +129,12 @@ On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA'
     - Petro Cordele #0523: <https://www.ta-petro.com/location/ga/petro-cordele/>
     - TA Lake Park #0249, Exit 2: <https://www.ta-petro.com/location/ga/ta-lake-park/>
 - Georgia Department of Transportation, *Rest Areas* (I-75 locations; Cook County southbound closed; no dump station mentioned; read Dec 21, 2026): <https://www.dot.ga.gov/GDOT/Pages/restareaswelcomecenters.aspx>
+- Georgia State Parks reservations: Red Top Mountain State Park (dump station; open year-round; ParkPass; 2 miles from I-75 Exit 285; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/red-top-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530364>
+- Georgia State Parks: Red Top Mountain State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026): <https://gastateparks.org/RedTopMountain>
+- Georgia State Parks reservations: High Falls State Park (dump station; open year-round; ParkPass; 2 miles from I-75 Exit 198; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/high-falls-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530168>
+- Georgia State Parks: High Falls State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026): <https://gastateparks.org/HighFalls>
+- Georgia State Parks reservations: Reed Bingham State Park (dump station; open year-round; ParkPass; phone; a copy saved Sep 29, 2026): <https://gastateparks.reserveamerica.com/camping/reed-bingham-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530186>
+- Georgia State Parks: Reed Bingham State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026): <https://gastateparks.org/ReedBingham>
 - Love's, store #724 (Lake City, Florida, I-75 Exit 414; RV Dump Service; store open 24 hours; limited-services notice; phone; read Dec 25, 2026): <https://www.loves.com/locations/724>
 - Love's, store #470 (Jasper, Florida, I-75 Exit 451; no RV Dump Service listed; read Dec 25, 2026): <https://www.loves.com/locations/470>
 - TravelCenters of America, *TA Lake City #0288* (Florida, I-75 Exit 414; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/fl/ta-lake-city/>
