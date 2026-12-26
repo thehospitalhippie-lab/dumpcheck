@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Natchez Trace Parkway
 lede: We found no RV dump on the Natchez Trace Parkway itself in Tennessee. The Park Service says its campgrounds, including Meriwether Lewis, have no dump stations or hookups, so plan to dump off the parkway.
 summary: No dump on the parkway itself in Tennessee. David Crockett State Park off US-64 (call first), and 24-hour Love's in Columbia, Mt. Juliet and Holladay.
-updated: 2026-12-15
+updated: 2026-12-26
 order: 2
 ---
 
@@ -69,7 +69,7 @@ Natchez Trace State Park is a state park in West Tennessee, off I-40 on Highway 
 
 On Dec 15, 2026, we read the Park Service's list of campgrounds on or next to the parkway (updated Sept 14, 2026) three times, plus its RVing page (updated Nov 4, 2021), its northern terminus page (updated Apr 19, 2021) and its list of counties by milepost (revised January 2019). Its camping page (updated Aug 21, 2026), Meriwether Lewis Campground page (updated Nov 9, 2021), Tennessee section page (mileposts 341.7 to 444, updated June 2, 2025), access points page (updated Sept 19, 2022) and FAQ (updated Sept 1, 2022) came back as copies saved between Nov 27 and Dec 15. The camping, Meriwether Lewis and Tennessee section pages all say the parkway's campgrounds have no dump stations.
 
-We read the Love's pages for #346, #791 and #793 twice each on Dec 15, and Thousand Trails' own Natchez Trace campground page twice the same night. The Tennessee State Parks website didn't load for us on Dec 15 (David Crockett's camping page and its reservation page both returned errors), so the David Crockett and Natchez Trace State Park notes come from our Nov 8 reads of the parks' own pages. The I-40 truck-stop notes come from our I-40 guide, and the Percy Priest notes from our Dec 9 reads of Recreation.gov.
+We read the Love's pages for #346, #791 and #793 twice each on Dec 15, and Thousand Trails' own Natchez Trace campground page twice the same night. We re-read #793's page on Dec 26; its limited-services notice still names only Hardee's hours. The Tennessee State Parks website didn't load for us on Dec 15 (David Crockett's camping page and its reservation page both returned errors), so the David Crockett and Natchez Trace State Park notes come from our Nov 8 reads of the parks' own pages. The I-40 truck-stop notes come from our I-40 guide, and the Percy Priest notes from our Dec 9 and Dec 26 reads of Recreation.gov.
 
 Distances on the parkway are the gaps between mileposts. On the interstates they're the gaps between exit numbers, since Tennessee numbers its exits by mile. DumpCheck covers Tennessee only. The parkway runs on through Alabama and Mississippi, where the Park Service's list names more campgrounds with dump stations.
 
@@ -87,10 +87,10 @@ Distances on the parkway are the gaps between mileposts. On the interstates they
 - National Park Service, *Counties along the Natchez Trace Parkway with approximate mileposts* (revised January 2019; Alabama's counties end at milepost 342; read Dec 15, 2026): <https://www.nps.gov/natr/planyourvisit/upload/Counties-along-NATR-with-approx-mileposts-revised-1-2019.pdf>
 - Thousand Trails, *Natchez Trace RV Campground*, Hohenwald (open year-round; no dump station mentioned; read twice Dec 15, 2026): <https://www.thousandtrails.com/tennessee/natchez-trace-rv-campground>
 - Love's, store #346 (Columbia, I-65 Exit 46; RV Dump Service; store open 24 hours; phone; no notice; read twice Dec 15, 2026): <https://www.loves.com/locations/346>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; store open 24 hours; limited-services notice naming Hardee's hours; read twice Dec 15, 2026): <https://www.loves.com/locations/793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; store open 24 hours; limited-services notice naming Hardee's hours; read twice Dec 15, 2026, and again Dec 26): <https://www.loves.com/locations/793>
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; store and truck care open 24 hours; no notice; read twice Dec 15, 2026): <https://loves.com/locations/791>
-- Recreation.gov, *Anderson Road Campground* (J. Percy Priest Lake; dump station; no season dates; read Dec 9, 2026): <https://recreation.gov/camping/campgrounds/232515>
-- Recreation.gov, *Seven Points* (J. Percy Priest Lake; dump station; no season dates; read Dec 9, 2026): <https://recreation.gov/camping/campgrounds/232702>
+- Recreation.gov, *Anderson Road Campground* (J. Percy Priest Lake; dump station; no season dates; read Dec 9 and Dec 26, 2026): <https://recreation.gov/camping/campgrounds/232515>
+- Recreation.gov, *Seven Points* (J. Percy Priest Lake; dump station; no season dates; read Dec 9, 2026, and at its info tab Dec 26): <https://recreation.gov/camping/campgrounds/232702> and <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Tennessee State Parks, *David Crockett Camping* (dump station; Campground 1 Mar 1 to Nov 3; Campground 2 open year-round; read Nov 8, 2026): <https://tnstateparks.com/parks/david-crockett/camping>
 - Tennessee State Parks, *David Crockett State Park* (address and phone; read Nov 8, 2026): <https://tnstateparks.com/parks/david-crockett>
 - Tennessee State Parks, *Natchez Trace Camping* (Cub Lake Campground 1 open seasonally; read Nov 8, 2026): <https://tnstateparks.com/parks/natchez-trace/camping>

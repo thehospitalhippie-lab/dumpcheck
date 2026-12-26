@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-24
+updated: 2026-12-26
 order: 4
 ---
 
@@ -37,7 +37,7 @@ Tennessee State Parks says the campground at Cedars of Lebanon has a dump statio
 
 These three U.S. Army Corps of Engineers campgrounds east and southeast of downtown each have a dump station, according to Recreation.gov. A 2015 Corps news release said Nashville District campgrounds open in stages starting in March and close as late as November.
 
-Recreation.gov doesn't post season dates for them (checked Dec 20, 2026), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
+Recreation.gov doesn't post season dates for them (checked Dec 20, 2026, and again for Seven Points and Anderson Road on Dec 26), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
 
 {{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
 
@@ -55,17 +55,17 @@ More state parks near Nashville and private RV parks are next on our list (the f
 
 <div class="sources" markdown="1">
 - Love's, store #629 (White House, I-65 Exit 108; read twice Dec 8, 2026, again Dec 14, and Dec 19 and Dec 24 at loves.com/locations/629): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, again Dec 14 at loves.com/locations/793, and Dec 19 and Dec 20 at this address): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; limited-services notice; read twice Dec 9, 2026, again Dec 14 and Dec 26 at loves.com/locations/793, and Dec 19 and Dec 20 at this address): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
 - Love's, store #346 (Columbia, I-65 Exit 46; read twice Dec 9, 2026, and again Dec 19 and Dec 24): <https://www.loves.com/locations/346>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 1 and Dec 20, 2026): <https://www.loves.com/locations/314>
-- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, again Dec 14, Dec 19 and Dec 20): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, again Dec 14, Dec 19, Dec 20 and Dec 26): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, store #429 (Nashville, I-65 Exit 87; open 24 hours; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Tennessee State Parks, *Cedars of Lebanon Camping*: <https://tnstateparks.com/parks/cedars-of-lebanon/camping>
 - Tennessee State Parks, *Cedars of Lebanon State Park* (address and park office phone): <https://tnstateparks.com/parks/cedars-of-lebanon>
 - Tennessee State Parks, *Montgomery Bell Camping* (renovation closure; no dump station listed): <https://tnstateparks.com/parks/montgomery-bell/camping>
 - Recreation.gov, *Seven Points (TN)* (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 9 and Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232702>
-- Recreation.gov, *Seven Points (TN)*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
-- Recreation.gov, *Anderson Road Campground* (dump station; no season dates; read Dec 9 and Dec 16, 2026): <https://recreation.gov/camping/campgrounds/232515>
+- Recreation.gov, *Seven Points (TN)*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 16 and Dec 26, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
+- Recreation.gov, *Anderson Road Campground* (dump station; no season dates; read Dec 9, Dec 16 and Dec 26, 2026): <https://recreation.gov/camping/campgrounds/232515>
 - Recreation.gov, *Anderson Road Campground*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
 - Recreation.gov, *Poole Knobs* (dump station; no season dates; read Dec 9 and Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Poole Knobs*, availability page (dump station; no season dates; read Dec 16 and Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>

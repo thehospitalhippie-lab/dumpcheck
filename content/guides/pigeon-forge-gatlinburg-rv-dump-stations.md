@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Pigeon Forge · Gatlinburg · Sevierville
 lede: None of the truck-stop chains we check lists a store in Pigeon Forge, Gatlinburg or Sevierville, and the RV park and RV dealer we checked there don't list a dump. The closest dumps are the Park Service's, inside the national park, and the 24-hour truck stops out on I-40.
 summary: No chain truck stop listed in town, the Park Service's dumps at Sugarlands and Cades Cove, and the 24-hour Love's in Newport off I-40.
-updated: 2026-12-25
+updated: 2026-12-26
 order: 5
 ---
 
@@ -64,6 +64,8 @@ On Dec 21, 2026, we re-read the Park Service's Frontcountry Camping page, Recrea
 
 On Dec 25, 2026, we added the dump stations at TVA's two Douglas Dam campgrounds, from their operator's own site.
 
+On Dec 26, 2026, we re-read Pilot's two White Pine pages. The store work notice is still up, and #4596's page still lists an RV dump station in #412's full list of services.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -81,8 +83,8 @@ On Dec 25, 2026, we added the dump stations at TVA's two Douglas Dam campgrounds
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations, by name; read Dec 17, 2026): <https://www.ta-petro.com/location/tn/>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copy saved Dec 16, 2026): <https://pilotcompany.com/locations/directory/us/tn>
 - Pilot Company store pages:
-    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; "Store and fuel enhancements underway" notice; read Dec 17, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
-    - Pilot #4596, White Pine (its Nearby Locations list gives #412's services, including RV Dump Station; copy saved Dec 16, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
+    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; "Store and fuel enhancements underway" notice; read Dec 17 and Dec 26, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+    - Pilot #4596, White Pine (its Nearby Locations list gives #412's services, including RV Dump Station; copy saved Dec 16, 2026, and read again Dec 26): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
     - Pilot #51, Greeneville (its Nearby Locations list gives #412's services, including RV Dump Station; copy saved Dec 16, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
 - Tennessee Valley Authority, *Camping* (campgrounds open March 15 to Nov 15; run by Vista Recreation; Douglas Dam Headwater and Tailwater near Sevierville; no dump stations mentioned; read Dec 17, 2026): <https://www.tva.com/river/recreation/camping.htm>
 - Camping World, Kodak, Tennessee store page (210 East Dumplin Valley Rd.; services list with propane, no dump station; read Dec 17, 2026): <https://rv.campingworld.com/dealer/kodak-tennessee>

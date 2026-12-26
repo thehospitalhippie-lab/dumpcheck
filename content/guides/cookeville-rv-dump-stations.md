@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-24
+updated: 2026-12-26
 order: 5
 ---
 
@@ -81,7 +81,7 @@ Recreation.gov doesn't say whether the day-use fee covers a stop to dump, so cal
 
 ## State parks: Rock Island and Standing Stone
 
-**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 24, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
+**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 26, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
 
 {{ station('tsp-rock-island') }}
 
@@ -129,6 +129,8 @@ On Dec 22, 2026, we re-read five of the six Corps pages, with no changes. Willow
 
 On Dec 24, 2026, we re-read Willow Grove's page, which still lists the dump station and drinking water and posts no season. Rock Island's camping page and its 2026 brochure still returned errors on the Tennessee State Parks website.
 
+On Dec 26, 2026, we re-read Love's Mt. Juliet page; its limited-services notice still names only Hardee's hours. The Tennessee State Parks website still returned errors, and Bandy Creek's page came back only as the same saved copy from Dec 19.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -142,7 +144,7 @@ On Dec 24, 2026, we re-read Willow Grove's page, which still lists the dump stat
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 12, 2026): <https://www.ta-petro.com/location/tn/>
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; read Dec 11 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; read Dec 5, 2026): <https://www.loves.com/locations/791>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; read twice Dec 9, 2026): <https://www.loves.com/locations/793>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; read twice Dec 9, 2026, and again Dec 26): <https://www.loves.com/locations/793>
 - Tennessee Department of Transportation, Region 3 South ramp diagrams (September 2023; I-840's east end at I-40 Exit 235; read Dec 9, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>
 - Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo; drinking water; I-40 Exit 268 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
 - Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo before Site 77; drinking water; I-40 Exit 273 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>

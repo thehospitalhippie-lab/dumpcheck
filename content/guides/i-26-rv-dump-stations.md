@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-26
 lede: We found no truck stop on I-26 in Tennessee that lists an RV dump, and its two Welcome Centers don't have one. The nearest truck-stop dump is a 24-hour Love's on I-81 at Exit 30, 27 miles from where I-26 meets I-81.
 summary: No truck-stop dump on I-26 itself. A 24-hour Love's 27 miles away on I-81, a forest campground near Erwin, and two state parks to call first.
-updated: 2026-12-25
+updated: 2026-12-26
 order: 2
 ---
 
@@ -78,14 +78,16 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 
 On Dec 25, 2026, we added Rock Creek, Little Oak and Jacobs Creek from Recreation.gov and the Forest Service. Recreation.gov and the Forest Service give different I-26 exit numbers for Rock Creek (34 and 36), so we give the road names instead.
 
+On Dec 26, 2026, we re-read Love's #787's page and Pilot's #412 page, with no changes. #412's store work notice is still up.
+
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; store open 24 hours; no notice; phone; read twice Dec 10, 2026): <https://www.loves.com/locations/787> and <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
+- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; store open 24 hours; no notice; phone; read twice Dec 10, 2026, and Dec 26 at the first address): <https://www.loves.com/locations/787> and <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, *All Locations* (19 Tennessee travel stops, none on I-26; read Dec 10, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #51, Greeneville, I-81 Exit 36 (open 24 hours; eight amenities shown, none an RV dump; lists #412 with RV Dump Station, and #4596 and ONE9 #226 without one; phone; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
-    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 and #219, none with an RV dump station; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 and #219, none with an RV dump station; read Dec 10 and Dec 26, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
 - Pilot Company, *Pilot Flying J Locations in North Carolina* (17 cities, none in Asheville, Weaverville or Mars Hill; read Dec 10, 2026): <https://pilotcompany.com/locations/directory/us/nc>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations, none on I-26; read Dec 10, 2026): <https://www.ta-petro.com/location/tn/>
 - TravelCenters of America, *TA Davy Crockett Travel Center #0201* (Greeneville, I-81 Exit 36; no RV dump listed; read Dec 7, 2026): <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>

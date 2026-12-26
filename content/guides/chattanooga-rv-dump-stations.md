@@ -7,7 +7,7 @@ nav: Chattanooga
 eyebrow: Chattanooga area
 lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-24
+updated: 2026-12-26
 order: 5
 ---
 
@@ -92,11 +92,13 @@ On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124
 
 On Dec 24 we re-read Love's Jasper page, Hamilton County's Chester Frost Park pages and the City of East Ridge's two Camp Jordan pages, with no changes, and the Tennessee State Parks website still didn't load.
 
+On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee State Parks website still didn't load.
+
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #490 (Jasper, I-24 Exit 158; RV Dump Service; open 24 hours; read Dec 4, Dec 6 and Dec 24, 2026): <https://loves.com/locations/490>
-- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, and again Dec 26): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026; a copy saved Dec 15 shows the same 19): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Chattanooga; copy saved Nov 3, 2026): <https://pilotcompany.com/locations/directory/us/tn>
 - Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4 and twice Dec 18, 2026, and at its long address Dec 21): <https://www.loves.com/locations/364> and <https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364>

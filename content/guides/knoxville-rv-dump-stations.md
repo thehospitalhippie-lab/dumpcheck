@@ -7,7 +7,7 @@ nav: Knoxville
 eyebrow: Knoxville area
 lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81. Most campground dumps nearby are closed or call-first this winter. The exceptions are Yarberry, near Lenoir City, and Cades Cove in the Smokies.
 summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, a year-round campground dump near Lenoir City, and which lake campgrounds are closed.
-updated: 2026-12-25
+updated: 2026-12-26
 order: 5
 ---
 
@@ -88,7 +88,7 @@ TVA says its six dam campgrounds are open March 15 to Nov 15. Their operator's s
 
 {{ stations('tsp-panther-creek', 'tsp-indian-mountain') }}
 
-The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 24, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
+The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 26, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
 
 ### Heading to the Smokies?
 
@@ -120,6 +120,8 @@ On Dec 21, 2026, we re-read the Petro's page, Love's pages for Loudon, Newport a
 
 On Dec 25, 2026, we added Yarberry, Melton Hill, both Douglas Dam campgrounds and Loyston Point from their operator's own site, and re-read TVA's camping page, which still gives the March 15 to Nov 15 season.
 
+On Dec 26, 2026, we re-read Love's Mosheim page and Pilot's two White Pine pages. Nothing on them had changed: Love's still lists RV Dump Service, and Pilot's store work notice is still up. The Tennessee State Parks website still returned an error.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -130,14 +132,14 @@ On Dec 25, 2026, we added Yarberry, Melton Hill, both Douglas Dam campgrounds an
 - Love's, store #861 (Loudon, I-75 Exit 72; 222 Elizabeth Lee Pkwy; RV Dump Service; open 24 hours; read Dec 11, Dec 17 and Dec 21, 2026): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; read Dec 11, 2026): <https://www.loves.com/locations/796>
 - Love's, store #796 at its long address (same page; no notice; read Dec 17 and Dec 21, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
-- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
+- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026, and Dec 26 at loves.com/locations/787): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; RV-friendly parking, no RV dump; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
 - Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; open 24 hours; read twice Dec 12, 2026, again Dec 18, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Knoxville; read Dec 10, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #722, Knoxville, Watt Road, I-40/75 Exit 369 (lists #270, ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/800-watt-rd>
     - Pilot #270, Knoxville, Lovell Road, I-40/75 Exit 374 (lists #722, with RV fuel lanes and RV parking but no RV dump, plus ONE9 #403 and #219; read Dec 11, 2026): <https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd>
-    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 and #219; read Dec 10, 2026; notice unchanged Dec 17): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 and #219; read Dec 10, 2026; notice unchanged Dec 17 and Dec 26): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
     - Pilot #51, Greeneville, I-81 Exit 36 (lists #412 with an RV Dump Station; read Dec 10, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
 - Anderson County Park System, *Anderson County Park* (two dump stations; short-term camping season March 1 to Dec 1; 40 short-term and 30 long-term sites; hookups; rates; address; phone; read twice Dec 11, 2026, and again Dec 17 and Dec 21): <https://www.andersoncountypark.com/acpark/>
 - Anderson County Park System, *Campground Reservations* (short-term sites open March through November; reservations open Jan 1; 14-day limit; read twice Dec 11, 2026): <https://www.andersoncountypark.com/campground-reservations/>

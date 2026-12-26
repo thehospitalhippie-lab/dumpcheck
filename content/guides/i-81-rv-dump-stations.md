@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-81
 lede: We found two truck stops on I-81 in Tennessee that list an RV dump, a 24-hour Love's at Exit 30 and a Pilot at Exit 4, where store work means you should call first. From Exit 30 to the Virginia line, about 45 miles, we haven't found one.
 summary: A 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and no truck-stop dump we could find from Greeneville to Virginia.
-updated: 2026-12-25
+updated: 2026-12-26
 order: 2
 ---
 
@@ -78,15 +78,17 @@ TA and Petro's list of 11 Tennessee locations, re-read Dec 7, has one stop on I-
 
 On Dec 25, 2026, we added the two South Holston Lake campgrounds from Recreation.gov and the Forest Service, and checked Pilot's and TA's pages for the first truck stops in Virginia.
 
+On Dec 26, 2026, we re-read Love's #787's page and Pilot's pages for #412 and #4596. Love's #787 still lists RV Dump Service, with no notice; #412's store work notice is unchanged; and #4596's Nearby Locations list still gives #412's RV Dump Station.
+
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; no notice; read twice Dec 7, 2026): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
+- Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; no notice; read twice Dec 7, 2026, and Dec 26 at the second address): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
-    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 at I-40 Exit 417 and #219, none with an RV dump station; read Dec 7, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
-    - Pilot #4596, White Pine, I-81 Exit 4 (lists #412 with RV Dump Station, and ONE9 #226 and #219 without one; read Dec 7, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
+    - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 at I-40 Exit 417 and #219, none with an RV dump station; read Dec 7 and Dec 26, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
+    - Pilot #4596, White Pine, I-81 Exit 4 (lists #412 with RV Dump Station, and ONE9 #226 and #219 without one; read Dec 7, 2026; #412's list read again Dec 26): <https://pilotcompany.com/locations/us/tn/white-pine/3663-roy-messer-hwy>
     - Pilot #51, Greeneville, I-81 Exit 36 (open 24 hours; eight amenities shown, none an RV dump; lists #412 with RV Dump Station, and #4596 and ONE9 #226 without one; read twice Dec 7, 2026): <https://pilotcompany.com/locations/us/tn/greeneville/11190-baileyton-rd>
 - TravelCenters of America, *TA Davy Crockett Travel Center #0201* (Greeneville, I-81 Exit 36; no RV dump listed; read Dec 7, 2026): <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 7, 2026): <https://www.ta-petro.com/location/tn/>

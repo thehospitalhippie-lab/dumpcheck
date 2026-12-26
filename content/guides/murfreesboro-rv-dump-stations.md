@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Murfreesboro · Smyrna · La Vergne
 lede: None of the truck stops we checked in Murfreesboro, Smyrna or La Vergne lists an RV dump. The nearest 24-hour truck-stop dumps are two Love's stops, one 14 miles up I-840 in Mt. Juliet and one 36 miles down I-24 in Hillsboro.
 summary: No truck-stop dump in town, 24-hour Love's dumps up I-840 (Mt. Juliet) and down I-24 (Hillsboro), and Poole Knobs on Percy Priest Lake (call first).
-updated: 2026-12-20
+updated: 2026-12-26
 order: 5
 ---
 
@@ -44,7 +44,7 @@ Going north or south on I-65 instead? Love's in White House (I-65 Exit 108) and 
 
 {{ stations('usace-poole-knobs', 'tsp-old-stone-fort', 'tsp-cedars-of-lebanon') }}
 
-Two more Percy Priest campgrounds, Seven Points and Anderson Road, are off I-40 east of Nashville. Both list dump stations, both are seasonal with no dates posted, and neither allows drive-throughs Friday through Sunday (both read Dec 20). Our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has them.
+Two more Percy Priest campgrounds, Seven Points and Anderson Road, are off I-40 east of Nashville. Both list dump stations, both are seasonal with no dates posted, and neither allows drive-throughs Friday through Sunday (both read Dec 20 and again Dec 26). Our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has them.
 
 ## RV parks, dealers and the city
 
@@ -68,12 +68,14 @@ On Dec 20, 2026, we read the store pages for Love's in Christiana, Mt. Juliet an
 
 The exit numbers come from TDOT's Region 3 South ramp diagrams (September 2023), which we first read on Dec 9. On Dec 20 the file came back only as a stored copy, which we read twice. The rest-area facts come from TDOT's table, which has moved to TDOT's new website; we read it there on Dec 20, after reading it at its old address on Dec 16. The Camping World note is from Dec 17. The Tennessee State Parks website didn't load for us on Dec 20 either (Old Stone Fort's camping page returned an error), so the Old Stone Fort and Cedars of Lebanon notes come from our last reads of their pages, on Nov 9 and Nov 7. The Town of Smyrna's wastewater treatment plant page was read Dec 20.
 
+On Dec 26, 2026, we re-read Love's pages for Mt. Juliet (at loves.com/locations/793; its limited-services notice still names only Hardee's hours) and Hillsboro, and Recreation.gov's Seven Points and Anderson Road pages, with no changes. Poole Knobs' pages came back only as saved copies, the newest from Dec 20, and Old Stone Fort's camping page on the Tennessee State Parks website returned an error again.
+
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #314 (Christiana, I-24 Exit 89, 6137 Epps Mill Rd.; open 24 hours; no RV dump listed; RV-friendly parking, bulk propane and propane tank exchange, RV oil change, RV motorhome mechanical and tires, laundry and a dog park; no notice; read Dec 20, 2026): <https://www.loves.com/locations/314>
-- Love's, store #793 (Mt. Juliet, I-840 Exit 67 at Couchville Pike; RV Dump Service; open 24 hours; limited-services notice naming only Hardee's hours; read Dec 20, 2026): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
-- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; no notice; read Dec 20, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
+- Love's, store #793 (Mt. Juliet, I-840 Exit 67 at Couchville Pike; RV Dump Service; open 24 hours; limited-services notice naming only Hardee's hours; read Dec 20, 2026, and Dec 26 at loves.com/locations/793): <https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793>
+- Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; no notice; read Dec 20 and Dec 26, 2026): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Murfreesboro, Smyrna or La Vergne; #314 in Christiana; read Dec 20, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities: one in Murfreesboro, one in La Vergne, none in Smyrna or Christiana; read Dec 20, 2026): <https://pilotcompany.com/locations/directory/us/tn>
 - Pilot Company store pages. Each page's Nearby Locations section gives the full services list of three other stores:
@@ -84,7 +86,9 @@ The exit numbers come from TDOT's Region 3 South ramp diagrams (September 2023),
 - Recreation.gov, *Poole Knobs* (dump station, drinking water, flush toilets and hot showers; 87 campsites; no season dates; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; directions from Nashville by I-24 Exit 66B; phone; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Poole Knobs*, availability page (same details; read Dec 16 and Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
 - Recreation.gov, *Seven Points (TN)* (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232702>
+- Recreation.gov, *Seven Points (TN)*, info tab (same details; read Dec 26, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Recreation.gov, *Anderson Road Campground*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
+- Recreation.gov, *Anderson Road Campground*, plain address (same details; read Dec 26, 2026): <https://recreation.gov/camping/campgrounds/232515>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (showed only the 2024 campground seasons; Poole Knobs' ended Sept 30; read Nov 10, 2026): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - Tennessee Department of Transportation, *Region 3 South Ramp Diagrams* (I-24 Exit 64, Waldron Rd./La Vergne; 66, SR-266/Sam Ridley Pkwy./Smyrna; 70, SR-102/Almaville Rd./Smyrna; 74, SR-840; 76, Fortress Blvd./Medical Center Pkwy.; 81, US-231/Murfreesboro; 89, Buchanan Rd.; I-840 Exit 53, I-24; Exit 67, Couchville Pike; September 2023; read Dec 9, 2026, and from a stored copy twice Dec 20): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; no overnight parking; two-hour parking limit; its 35-row table lists I-24's rest areas at mile 133.6 in Grundy County and mile 160 in Marion County, and none in Rutherford County; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table on Dec 16 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
