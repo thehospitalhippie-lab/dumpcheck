@@ -14,7 +14,7 @@
     {
       "slug": "georgia",
       "name": "Georgia",
-      "next_up": "Georgia is new here. I-85 truck stops, more Corps of Engineers lakes and the Savannah area are next on our list."
+      "next_up": "Georgia is new here. I-85 truck stops, Lake Lanier and more Corps of Engineers lakes are next on our list."
     }
   ],
   "owner_line": "Made in Nashville, Tennessee.",
@@ -61,6 +61,10 @@
     "/guides/georgia-state-park-dump-stations/": {
       "title": "Georgia State Park RV Dump Stations: Open Now | DumpCheck",
       "description": "38 Georgia state parks with an RV dump station, checked on official pages: 26 open year-round, 12 to call first. See the ones closest to I-75 and I-20."
+    },
+    "/guides/savannah-rv-dump-stations/": {
+      "title": "RV Dump Stations Near Savannah, GA | DumpCheck",
+      "description": "RV dump stations near Savannah, GA: 24-hour Love's at Richmond Hill, Rincon and Ellabell, plus Fort McAllister and Skidaway Island. Know before you drive."
     },
     "/guides/nashville-rv-dump-stations/": {
       "title": "RV Dump Stations Near Nashville, TN | DumpCheck",

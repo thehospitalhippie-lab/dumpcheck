@@ -41,7 +41,7 @@ These parks' own directions name an interstate. "Not stated" means the direction
 
 **Georgia State Parks doesn't say.** We looked on the reservation pages of all 26 open parks, and none of them mentions non-campers or a dump fee. Each one does say that every vehicle needs a ParkPass. Call the park office, ask if you can use the dump without a campsite, and ask what it costs. Each card has the number.
 
-Don't want to call? The truck stops in our [I-75]({{ url('/guides/i-75-georgia-rv-dump-stations/') }}) and [I-20]({{ url('/guides/i-20-georgia-rv-dump-stations/') }}) guides list RV dumps, and you don't need a campsite there.
+Don't want to call? The truck stops in our [I-75]({{ url('/guides/i-75-georgia-rv-dump-stations/') }}) and [I-20]({{ url('/guides/i-20-georgia-rv-dump-stations/') }}) guides list RV dumps, and you don't need a campsite there. Near Fort McAllister and Skidaway Island, our [Savannah guide]({{ url('/guides/savannah-rv-dump-stations/') }}) names three 24-hour Love's with a dump.
 
 ## North Georgia: open year-round
 
@@ -130,7 +130,7 @@ On Dec 25, 2026, we read each park's page on Georgia State Parks' reservation si
 - Georgia State Parks: F.D. Roosevelt State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026): <https://gastateparks.org/FDRoosevelt>
 - Georgia State Parks reservations: Florence Marina State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 3, 2026): <https://gastateparks.reserveamerica.com/camping/florence-marina-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530154>
 - Georgia State Parks: Florence Marina State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026): <https://gastateparks.org/FlorenceMarina>
-- Georgia State Parks reservations: Fort McAllister State Park (dump station; open year-round; ParkPass; 10 miles from I-95; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/fort-mcallister-state-historic-site/r/campgroundDetails.do?contractCode=GA&parkId=530156>
+- Georgia State Parks reservations: Fort McAllister State Park (dump station; open year-round; ParkPass; 10 miles from I-95; phone; read Dec 25, 2026, and again Dec 27): <https://gastateparks.reserveamerica.com/camping/fort-mcallister-state-historic-site/r/campgroundDetails.do?contractCode=GA&parkId=530156>
 - Georgia State Parks: Fort McAllister State Park (no campground closure posted; address; phone; a copy saved Dec 24, 2026): <https://gastateparks.org/FortMcAllister>
 - Georgia State Parks reservations: Fort Mountain State Park (dump station; open year-round; ParkPass; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/fort-mountain-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530158>
 - Georgia State Parks: Fort Mountain State Park (no campground closure posted; address; phone; read Dec 25, 2026): <https://gastateparks.org/FortMountain>
@@ -170,8 +170,8 @@ On Dec 25, 2026, we read each park's page on Georgia State Parks' reservation si
 - Georgia State Parks: Richard B. Russell State Park (no campground closure posted; address; phone; read Dec 25, 2026): <https://gastateparks.org/RichardBRussell>
 - Georgia State Parks reservations: Seminole State Park (dump station; open year-round; ParkPass; phone; a copy saved Oct 8, 2026): <https://gastateparks.reserveamerica.com/camping/seminole-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530190>
 - Georgia State Parks: Seminole State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026): <https://gastateparks.org/Seminole>
-- Georgia State Parks reservations: Skidaway Island State Park (dump station; open year-round; ParkPass; phone; a copy saved Dec 7, 2026): <https://gastateparks.reserveamerica.com/camping/skidaway-island-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530191>
-- Georgia State Parks: Skidaway Island State Park (partial campground renovation from Feb 2, 2026; address; phone; a copy saved Dec 23, 2026): <https://gastateparks.org/SkidawayIsland>
+- Georgia State Parks reservations: Skidaway Island State Park (dump station; open year-round; ParkPass; phone; a copy saved Dec 7, 2026, then read fresh Dec 27, 2026, with the same facts): <https://gastateparks.reserveamerica.com/camping/skidaway-island-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530191>
+- Georgia State Parks: Skidaway Island State Park (partial campground renovation from Feb 2, 2026; address; phone; a copy saved Dec 23, 2026, then read fresh Dec 27, 2026, with the notice unchanged): <https://gastateparks.org/SkidawayIsland>
 - Georgia State Parks reservations: Tallulah Gorge State Park (dump station; open year-round; ParkPass; phone; a copy saved Nov 19, 2026): <https://gastateparks.reserveamerica.com/camping/tallulah-gorge-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530196>
 - Georgia State Parks: Tallulah Gorge State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026): <https://gastateparks.org/TallulahGorge>
 - Georgia State Parks reservations: Tugaloo State Park (dump station; open year-round; ParkPass; I-85 Exit 173; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/tugaloo-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530198>
