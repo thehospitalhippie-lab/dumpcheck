@@ -22,12 +22,16 @@
     "notes": "The phone above is the campground's general information line on Recreation.gov. From November through April, the campground office is staffed only part of the time, and in the off-season only some sites are open, by reservation only. NPS doesn't say whether the water stays on in freezing weather, so in a hard freeze, call first. The park's main number (865-436-1200) is a recorded information line.",
     "sources": [
       {
-        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list)",
+        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list; last updated Aug 12, 2026; a copy saved Dec 27, 2026)",
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
         "title": "Recreation.gov: Cades Cove Campground (open year-round; off-season sites by reservation only; office staffed only part of the time November through April; phone; about 9 miles from Townsend)",
         "url": "https://www.recreation.gov/camping/campgrounds/232488"
+      },
+      {
+        "title": "Recreation.gov: Cades Cove Campground point-of-interest page (open year-round; off-season sites C1-12 and C26-61 by reservation only; read Dec 28, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232488"
       },
       {
         "title": "National Park Service: Seasonal Facility Schedule, Great Smoky Mountains (Cades Cove and Smokemont open year-round; the other campgrounds close seasonally)",
@@ -42,7 +46,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "grsm-sugarlands",
@@ -67,7 +71,7 @@
     "notes": "Elkmont Campground has no dump station of its own; NPS points campers here.",
     "sources": [
       {
-        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list)",
+        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list; last updated Aug 12, 2026; a copy saved Dec 27, 2026)",
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
@@ -75,7 +79,7 @@
         "url": "https://www.nps.gov/grsm/contacts.htm"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-27"
   },
   {
     "id": "grsm-cosby",
@@ -91,7 +95,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 21, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 15 – Oct 25. As of Dec 28, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
     "season": "Seasonal. Expected 2026 season: May 15 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -100,12 +104,12 @@
     "notes": "",
     "sources": [
       {
-        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list)",
+        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list; last updated Aug 12, 2026; a copy saved Dec 27, 2026)",
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
-        "title": "Recreation.gov: Cosby Campground (dump station at the campground; no 2027 dates posted)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232479"
+        "title": "Recreation.gov: Cosby Campground (dump station at the campground; no 2027 dates posted; no closure notice; read Dec 28, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232479?tab=info"
       },
       {
         "title": "National Park Service: Smokies Guide, Spring 2026 (expected 2026 campground dates; public-domain copy hosted by pocketmaps.icoat.de)",
@@ -116,7 +120,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "grsm-look-rock",
@@ -132,7 +136,7 @@
     "phone": "865-436-1200",
     "website": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 21, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
+    "status_note": "Closed for the season. NPS expected the 2026 season to run May 8 – Oct 25. As of Dec 28, 2026, neither the park's camping page nor Recreation.gov posts 2027 dates.",
     "season": "Seasonal. Expected 2026 season: May 8 – Oct 25",
     "hours": "",
     "access": "NPS doesn't say whether you have to be camping there.",
@@ -141,11 +145,11 @@
     "notes": "Look Rock is the only campground in the park with some electric and water hookups (NPS).",
     "sources": [
       {
-        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list)",
+        "title": "National Park Service: Frontcountry Camping, Great Smoky Mountains (dump station list; last updated Aug 12, 2026; a copy saved Dec 27, 2026)",
         "url": "https://www.nps.gov/grsm/planyourvisit/frontcountry-camping.htm"
       },
       {
-        "title": "Recreation.gov: Look Rock Campground (flush toilets, drinking water and a dump station; 10 sites with electric hookups)",
+        "title": "Recreation.gov: Look Rock Campground (flush toilets, drinking water and a dump station; 10 sites with electric hookups; no 2027 dates posted; read Dec 28, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/10207636"
       },
       {
@@ -157,7 +161,7 @@
         "url": "https://www.nps.gov/grsm/planyourvisit/seasonalfacilities.htm"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "biso-bandy-creek",
@@ -350,7 +354,7 @@
     "notes": "Recreation.gov says no drive-throughs are allowed on Fridays, Saturdays and Sundays. The Corps' J. Percy Priest Visitor Center (615-889-1975) is open weekdays, 8 a.m. to 4 p.m.",
     "sources": [
       {
-        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, 87 campsites, no season dates, no drive-throughs Friday to Sunday, directions from I-24 Exit 66B; read Dec 20, 2026)",
+        "title": "Recreation.gov: Poole Knobs (dump station, drinking water, 87 campsites, no season dates, no drive-throughs Friday to Sunday, directions from I-24 Exit 66B; read Dec 20 and Dec 28, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232677"
       },
       {
@@ -370,7 +374,7 @@
         "url": "https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/"
       }
     ],
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "usace-lock-a",
@@ -750,11 +754,11 @@
         "url": "https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861"
       },
       {
-        "title": "Love's: Store #861 (same store page at its short address)",
+        "title": "Love's: Store #861 (same store page at its short address; RV Dump Service, open 24 hours, no notice; read Dec 28, 2026)",
         "url": "https://www.loves.com/locations/861"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "loves-mosheim-787",
@@ -871,18 +875,18 @@
     "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
     "fee": "Not posted online. Ask at the register.",
     "water": "Not stated on Love's page.",
-    "notes": "We read Love's page again on Dec 21, 2026, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
+    "notes": "We read Love's page again on Dec 28, 2026, and found no closure, construction or limited-services notice. It also lists RV motorhome mechanical and tire service, and its truck care shop is open 24 hours. If you're nearly full, call the store first.",
     "sources": [
       {
         "title": "Love's: Love's Travel Stop in Baxter, TN (amenities list incl. RV Dump Service, 110 Fast Lane, Exit 280 on I-40, phone, store and truck care open 24 hours, no notice; read Dec 21, 2026)",
         "url": "https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330"
       },
       {
-        "title": "Love's: Store #330 (same store page at its short address)",
+        "title": "Love's: Store #330 (same store page at its short address; RV Dump Service, open 24 hours, no notice; read Dec 28, 2026)",
         "url": "https://www.loves.com/locations/330"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "loves-newport-796",
@@ -911,11 +915,11 @@
         "url": "https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796"
       },
       {
-        "title": "Love's: Store #796 (same store page at its short address)",
+        "title": "Love's: Store #796 (same store page at its short address; RV Dump Service, RV hookup, 4 back-in RV spaces, open 24 hours, no notice; read Dec 28, 2026)",
         "url": "https://www.loves.com/locations/796"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "loves-memphis-344",
@@ -1043,11 +1047,11 @@
         "url": "https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364"
       },
       {
-        "title": "Love's: Store #364, Charleston, TN (same store page at its short address)",
+        "title": "Love's: Store #364, Charleston, TN (same store page at its short address; RV Dump Service, open 24 hours, no notice; read Dec 28, 2026)",
         "url": "https://www.loves.com/locations/364"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "loves-dyersburg-641",
@@ -1112,6 +1116,39 @@
     "last_checked": "2026-12-26"
   },
   {
+    "id": "loves-dandridge-306",
+    "name": "Love's Travel Stop #306 (Dandridge)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Dandridge area",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-40 Exit 412 (Deep Springs Road), Dandridge",
+    "address": "1058 Deep Springs Road, Dandridge, TN 37725",
+    "highway": "I-40 Exit 412",
+    "phone": "865-397-5040",
+    "website": "https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306",
+    "status": "check",
+    "status_note": "Love's says this rebuilt store has an RV dump, but the store's own page doesn't list one. Call or ask inside before you count on it.",
+    "season": "Not stated for the dump. The store is open 24 hours.",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's pages.",
+    "notes": "Love's reopened this travel stop in December 2026 after tearing it down and building it again. Its Dec 14, 2026, news release lists an RV dump and six RV hookups. The store page lists RV hookups and RV-friendly parking, but no RV dump, and no notices. Exit 412 is about 5 miles east of Exit 407, the exit for Sevierville, Pigeon Forge and Gatlinburg.",
+    "sources": [
+      {
+        "title": "Love's: Love's Travel Stop #306, Dandridge, TN (amenities list incl. RV hookup and RV-friendly parking, no RV dump listed; 1058 Deep Springs Rd.; Exit 412 on I-40; phone; store open 24 hours; no notice; read twice Dec 28, 2026)",
+        "url": "https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306"
+      },
+      {
+        "title": "Love's news release, Dec 14, 2026: Love's completes rebuild of travel stop in Dandridge, Tennessee (store facts list an RV Dump and six RV hookups; 1058 Deep Springs Road, I-40 Exit 412; a copy saved Dec 27, 2026, read twice Dec 28)",
+        "url": "https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee"
+      }
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
     "id": "pilot-white-pine-412",
     "name": "Pilot Travel Center #412 (White Pine)",
     "state": "tennessee",
@@ -1171,7 +1208,7 @@
     "notes": "I-40 and I-75 share the road here. The TA (#0269) and the Pilot (#722) at the same exit don't list an RV dump.",
     "sources": [
       {
-        "title": "TravelCenters of America: Petro Knoxville #0312 (amenities list includes RV Dump; no notices; address; I-40 & I-75 Exit 369; phone; fuel 24/7)",
+        "title": "TravelCenters of America: Petro Knoxville #0312 (amenities list includes RV Dump; no notices; address; I-40 & I-75 Exit 369; phone; fuel 24/7; read Dec 28, 2026, at ta-petro.com/location/tn/petro-knoxville)",
         "url": "https://www.ta-petro.com/location/tn/petro-knoxville/"
       },
       {
@@ -1183,7 +1220,7 @@
         "url": "https://pilotcompany.com/locations/us/tn/knoxville/314-lovell-rd"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "tsp-rock-island",
@@ -1946,7 +1983,7 @@
     "notes": "The county lists 40 short-term RV and tent sites and 30 long-term sites. Reservations for short-term sites open Jan 1, and stays are limited to 14 days in a row. The phone above is the park office (call or text); the county lists office hours of 7 a.m. to 3:30 p.m., Monday through Friday.",
     "sources": [
       {
-        "title": "Anderson County Park System: Anderson County Park (two dump stations; short-term camping season March 1 – December 1; 40 short-term and 30 long-term sites; hookups; rates; address; phone)",
+        "title": "Anderson County Park System: Anderson County Park (two dump stations; short-term camping season March 1 – December 1; 40 short-term and 30 long-term sites; hookups; rates; address; phone; read Dec 28, 2026)",
         "url": "https://www.andersoncountypark.com/acpark/"
       },
       {
@@ -1958,7 +1995,7 @@
         "url": "https://andersoncountytn.gov/?p=235"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "tva-yarberry",
@@ -2856,25 +2893,25 @@
     "highway": "",
     "phone": "770-533-7227",
     "website": "https://www.hallcounty.org/1182/Camping-in-Hall-County",
-    "status": "seasonal-closed",
-    "status_note": "Hall County says the campground is closed for Christmas week, December 19 to 27, 2026. After that it runs year-round.",
-    "season": "Year-round, except Christmas week (closed December 19 to 27, 2026)",
+    "status": "check",
+    "status_note": "Hall County says the campground is open year-round, and its Christmas-week closure ended December 27. Day use isn't allowed and the county sells no day passes, so plan on campers only, and call first.",
+    "season": "Year-round (Hall County). It closed for Christmas week, December 19 to 27, 2026.",
     "hours": "Gate open 7 a.m. to 10:30 p.m.",
     "access": "Plan on campers only: Recreation.gov says day use is prohibited, and Hall County sells no day passes for the campground.",
     "fee": "No dump fee listed.",
     "water": "Not stated for the dump station.",
-    "notes": "There are two dump stations, one inside the campground and one outside it, and Recreation.gov says they rotate by year, so ask which one is in use. Electrical work has sites 54 to 97 closed until January 6, 2027. The gate and office also close on Thanksgiving and New Year's Day.",
+    "notes": "There are two dump stations, one inside the campground and one outside it, and Recreation.gov says they rotate by year, so ask which one is in use. Jackson EMC's electrical work has sites 54 to 97 closed until January 6, 2027. The gate and office also close on Thanksgiving and New Year's Day.",
     "sources": [
       {
-        "title": "Hall County, Georgia: Camping Reservations FAQ (2026 closure dates, year-round season, no day passes, address, phone; read Dec 21, 2026)",
+        "title": "Hall County, Georgia: Camping Reservations FAQ (open year-round; 2026 Christmas closure December 19 to 27; electrical work closing sites 54 to 97 until January 6, 2027; office and gate closed Thanksgiving and New Year's Day; no day passes; read Dec 21, 2026, and twice Dec 28)",
         "url": "https://www.hallcounty.org/m/faq?cat=80"
       },
       {
-        "title": "Recreation.gov: Bolding Mill (two dump stations that rotate by year; gate hours; day use prohibited; Hall County runs daily operations; copy saved Dec 21, 2026)",
-        "url": "https://www.recreation.gov/camping/campgrounds/232531"
+        "title": "Recreation.gov: Bolding Mill (two dump stations that rotate by year; gate hours; day use prohibited; Hall County runs daily operations; no closure notice; read Dec 28, 2026)",
+        "url": "https://recreation.gov/camping/campgrounds/232531"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "usace-old-federal",
@@ -2889,9 +2926,9 @@
     "highway": "I-985 Exit 8",
     "phone": "770-533-7225",
     "website": "https://www.hallcounty.org/1182/Camping-in-Hall-County",
-    "status": "seasonal-closed",
-    "status_note": "Hall County says the campground is closed for Christmas week, December 19 to 27, 2026. After that it runs year-round.",
-    "season": "Year-round, except Christmas week (closed December 19 to 27, 2026)",
+    "status": "check",
+    "status_note": "Hall County says the campground is open year-round, and its Christmas-week closure ended December 27. Day use isn't allowed and the county sells no day passes, so plan on campers only, and call first.",
+    "season": "Year-round (Hall County). It closed for Christmas week, December 19 to 27, 2026.",
     "hours": "Gate open 7 a.m. to 10:30 p.m.",
     "access": "Plan on campers only: Recreation.gov says day use is prohibited and campers must stay overnight, and Hall County sells no day passes for the campground.",
     "fee": "No dump fee listed.",
@@ -2899,15 +2936,15 @@
     "notes": "The gate and office also close on Thanksgiving and New Year's Day. From I-985 Exit 8, turn left on Highway 347 (Friendship Road), right on McEver Road, then left on Jim Crow Road and follow the signs.",
     "sources": [
       {
-        "title": "Hall County, Georgia: Camping Reservations FAQ (2026 closure dates, year-round season, no day passes, address, phone; read Dec 21, 2026)",
+        "title": "Hall County, Georgia: Camping Reservations FAQ (a year-round location; 2026 Christmas closure December 19 to 27; office and gate closed Thanksgiving and New Year's Day; no day passes; read Dec 21, 2026, and twice Dec 28)",
         "url": "https://www.hallcounty.org/m/faq?cat=80"
       },
       {
-        "title": "Recreation.gov: Old Federal (dump station listed; gate hours; day use prohibited; Hall County runs daily operations; copy saved Dec 21, 2026)",
+        "title": "Recreation.gov: Old Federal (dump station listed; gate hours; day use prohibited; Hall County runs daily operations; no closure notice; read Dec 28, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232657"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-28"
   },
   {
     "id": "pilot-dalton-ga-421",

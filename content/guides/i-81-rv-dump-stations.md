@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-81
 lede: We found two truck stops on I-81 in Tennessee that list an RV dump, a 24-hour Love's at Exit 30 and a Pilot at Exit 4, where store work means you should call first. From Exit 30 to the Virginia line, about 45 miles, we haven't found one.
 summary: A 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and no truck-stop dump we could find from Greeneville to Virginia.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 2
 ---
 
@@ -54,9 +54,9 @@ At Exit 57, I-26 heads east through Johnson City and Erwin to North Carolina, an
 I-81 begins at I-40 near Dandridge, between Knoxville and Newport.
 
 - **Toward Asheville:** Love's #796 at I-40 Exit 432 in Newport lists RV Dump Service and is open 24 hours.
-- **Toward Knoxville:** ONE9 #226 at I-40 Exit 417 (Dandridge) doesn't list a dump. The next one we've verified is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which lists an RV dump and sells fuel 24/7. Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the rest around town.
+- **Toward Knoxville:** ONE9 #226 at I-40 Exit 417 (Dandridge) doesn't list a dump. At Exit 412, also in Dandridge, Love's #306 reopened in December 2026 after a rebuild; Love's news release says it has an RV dump, but its store page doesn't list one, so call (865-397-5040) first. The next one we've verified is the Petro at Knoxville's Watt Road exit (I-40/I-75 Exit 369), which lists an RV dump and sells fuel 24/7. Our [Knoxville guide]({{ url('/guides/knoxville-rv-dump-stations/') }}) has the rest around town.
 
-{{ station('loves-newport-796') }}
+{{ stations('loves-newport-796', 'loves-dandridge-306') }}
 
 Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit across the state, and our [I-75 guide]({{ url('/guides/i-75-rv-dump-stations/') }}) covers the road from Knoxville to Kentucky and Georgia.
 
@@ -80,11 +80,15 @@ On Dec 25, 2026, we added the two South Holston Lake campgrounds from Recreation
 
 On Dec 26, 2026, we re-read Love's #787's page and Pilot's pages for #412 and #4596. Love's #787 still lists RV Dump Service, with no notice; #412's store work notice is unchanged; and #4596's Nearby Locations list still gives #412's RV Dump Station.
 
+On Dec 28, 2026, we re-read Love's #796's page and the Petro's Watt Road page, with no changes, and added Love's #306 at I-40 Exit 412. Love's Dec 14 news release about that store's rebuild lists an RV dump, but its store page, read twice, doesn't, so its card says call first.
+
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; no notice; read twice Dec 7, 2026, and Dec 26 at the second address): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
-- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
+- Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7 and Dec 28, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
+- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
+- Love's news release, *Love's completes rebuild of travel stop in Dandridge, Tennessee* (Dec 14, 2026; store facts list an RV Dump and six RV hookups; a copy saved Dec 27, 2026): <https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #412, White Pine, I-81 Exit 4 (open 24 hours; store and fuel work notice; lists #4596, ONE9 #226 at I-40 Exit 417 and #219, none with an RV dump station; read Dec 7 and Dec 26, 2026): <https://pilotcompany.com/locations/us/tn/white-pine/3624-roy-messer-hwy>
@@ -97,7 +101,7 @@ On Dec 26, 2026, we re-read Love's #787's page and Pilot's pages for #412 and #4
 - Tennessee State Parks, *Panther Creek State Park* (address, phone, construction notice; read Nov 8, 2026): <https://tnstateparks.com/parks/panther-creek>
 - Tennessee State Parks, *Warriors' Path State Park* (dump station in the amenities list; address and phone; read Nov 8, 2026): <https://tnstateparks.com/parks/warriors-path>
 - Tennessee State Parks reservations, *Camping at Warriors' Path* (main gate hours; read Nov 8, 2026): <https://reserve.tnstateparks.com/warriors-path/camping>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40/I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, Dec 21 and Dec 28, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Tennessee Department of Transportation, *Repair Work Prompts I-81 NB to I-26 EB Ramp Closure in Sullivan County* (April 17, 2026; I-81 Exit 57A to I-26 East): <https://www.tn.gov/tdot/news/2026/4/17/repair-work-prompts-i-81-nb-to-i-26-eb-ramp-closure-in-sullivan-county.html>
 - Pilot Company, Flying J #754 (Wytheville, Virginia, I-81 Exit 77; open 24 hours; phone) and Flying J #750's page in Max Meadows (its Nearby Locations list gives #754's services, including RV Dump Station), both read Dec 25, 2026: <https://pilotcompany.com/locations/us/va/wytheville/3249-chapman-rd> and <https://pilotcompany.com/locations/us/va/max-meadows/139-factory-outlet-dr>
 - TravelCenters of America, *Petro Glade Spring #0372* (Virginia, I-81 Exit 29; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/va/petro-glade-spring/>

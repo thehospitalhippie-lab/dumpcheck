@@ -7,7 +7,7 @@ nav: Chattanooga
 eyebrow: Chattanooga area
 lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 5
 ---
 
@@ -92,7 +92,7 @@ On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124
 
 On Dec 24 we re-read Love's Jasper page, Hamilton County's Chester Frost Park pages and the City of East Ridge's two Camp Jordan pages, with no changes, and the Tennessee State Parks website still didn't load.
 
-On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee State Parks website still didn't load.
+On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee State Parks website still didn't load. On Dec 28 we re-read Love's Charleston and Loudon pages: both still list RV Dump Service, with the store open 24 hours and no notice.
 
 ## Sources
 
@@ -101,9 +101,9 @@ On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee S
 - Love's, store #764 (Hillsboro, I-24 Exit 117; RV Dump Service; open 24 hours; read twice Dec 6, 2026, and again Dec 26): <https://www.loves.com/locations/tn/hillsboro/loves-travel-stop-hillsboro-764>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Chattanooga; read Dec 6, 2026; a copy saved Dec 15 shows the same 19): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 locations in 22 cities, none in Chattanooga; copy saved Nov 3, 2026): <https://pilotcompany.com/locations/directory/us/tn>
-- Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4 and twice Dec 18, 2026, and at its long address Dec 21): <https://www.loves.com/locations/364> and <https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364>
+- Love's, store #364 (Charleston, I-75 Exit 33; RV Dump Service; open 24 hours; read Dec 4, twice Dec 18 and Dec 28, 2026, and at its long address Dec 21): <https://www.loves.com/locations/364> and <https://www.loves.com/locations/tn/charleston/loves-travel-stop-charleston-364>
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
-- Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3, 2026, and at its long address Dec 21): <https://www.loves.com/locations/861> and <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
+- Love's, store #861 (Loudon, I-75 Exit 72; read Dec 3 and Dec 28, 2026, and at its long address Dec 21): <https://www.loves.com/locations/861> and <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #52, La Vergne, I-24 Exit 64 (lists #404, #411 and #720; read Dec 4, 2026): <https://pilotcompany.com/locations/us/tn/la-vergne/535-waldron-rd>
     - Pilot #404, Murfreesboro, I-24 Exit 81 (lists #52, #411 and #4597; read Dec 4, 2026): <https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st>

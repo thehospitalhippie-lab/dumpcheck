@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Murfreesboro · Smyrna · La Vergne
 lede: None of the truck stops we checked in Murfreesboro, Smyrna or La Vergne lists an RV dump. The nearest 24-hour truck-stop dumps are two Love's stops, one 14 miles up I-840 in Mt. Juliet and one 36 miles down I-24 in Hillsboro.
 summary: No truck-stop dump in town, 24-hour Love's dumps up I-840 (Mt. Juliet) and down I-24 (Hillsboro), and Poole Knobs on Percy Priest Lake (call first).
-updated: 2026-12-26
+updated: 2026-12-28
 order: 5
 ---
 
@@ -70,6 +70,8 @@ The exit numbers come from TDOT's Region 3 South ramp diagrams (September 2023),
 
 On Dec 26, 2026, we re-read Love's pages for Mt. Juliet (at loves.com/locations/793; its limited-services notice still names only Hardee's hours) and Hillsboro, and Recreation.gov's Seven Points and Anderson Road pages, with no changes. Poole Knobs' pages came back only as saved copies, the newest from Dec 20, and Old Stone Fort's camping page on the Tennessee State Parks website returned an error again.
 
+On Dec 28, 2026, Recreation.gov's Poole Knobs page loaded fresh. It still lists a dump station and drinking water, posts no season dates, and allows no drive-throughs Friday to Sunday.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -83,7 +85,7 @@ On Dec 26, 2026, we re-read Love's pages for Mt. Juliet (at loves.com/locations/
     - Pilot #411, Lebanon, I-40 Exit 238 (lists #4597, #52 and #404, none with an RV dump station; #404's list includes propane and a public laundry; read Dec 20, 2026): <https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations, none named for Murfreesboro, Smyrna, La Vergne or Christiana; read Dec 20, 2026): <https://www.ta-petro.com/location/tn/>
 - TravelCenters of America, *TA Antioch #0117* (I-24 Exit 62; fuel 24/7; no RV dump listed; read Dec 20, 2026): <https://www.ta-petro.com/location/tn/ta-antioch/>
-- Recreation.gov, *Poole Knobs* (dump station, drinking water, flush toilets and hot showers; 87 campsites; no season dates; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; directions from Nashville by I-24 Exit 66B; phone; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs* (dump station, drinking water, flush toilets and hot showers; 87 campsites; no season dates; no drive-throughs Friday to Sunday; $5 per vehicle for guests of campers; directions from Nashville by I-24 Exit 66B; phone; read Dec 20 and Dec 28, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Poole Knobs*, availability page (same details; read Dec 16 and Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
 - Recreation.gov, *Seven Points (TN)* (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232702>
 - Recreation.gov, *Seven Points (TN)*, info tab (same details; read Dec 26, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>

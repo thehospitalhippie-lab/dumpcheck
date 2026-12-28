@@ -7,7 +7,7 @@ nav: Nashville
 eyebrow: Nashville area
 lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
 summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 4
 ---
 
@@ -37,7 +37,7 @@ Tennessee State Parks says the campground at Cedars of Lebanon has a dump statio
 
 These three U.S. Army Corps of Engineers campgrounds east and southeast of downtown each have a dump station, according to Recreation.gov. A 2015 Corps news release said Nashville District campgrounds open in stages starting in March and close as late as November.
 
-Recreation.gov doesn't post season dates for them (checked Dec 20, 2026, and again for Seven Points and Anderson Road on Dec 26), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
+Recreation.gov doesn't post season dates for them (checked Dec 20, 2026, again for Seven Points and Anderson Road on Dec 26, and for Poole Knobs on Dec 28), and the Corps' lake page still showed only the 2024 seasons when we last read it, on Nov 10. Those ended Sept 30 at Anderson Road and Poole Knobs and Oct 31 at Seven Points. Off-season, call the campground or the lake's visitor center before you drive out.
 
 {{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
 
@@ -67,7 +67,7 @@ More state parks near Nashville and private RV parks are next on our list (the f
 - Recreation.gov, *Seven Points (TN)*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 16 and Dec 26, 2026): <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Recreation.gov, *Anderson Road Campground* (dump station; no season dates; read Dec 9, Dec 16 and Dec 26, 2026): <https://recreation.gov/camping/campgrounds/232515>
 - Recreation.gov, *Anderson Road Campground*, info tab (dump station; no season dates; no drive-throughs Friday to Sunday; read Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232515?tab=info>
-- Recreation.gov, *Poole Knobs* (dump station; no season dates; read Dec 9 and Dec 20, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs* (dump station; no season dates; read Dec 9, Dec 20 and Dec 28, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Poole Knobs*, availability page (dump station; no season dates; read Dec 16 and Dec 20, 2026): <https://www.recreation.gov/camping/campgrounds/232677/availability>
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>

@@ -7,7 +7,7 @@ nav: Memphis
 eyebrow: Memphis and West Tennessee
 lede: Four 24-hour Love's stops and seven state park campgrounds, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240. We found none on I-55 or I-269.
 summary: Love's in Memphis, Jackson, Holladay and Dyersburg around the clock, plus T.O. Fuller, Meeman-Shelby and five more state parks.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 5
 ---
 
@@ -124,7 +124,7 @@ We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on D
 
 For I-55, I-269 and I-155, we used the chains' own lists on Dec 16. Love's list of its locations (a copy saved Dec 15) still names 19 Tennessee travel stops, with #344 the only one in Memphis and #641 the only one in Dyersburg. Pilot's directory of its Tennessee locations (a copy saved Nov 3) lists 25 Pilot, Flying J and ONE9 stores in 22 cities; the only West Tennessee ones are on I-40, at Mason, Jackson and Holladay. Searches of Pilot's site found no Tennessee store in Arlington, Bartlett, Collierville, Lakeland, Millington, Covington, Ripley, Dyersburg or Newbern, and Pilot's West Memphis, Ark., page (a copy saved Dec 8) still names Mason as its only nearby Tennessee store. TA and Petro's list of 11 Tennessee locations (read Dec 14) has none in Memphis or Dyersburg. TDOT's table of Welcome Centers and rest areas (updated May 28, 2026; read Dec 16) lists one Welcome Center on I-55 and one on I-155, none on I-240 or I-269, and says none has a dump station. TDOT's West Tennessee construction report for Oct 21–28, 2026 (a copy saved Oct 29) puts I-269 work in Fayette County and calls Exit 13 on I-155 the SR-78 exit, and its September 2025 Shelby County paving plan lists I-269 among the county's interstates.
 
-The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27 (most recently Dec 26), so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
+The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27 (most recently Dec 28), so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
 
 On Dec 25, 2026, we read Pilot's pages for West Memphis, Arkansas, and Olive Branch, Mississippi, the Petro page for West Memphis, and the operator's page for TVA's Pickwick Dam Campground.
 

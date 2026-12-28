@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 5
 ---
 
@@ -81,7 +81,7 @@ Recreation.gov doesn't say whether the day-use fee covers a stop to dump, so cal
 
 ## State parks: Rock Island and Standing Stone
 
-**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 26, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
+**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 28, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
 
 {{ station('tsp-rock-island') }}
 
@@ -131,10 +131,12 @@ On Dec 24, 2026, we re-read Willow Grove's page, which still lists the dump stat
 
 On Dec 26, 2026, we re-read Love's Mt. Juliet page; its limited-services notice still names only Hardee's hours. The Tennessee State Parks website still returned errors, and Bandy Creek's page came back only as the same saved copy from Dec 19.
 
+On Dec 28, 2026, we re-read Love's Baxter page and the Petro's Watt Road page. Both still list an RV dump, with no notices. Rock Island's camping page and its 2026 brochure on the Tennessee State Parks website returned errors again, and Bandy Creek's page came back as the same saved copy from Dec 19.
+
 ## Sources
 
 <div class="sources" markdown="1">
-- Love's, store #330 (Baxter, I-40 Exit 280; 110 Fast Lane; RV Dump Service; store and truck care open 24 hours; no notices; read twice Dec 12, 2026, the first address again Dec 18 and the second again Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
+- Love's, store #330 (Baxter, I-40 Exit 280; 110 Fast Lane; RV Dump Service; store and truck care open 24 hours; no notices; read twice Dec 12, 2026, the first address again Dec 18 and Dec 28 and the second again Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, *All Locations* (19 Tennessee travel stops; copy saved Dec 11, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:
     - ONE9 #265, Cookeville, I-40 Exit 287 (lists #4597, #114 and #411, none with an RV dump; read twice Dec 12, 2026): <https://pilotcompany.com/locations/us/tn/cookeville/1111-s-jefferson-ave>
@@ -142,7 +144,7 @@ On Dec 26, 2026, we re-read Love's Mt. Juliet page; its limited-services notice 
 - TravelCenters of America, *TA Express Cookeville #0287* (I-40 Exit 288; no RV dump listed; fuel 24/7; read twice Dec 12, 2026): <https://www.ta-petro.com/location/tn/ta-express-cookeville/>
 - TravelCenters of America, *TA Truck Service Cookeville #0516* (I-40 Exit 288; no RV dump listed; read Dec 12, 2026): <https://www.ta-petro.com/location/tn/ta-truck-service-cookeville/>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 12, 2026): <https://www.ta-petro.com/location/tn/>
-- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; read Dec 11 and Dec 21, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
+- TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; read Dec 11, Dec 21 and Dec 28, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; read twice Dec 9, 2026, and again Dec 26): <https://www.loves.com/locations/793>
 - Tennessee Department of Transportation, Region 3 South ramp diagrams (September 2023; I-840's east end at I-40 Exit 235; read Dec 9, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>

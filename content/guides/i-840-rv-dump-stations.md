@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-840
 lede: One truck stop on I-840 lists an RV dump, Love's #793 at Exit 67 near Mt. Juliet, 9 miles from the loop's east end at I-40. From the west end near Dickson to Exit 67, about 67 miles, we found none.
 summary: One 24-hour Love's with a dump at Exit 67, none on the rest of the loop, and the nearest dumps off each end.
-updated: 2026-12-26
+updated: 2026-12-28
 order: 2
 ---
 
@@ -72,6 +72,8 @@ TA and Petro's list of 11 Tennessee locations, read Dec 9, has none on I-840. Th
 
 On Dec 26, 2026, we re-read Love's #793's page (its limited-services notice still names only Hardee's hours) and #764's, and Recreation.gov's Seven Points and Anderson Road pages, with no changes. Poole Knobs' pages came back only as saved copies, the newest from Dec 20, and the Tennessee State Parks website still returned an error.
 
+On Dec 28, 2026, we re-read Love's #330's page and Recreation.gov's Poole Knobs page, which loaded fresh: it still lists a dump station and drinking water, with no season dates and no drive-throughs Friday to Sunday.
+
 We checked the chains that post their amenities online. A truck stop that doesn't, or a private campground near the interstate, may have a dump we haven't confirmed.
 
 ## Sources
@@ -85,7 +87,7 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #429 (Nashville, I-65 Exit 87; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, store #629 (White House, I-65 Exit 108; RV Dump Service; read twice Dec 8, 2026): <https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629>
-- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; read Dec 1 and Dec 18, 2026, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
+- Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; read Dec 1, Dec 18 and Dec 28, 2026, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, *All Locations* (19 Tennessee travel stops; copy saved Dec 8, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages (copies saved Dec 8, 2026). Each page's Nearby Locations section lists the full services of three other stores:
     - Pilot #411, Lebanon, I-40 Exit 238 (lists #4597, #52 and #404, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd>
@@ -94,7 +96,7 @@ We checked the chains that post their amenities online. A truck stop that doesn'
     - Flying J #720, Fairview, I-40 Exit 182 (lists #409, #52 and #53, none with an RV dump station): <https://pilotcompany.com/locations/us/tn/fairview/1420-tn-96-n>
 - TravelCenters of America, Tennessee locations (11 TA and Petro locations; read Dec 9, 2026): <https://www.ta-petro.com/location/tn/>
 - TravelCenters of America, *TA Franklin #0544* (I-65 Exit 61; no RV dump listed; read twice Dec 8, 2026): <https://ta-petro.com/location/tn/ta-franklin>
-- Recreation.gov, *Poole Knobs* (dump station; drinking water; I-24 Exit 66B; no drive-throughs Friday to Sunday; no season dates; read Dec 9, 2026): <https://recreation.gov/camping/campgrounds/232677>
+- Recreation.gov, *Poole Knobs* (dump station; drinking water; I-24 Exit 66B; no drive-throughs Friday to Sunday; no season dates; read Dec 9 and Dec 28, 2026): <https://recreation.gov/camping/campgrounds/232677>
 - Recreation.gov, *Seven Points (TN)* (dump station; drinking water; I-40 Exit 221B; no season dates; read Dec 9, 2026, and at its info tab Dec 26): <https://recreation.gov/camping/campgrounds/232702> and <https://www.recreation.gov/camping/campgrounds/232702?tab=info>
 - Recreation.gov, *Anderson Road Campground* (dump station; drinking water; I-40 Exit 219; no drive-throughs Friday to Sunday; no season dates; read Dec 9 and Dec 26, 2026): <https://recreation.gov/camping/campgrounds/232515>
 - Tennessee Department of Transportation, Region 3 South ramp diagrams (September 2023; I-840 exits 7 to 76: I-65 at Exit 31, matched to I-65 Exit 59; I-24 at Exit 53; I-40 at Exit 76, matched to I-40 Exit 235; "SR-840 East" at I-40 Exit 176; read Dec 9, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>
