@@ -2865,20 +2865,24 @@
     "phone": "888-893-0678",
     "website": "https://www.recreation.gov/camping/campgrounds/232735",
     "status": "open",
-    "status_note": "Recreation.gov says the area is open year-round, and it was taking campers on the day we checked.",
+    "status_note": "Recreation.gov says the area is open year-round, and the Corps' lake status page, updated Dec 25, 2026, shows it open.",
     "season": "Open year-round",
     "hours": "Gate open 7 a.m. to 10 p.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
     "fee": "No dump fee listed.",
     "water": "Not stated for the dump station. The campsites have water hookups.",
-    "notes": "Only part of the campground was open for camping when we checked, and Recreation.gov doesn't say whether that affects the dump, so call the Hartwell Lake office (the phone above) if you aren't camping there. From I-85 north, take Exit 177 to Highway 77 toward Hartwell, then Highway 29 north about 4 miles to Watsadler Road.",
+    "notes": "On Dec 21, 2026, Recreation.gov's site calendar showed only part of the campground open for camping. It doesn't say whether that affects the dump, so call the Hartwell Lake office (the phone above) if you aren't camping there. From I-85 north, take Exit 177 to Highway 77 toward Hartwell, then Highway 29 north about 4 miles to Watsadler Road.",
     "sources": [
       {
-        "title": "Recreation.gov: Watsadler (one dump station, open year-round, gate hours, address, lake office phone, directions, December 2026 site calendar; read Dec 21, 2026)",
+        "title": "Recreation.gov: Watsadler (one dump station, open year-round, gate hours, address, lake office phone, directions, December 2026 site calendar; read Dec 21, 2026; dump, year-round season, gate hours, address and phone again Dec 29, with no closure notice)",
         "url": "https://www.recreation.gov/camping/campgrounds/232735"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Hartwell Lake: Watsadler open; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
       }
     ],
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-29"
   },
   {
     "id": "usace-bolding-mill",
@@ -2945,6 +2949,146 @@
       }
     ],
     "last_checked": "2026-12-28"
+  },
+  {
+    "id": "usace-winfield",
+    "name": "Winfield Campground dump station (Thurmond Lake)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Thurmond Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Winfield Campground, on the Little River arm of J. Strom Thurmond Lake, near Appling",
+    "address": "7701 Winfield Road, Appling, GA 30802",
+    "highway": "I-20 Exit 175",
+    "phone": "706-541-0147",
+    "website": "https://www.recreation.gov/camping/campgrounds/232749",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 25, 2026, lists Winfield's campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 25, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campsites have water hookups.",
+    "notes": "Recreation.gov lists a new dump station in the campground. From I-20 Exit 175, take Highway 150 north 7 miles, turn left on Mistletoe Road for 2 miles, then turn left on Winfield Road and follow it to the end. While Winfield is closed, Mistletoe State Park, also reached from Exit 175, has a dump station and is open year-round.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Winfield area and campground under seasonal closure; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
+      },
+      {
+        "title": "Recreation.gov: Winfield (a new dump station in the campground; gate hours; address; directions from I-20 Exit 175; campground phone; no closure notice; read Dec 29, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232749"
+      },
+      {
+        "title": "Recreation.gov: Winfield overview (dump station; read Dec 29, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232749"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "usace-ridge-road",
+    "name": "Ridge Road Campground dump station (Thurmond Lake)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Thurmond Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Ridge Road Campground, J. Strom Thurmond Lake, near Appling",
+    "address": "5886 Ridge Road, Appling, GA 30802",
+    "highway": "I-20 Exit 183",
+    "phone": "706-541-0282",
+    "website": "https://www.recreation.gov/camping/campgrounds/232687",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 25, 2026, lists Ridge Road's campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 25, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campsites have water hookups.",
+    "notes": "Recreation.gov lists two dump stations in the campground. From I-20 Exit 183 (Appling), take Highway 221 north about 6 miles, turn left at the four-way stop onto Highway 47 and go about 5 miles. The campground road is on the right.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Ridge Road area and campground under seasonal closure; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
+      },
+      {
+        "title": "Recreation.gov: Ridge Road (two dump stations in the campground; gate hours; address; directions from I-20 Exit 183; campground phone; no closure notice; read Dec 29, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232687"
+      },
+      {
+        "title": "Recreation.gov: Ridge Road overview (two dump stations; read Dec 29, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232687"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "usace-petersburg",
+    "name": "Petersburg Campground dump station (Thurmond Lake)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Thurmond Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Petersburg Campground, J. Strom Thurmond Lake, near Appling",
+    "address": "3998 Petersburg Road, Appling, GA 30802",
+    "highway": "I-20 Exit 183",
+    "phone": "706-541-9464",
+    "website": "https://www.recreation.gov/camping/campgrounds/232668",
+    "status": "closed",
+    "status_note": "The Corps' lake status page, updated Dec 25, 2026, shows Petersburg's campground closed, with no reopening date. This fall, Recreation.gov said the campground would close for a while for paving repairs.",
+    "season": "Not posted. The Corps showed the campground closed on Dec 25, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m. when the campground is open",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station.",
+    "notes": "Recreation.gov lists two dump stations in the campground. From I-20 Exit 183 (Appling), take Highway 221 north about 6 miles, go straight through the four-way stop for 2 more miles, then turn left at the campground road. Until it reopens, use a dump we list as open off I-20, like TA Express Thomson (Exit 175) or Love's in Thomson (Exit 172).",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Petersburg area, campground and boat ramp closed; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
+      },
+      {
+        "title": "Recreation.gov: Petersburg overview (two dump stations in the campground; read Dec 29, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232668"
+      },
+      {
+        "title": "Recreation.gov: Petersburg (two dump stations; gate hours; address; directions from I-20 Exit 183; campground phone; notice that it would close temporarily this fall for paving repairs, dates to come; a copy saved Dec 4, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232668"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "usace-paynes-creek",
+    "name": "Paynes Creek Campground dump station (Hartwell Lake)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Hartwell Lake",
+    "operator": "Hart County, on U.S. Army Corps of Engineers land",
+    "kind": "corps",
+    "where": "Paynes Creek Campground, Hartwell Lake, near Hartwell",
+    "address": "518 Ramp Road, Hartwell, GA 30643",
+    "highway": "",
+    "phone": "706-377-3456",
+    "website": "https://hartcountyga.gov/PaynesCreek.html",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. Hart County says the park is open March 1 to October 31.",
+    "season": "March 1 – October 31 (Hart County)",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season. The county's rules also say the gate closes at dark.",
+    "access": "Hart County doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The 44 campsites have water and electric hookups.",
+    "notes": "Hart County's rules tell campers to empty gray water and other wastewater at the campground dump station, but its list of amenities doesn't name the dump, so ask about it when the park reopens March 1. Hart County leases the park from the Corps of Engineers.",
+    "sources": [
+      {
+        "title": "Hart County, Georgia: Paynes Creek Campground (open March 1 to October 31; wastewater goes to the campground dump station; gate hours; address; phone; the county leases the Corps-owned park; read twice Dec 29, 2026)",
+        "url": "https://hartcountyga.gov/PaynesCreek.html"
+      }
+    ],
+    "last_checked": "2026-12-29"
   },
   {
     "id": "pilot-dalton-ga-421",
