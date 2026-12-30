@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Pigeon Forge · Gatlinburg · Sevierville
 lede: None of the truck-stop chains we check lists a store in Pigeon Forge, Gatlinburg or Sevierville, and the RV park and RV dealer we checked there don't list a dump. The closest dumps are the Park Service's, inside the national park, and the 24-hour truck stops out on I-40.
 summary: No chain truck stop listed in town, the Park Service's dumps at Sugarlands and Cades Cove, and the 24-hour Love's in Newport off I-40.
-updated: 2026-12-28
+updated: 2026-12-30
 order: 5
 ---
 
@@ -69,6 +69,8 @@ On Dec 26, 2026, we re-read Pilot's two White Pine pages. The store work notice 
 
 On Dec 28, 2026, we added Love's #306 at Exit 412 in Dandridge. Love's Dec 14 news release about the store's rebuild lists an RV dump, but the store's own page, read twice, doesn't, so its card says call first. We also re-read Recreation.gov's Cosby and Look Rock pages (still no 2027 dates), Recreation.gov's Cades Cove point-of-interest page (open year-round), Love's pages for Newport and Loudon and the Petro's Watt Road page, with no changes. The Park Service's Frontcountry Camping page came back as a copy saved Dec 27, with the same dump list, and Love's list of its locations as a copy saved late on Dec 27, still with 19 Tennessee travel stops and none in Sevierville, Kodak, Pigeon Forge or Gatlinburg.
 
+On Dec 30, 2026, we re-read Love's #306 page in Dandridge. It still lists RV hookups and RV-friendly parking but no RV dump, so its card still says call first.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -81,7 +83,7 @@ On Dec 28, 2026, we added Love's #306 at Exit 412 in Dandridge. Love's Dec 14 ne
 - Recreation.gov, *Look Rock Campground* (dump station; no 2027 dates; read Dec 13, Dec 18, Dec 21 and Dec 28, 2026): <https://www.recreation.gov/camping/campgrounds/10207636>
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; store open 24 hours; RV hookups and RV parking; no notice; read Dec 17 and Dec 21, 2026, and at its short address Dec 28): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796> and <https://www.loves.com/locations/796>
 - Love's, store #861 (Loudon, I-75 Exit 72; RV Dump Service; open 24 hours; no notice; read Dec 17 and Dec 21, 2026, and at its short address Dec 28): <https://www.loves.com/locations/tn/loudon/loves-travel-stop-loudon-861> and <https://www.loves.com/locations/861>
-- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
+- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026, and again Dec 30): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
 - Love's news release, *Love's completes rebuild of travel stop in Dandridge, Tennessee* (Dec 14, 2026; store facts list an RV Dump and six RV hookups at I-40 Exit 412; a copy saved Dec 27, 2026): <https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Sevierville, Kodak, Pigeon Forge or Gatlinburg; copies saved Dec 16 and late on Dec 27, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump; fuel 24/7; no notices; read Dec 17, Dec 21 and Dec 28, 2026): <https://ta-petro.com/location/tn/petro-knoxville>

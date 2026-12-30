@@ -1,18 +1,18 @@
 ---
 title: RV dump stations near Nashville
-description: Verified RV dump stations around Nashville, Tennessee. Two 24-hour Love's Travel Stops list RV dump service, at White House on I-65 and Mt. Juliet on I-840. Cedars of Lebanon State Park and four Corps of Engineers lake campgrounds (three on J. Percy Priest Lake, one on Cheatham Lake) have dump stations too, but call first.
+description: Verified RV dump stations around Nashville, Tennessee. Two 24-hour Love's Travel Stops list RV dump service, at White House on I-65 and Mt. Juliet on I-840. Cedars of Lebanon State Park and five Corps of Engineers lake campgrounds (three on J. Percy Priest Lake, two on Cheatham Lake) have dump stations too, but call first.
 path: /guides/nashville-rv-dump-stations/
 kind: guide
 nav: Nashville
 eyebrow: Nashville area
-lede: Two year-round truck stops, one state park and four Corps of Engineers lake campgrounds, all checked against official pages.
-summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and four Corps lake campgrounds.
-updated: 2026-12-28
+lede: Two year-round truck stops, one state park and five Corps of Engineers lake campgrounds, all checked against official pages.
+summary: Love's at White House and Mt. Juliet year-round, plus Cedars of Lebanon State Park and five Corps lake campgrounds.
+updated: 2026-12-30
 order: 4
 ---
 
 <div class="answer" markdown="1">
-**Year-round:** Two Love's Travel Stops list RV dump service and are open 24 hours: #629 at I-65 Exit 108 in White House, north of town, and #793 at I-840 Exit 67 (Couchville Pike) in Mt. Juliet, east of town. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal. So does Lock A Campground on Cheatham Lake, west of Ashland City, but Recreation.gov posts no dates for it.
+**Year-round:** Two Love's Travel Stops list RV dump service and are open 24 hours: #629 at I-65 Exit 108 in White House, north of town, and #793 at I-840 Exit 67 (Couchville Pike) in Mt. Juliet, east of town. **Call first:** Cedars of Lebanon State Park, east of Nashville in Lebanon, has a dump station, but the park doesn't post campground dates. The three Corps of Engineers campgrounds on J. Percy Priest Lake (Seven Points, Anderson Road and Poole Knobs) have dump stations too, but they're seasonal. So do Lock A and Harpeth River Bridge, two Corps campgrounds on Cheatham Lake west of Ashland City, but Recreation.gov posts no dates for either.
 </div>
 
 ## Open year-round
@@ -41,11 +41,11 @@ Recreation.gov doesn't post season dates for them (checked Dec 20, 2026, again f
 
 {{ stations('usace-seven-points', 'usace-anderson-road', 'usace-poole-knobs') }}
 
-## Call first: Lock A on Cheatham Lake
+## Call first: Cheatham Lake campgrounds
 
-Lock A is a Corps of Engineers campground on Cheatham Lake, about 12 miles west of Ashland City. Recreation.gov lists a dump station there but posts no season dates (checked Dec 22, 2026), so call the campground before you drive out.
+Lock A and Harpeth River Bridge are Corps of Engineers campgrounds on Cheatham Lake, west of Ashland City. Lock A is about 12 miles out, by Highway 12 and Cheatham Dam Road. Harpeth River Bridge is on Highway 49, 5 miles out by Recreation.gov's directions, just before the Harpeth River bridge. Recreation.gov lists a dump station at each but posts no season dates (checked Dec 30, 2026), and both take reservations only, so call the campground before you drive out.
 
-{{ station('usace-lock-a') }}
+{{ stations('usace-lock-a', 'usace-harpeth-river-bridge') }}
 
 ## Not on this page yet
 
@@ -72,7 +72,8 @@ More state parks near Nashville and private RV parks are next on our list (the f
 - Recreation.gov, *J. Percy Priest Lake* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/gateways/387>
 - U.S. Army Corps of Engineers, *J. Percy Priest Lake* recreation page (2024 campground seasons; visitor center): <https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3640724/j-percy-priest-lake/>
 - U.S. Army Corps of Engineers, Nashville District, on campground seasons (via DVIDS, April 2015): <https://dvidshub.net/news/158993/vacationers-invited-go-camping-cumberland-river-basin>
-- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14, Dec 19 and Dec 22, 2026): <https://www.recreation.gov/camping/campgrounds/232627>
-- Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers): <https://recreation.gov/camping/gateways/384>
+- Recreation.gov, *Lock A* (Cheatham Lake; dump station; no season dates; read Dec 14, Dec 19 and Dec 22, 2026, and at its info tab Dec 30): <https://www.recreation.gov/camping/campgrounds/232627> and <https://www.recreation.gov/camping/campgrounds/232627?tab=info>
+- Recreation.gov, *Harpeth River Bridge Campground (TN)* (Cheatham Lake; dump station; 14 reservable sites, no walk-ups; directions from Ashland City; no season dates; read twice Dec 30, 2026, and its overview page once): <https://www.recreation.gov/camping/campgrounds/251574> and <https://www.recreation.gov/camping/poi/251574>
+- Recreation.gov, *Cheatham Lock and Dam* (managed by the U.S. Army Corps of Engineers; lists Harpeth River Bridge, Lock A and Right Bank; read Dec 30, 2026): <https://recreation.gov/camping/gateways/384>
 - National Park Service, Natchez Trace Parkway, *Camping* (the three parkway campgrounds have no electricity, showers or dump stations; updated Aug 21, 2026; copy saved Dec 12, 2026): <https://www.nps.gov/natr/planyourvisit/camping.htm>
 </div>

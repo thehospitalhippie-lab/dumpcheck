@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-81
 lede: We found two truck stops on I-81 in Tennessee that list an RV dump, a 24-hour Love's at Exit 30 and a Pilot at Exit 4, where store work means you should call first. From Exit 30 to the Virginia line, about 45 miles, we haven't found one.
 summary: A 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and no truck-stop dump we could find from Greeneville to Virginia.
-updated: 2026-12-28
+updated: 2026-12-30
 order: 2
 ---
 
@@ -82,12 +82,14 @@ On Dec 26, 2026, we re-read Love's #787's page and Pilot's pages for #412 and #4
 
 On Dec 28, 2026, we re-read Love's #796's page and the Petro's Watt Road page, with no changes, and added Love's #306 at I-40 Exit 412. Love's Dec 14 news release about that store's rebuild lists an RV dump, but its store page, read twice, doesn't, so its card says call first.
 
+On Dec 30, 2026, we re-read Love's #306 page. It still lists RV hookups but no RV dump, so its card still says call first.
+
 ## Sources
 
 <div class="sources" markdown="1">
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; no notice; read twice Dec 7, 2026, and Dec 26 at the second address): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787> and <https://www.loves.com/locations/787>
 - Love's, store #796 (Newport, I-40 Exit 432; RV Dump Service; open 24 hours; read Dec 7 and Dec 28, 2026, and at its long address Dec 21): <https://www.loves.com/locations/796> and <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
-- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
+- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026, and again Dec 30): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
 - Love's news release, *Love's completes rebuild of travel stop in Dandridge, Tennessee* (Dec 14, 2026; store facts list an RV Dump and six RV hookups; a copy saved Dec 27, 2026): <https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company store pages. Each page's Nearby Locations section lists the full services of three other stores:

@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · Interstates
 lede: Short answer, no. Here's where to go instead on I-24, I-40, I-65, I-75 and I-81.
 summary: No, and here's where to dump instead along the interstates.
-updated: 2026-12-28
+updated: 2026-12-30
 order: 1
 ---
 
@@ -93,7 +93,7 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - Love's, store #314 (Christiana, I-24 Exit 89; no RV dump listed; read Dec 4, 2026): <https://www.loves.com/locations/314>
 - Love's, store #429 (Nashville, I-65 Exit 87; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/429>
 - Love's, store #694 (Eastview, on US-45 at Highway 57; no RV dump listed; read twice Dec 6, 2026): <https://www.loves.com/locations/tn/ramer/loves-travel-stop-ramer-694>
-- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
+- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026, and again Dec 30): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
 - Love's news release, *Love's completes rebuild of travel stop in Dandridge, Tennessee* (Dec 14, 2026; store facts list an RV Dump and six RV hookups; a copy saved Dec 27, 2026): <https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee>
 - Love's, *All Locations* (19 Tennessee travel stops; read Dec 6 and Dec 20, 2026; copies saved Dec 15 and late on Dec 27 show the same 19, without the Dandridge store): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Pilot Company, *Pilot Flying J Locations in Tennessee* (25 Pilot, Flying J and ONE9 locations in 22 cities, the same 25 stores we checked; a copy saved Nov 3, 2026, and read fresh Dec 20): <https://pilotcompany.com/locations/directory/us/tn>
@@ -110,6 +110,6 @@ Don't assume. **Love's #369 in Dickson** (I-40 Exit 163) and **Love's #480 in Le
 - TravelCenters of America, *Petro Knoxville #0312* (I-40 & I-75 Exit 369; RV Dump in its amenities; fuel 24/7; read Dec 3, Dec 11, Dec 17, Dec 21 and Dec 28, 2026): <https://www.ta-petro.com/location/tn/petro-knoxville/>
 - TravelCenters of America, TA and Petro stops with no RV dump listed (read Dec 2, 2026; TA Franklin re-read twice Dec 8 and TA Antioch Dec 20): TA Antioch #0117 (I-24 Exit 62) <https://www.ta-petro.com/location/tn/ta-antioch/>, TA Franklin #0544 (I-65 Exit 61) <https://www.ta-petro.com/location/tn/ta-franklin/>, TA Caryville #0255 (Pioneer, I-75 Exit 141) <https://www.ta-petro.com/location/tn/ta-caryville/>, TA Davy Crockett Travel Center #0201 (Greeneville, I-81 Exit 36) <https://www.ta-petro.com/location/tn/ta-davy-crockett-travel-center/>; the I-40 stops are listed in the sources of our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}).
 - Recreation.gov, *Seven Points (TN)* (J. Percy Priest Lake; dump station, I-40 Exit 221B directions; read Dec 16 and Dec 26, 2026, and at its plain address Dec 20): <https://www.recreation.gov/camping/campgrounds/232702?tab=info> and <https://recreation.gov/camping/campgrounds/232702>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read twice Dec 18, 2026, and again Dec 22, at its plain address): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo, I-40 Exit 268 directions; read Dec 18, 2026, and at its plain address Dec 22 and Dec 30): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo, I-40 Exit 273 directions; read twice Dec 18, 2026, and again Dec 22 and Dec 30, at its plain address): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
 </div>

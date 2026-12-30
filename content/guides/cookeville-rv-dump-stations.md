@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-28
+updated: 2026-12-30
 order: 5
 ---
 
@@ -81,7 +81,7 @@ Recreation.gov doesn't say whether the day-use fee covers a stop to dump, so cal
 
 ## State parks: Rock Island and Standing Stone
 
-**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 28, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
+**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 30, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
 
 {{ station('tsp-rock-island') }}
 
@@ -133,6 +133,8 @@ On Dec 26, 2026, we re-read Love's Mt. Juliet page; its limited-services notice 
 
 On Dec 28, 2026, we re-read Love's Baxter page and the Petro's Watt Road page. Both still list an RV dump, with no notices. Rock Island's camping page and its 2026 brochure on the Tennessee State Parks website returned errors again, and Bandy Creek's page came back as the same saved copy from Dec 19.
 
+On Dec 30, 2026, we re-read Recreation.gov's pages for five of the six Corps campgrounds: Long Branch, Floating Mill, Salt Lick Creek, Lillydale and Obey River. Each still lists its dump station and posts no season. Salt Lick Creek and Obey River loaded at their overview pages, and Lillydale at its campsites tab, because their usual addresses came back as saved copies. Willow Grove's two pages came back only as saved copies, from Dec 24 and Dec 22. The Tennessee State Parks website still returned errors, and Big South Fork's Bandy Creek and Station Camp pages came back as saved copies.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -148,16 +150,16 @@ On Dec 28, 2026, we re-read Love's Baxter page and the Petro's Watt Road page. B
 - Love's, store #791 (Holladay, I-40 Exit 126; RV Dump Service; read Dec 5, 2026): <https://www.loves.com/locations/791>
 - Love's, store #793 (Mt. Juliet, I-840 Exit 67; RV Dump Service; read twice Dec 9, 2026, and again Dec 26): <https://www.loves.com/locations/793>
 - Tennessee Department of Transportation, Region 3 South ramp diagrams (September 2023; I-840's east end at I-40 Exit 235; read Dec 9, 2026): <https://www.tn.gov/content/dam/tn/tdot/maintenance/pbmc/Region_3_South_Ramp%20Diagrams.pdf>
-- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo; drinking water; I-40 Exit 268 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
-- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo before Site 77; drinking water; I-40 Exit 273 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
+- Recreation.gov, *Long Branch* (Center Hill Lake; dump station photo; drinking water; I-40 Exit 268 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22 and Dec 30): <https://www.recreation.gov/camping/campgrounds/232630?tab=info> and <https://www.recreation.gov/camping/campgrounds/232630>
+- Recreation.gov, *Floating Mill Park* (Center Hill Lake; dump station photo before Site 77; drinking water; I-40 Exit 273 directions; $3 visitor vehicle fee; read Dec 12 and Dec 18, 2026, and at its plain address Dec 22 and Dec 30): <https://www.recreation.gov/camping/campgrounds/232589?tab=info> and <https://www.recreation.gov/camping/campgrounds/232589>
 - Recreation.gov, *Ragland Bottom* (Center Hill Lake; no dump station mentioned; read Dec 12, 2026): <https://www.recreation.gov/camping/campgrounds/232684>
 - Recreation.gov, *Hurricane Bridge* (Center Hill Lake; day-use picnic shelter; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/234087?tab=info>
-- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station; drinking water; limited cell service; $5 visitor vehicle fee; read Dec 12, Dec 18 and Dec 22, 2026): <https://www.recreation.gov/camping/campgrounds/232697?tab=info>
+- Recreation.gov, *Salt Lick Creek* (Cordell Hull Lake; dump station; drinking water; limited cell service; $5 visitor vehicle fee; read Dec 12, Dec 18 and Dec 22, 2026, and its overview page Dec 30): <https://www.recreation.gov/camping/campgrounds/232697?tab=info> and <https://www.recreation.gov/camping/poi/232697>
 - Recreation.gov, *Defeated Creek Park* (Cordell Hull Lake; no dump station listed; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232572?tab=info>
 - Recreation.gov, *Roaring River Park* (Cordell Hull Lake; day-use group shelter; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232693?tab=info>
-- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station; drinking water; next to Sunset Marina; gate hours; day-use fee; read Dec 12 and Dec 18, 2026, and at its second address Dec 22): <https://www.recreation.gov/camping/campgrounds/232654> and <https://www.recreation.gov/camping/campgrounds/232654?tab=campsites>
-- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019; drinking water; gate hours; day-use fee; read Dec 12, 2026, and at this address Dec 18 and Dec 22): <https://www.recreation.gov/camping/campgrounds/232623?tab=info>
-- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12, Dec 18 and Dec 24, 2026; on Dec 22 it came back only as a saved copy, and its second page, which still lists the dump station and drinking water, loaded): <https://www.recreation.gov/camping/campgrounds/232747> and <https://www.recreation.gov/camping/poi/232747>
+- Recreation.gov, *Obey River Park* (Dale Hollow Lake; dump station; drinking water; next to Sunset Marina; gate hours; day-use fee; read Dec 12 and Dec 18, 2026, at its second address Dec 22, and its overview page Dec 30): <https://www.recreation.gov/camping/campgrounds/232654>, <https://www.recreation.gov/camping/campgrounds/232654?tab=campsites> and <https://www.recreation.gov/camping/poi/232654>
+- Recreation.gov, *Lillydale Campground and Day Use* (Dale Hollow Lake; dump station added 2019; drinking water; gate hours; day-use fee; read Dec 12, 2026, at this address Dec 18 and Dec 22, and at its campsites tab Dec 30): <https://www.recreation.gov/camping/campgrounds/232623?tab=info> and <https://www.recreation.gov/camping/campgrounds/232623?tab=campsites>
+- Recreation.gov, *Willow Grove Campground* (Dale Hollow Lake; dump station; drinking water; gate hours; Loop 1 shower house notice; read Dec 12, Dec 18 and Dec 24, 2026; on Dec 22 it came back only as a saved copy, and its second page, which still lists the dump station and drinking water, loaded; on Dec 30 both came back only as saved copies, from Dec 24 and Dec 22): <https://www.recreation.gov/camping/campgrounds/232747> and <https://www.recreation.gov/camping/poi/232747>
 - Recreation.gov, *Dale Hollow Damsite* (dump station; closed for the 2027 camping season; read Nov 28, 2026): <https://www.recreation.gov/camping/campgrounds/232564?tab=info>
 - Recreation.gov, *Pleasant Grove Recreation Area* (Dale Hollow Lake; day use only; read Nov 30, 2026): <https://www.recreation.gov/camping/campgrounds/232675>
 - Tennessee State Parks, *Edgar Evins Camping* (dump station in the middle of the campground; about 20 sites open year-round; campground phones; read Nov 8, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/edgar-evins>

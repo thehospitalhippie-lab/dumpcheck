@@ -7,7 +7,7 @@ nav: Knoxville
 eyebrow: Knoxville area
 lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81, and a rebuilt Love's at Dandridge may have one. Most campground dumps nearby are closed or call-first this winter. The exceptions are Yarberry, near Lenoir City, and Cades Cove in the Smokies.
 summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, a year-round campground dump near Lenoir City, and which lake campgrounds are closed.
-updated: 2026-12-28
+updated: 2026-12-30
 order: 5
 ---
 
@@ -89,7 +89,7 @@ TVA says its six dam campgrounds are open March 15 to Nov 15. Their operator's s
 
 {{ stations('tsp-panther-creek', 'tsp-indian-mountain') }}
 
-The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 28, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
+The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 30, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
 
 ### Heading to the Smokies?
 
@@ -125,6 +125,8 @@ On Dec 26, 2026, we re-read Love's Mosheim page and Pilot's two White Pine pages
 
 On Dec 28, 2026, we added Love's #306 in Dandridge. Love's Dec 14 news release about the store's rebuild lists an RV dump; the store's own page, read twice, lists RV hookups and RV-friendly parking but no RV dump, so its card says call first. Love's list of its locations, in a copy saved late on Dec 27, doesn't include the Dandridge store yet. The same night we re-read the Petro's page, Love's pages for Loudon, Newport and Baxter, Anderson County Park's page and Recreation.gov's Cades Cove page. Nothing on them had changed. The Park Service's Frontcountry Camping page came back as a copy saved Dec 27, with the same dump list, and the Tennessee State Parks website still returned an error.
 
+On Dec 30, 2026, we re-read Love's #306 page in Dandridge. It still lists RV hookups and RV-friendly parking but no RV dump, with the store open 24 hours and no notice, so its card still says call first. The Tennessee State Parks website still returned an error.
+
 ## Sources
 
 <div class="sources" markdown="1">
@@ -137,7 +139,7 @@ On Dec 28, 2026, we added Love's #306 in Dandridge. Love's Dec 14 news release a
 - Love's, store #796 at its long address (same page; no notice; read Dec 17 and Dec 21, 2026): <https://www.loves.com/locations/tn/newport/loves-travel-stop-newport-796>
 - Love's, store #787 (Mosheim, I-81 Exit 30; RV Dump Service; open 24 hours; read Dec 10, 2026, and Dec 26 at loves.com/locations/787): <https://www.loves.com/locations/tn/mosheim/loves-travel-stop-mosheim-787>
 - Love's, store #480 (Lenoir City, I-40 Exit 364; RV-friendly parking, no RV dump; read Dec 1, 2026): <https://prod-xmc.loves.com/locations/480>
-- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
+- Love's, store #306 (Dandridge, I-40 Exit 412; RV hookup and RV-friendly parking listed, no RV dump; open 24 hours; no notice; read twice Dec 28, 2026, and again Dec 30): <https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306>
 - Love's news release, *Love's completes rebuild of travel stop in Dandridge, Tennessee* (Dec 14, 2026; store facts list an RV Dump and six RV hookups; a copy saved Dec 27, 2026): <https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee>
 - Love's, store #330 (Baxter, I-40 Exit 280; RV Dump Service; open 24 hours; read twice Dec 12, 2026, again Dec 18 and Dec 28, and at its long address Dec 21): <https://www.loves.com/locations/330> and <https://www.loves.com/locations/tn/baxter/loves-travel-stop-baxter-330>
 - Love's, *All Locations* (19 Tennessee travel stops, none in Knoxville; read Dec 10, 2026, and again in a copy saved late on Dec 27, with the same 19 and no Dandridge store): <https://www.loves.com/location-and-fuel-price-search/all-locations>

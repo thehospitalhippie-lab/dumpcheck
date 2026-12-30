@@ -399,15 +399,56 @@
     "notes": "Recreation.gov lists the dump station with the hot showers and boat launch. Sites have 50-amp electric hookups. From Ashland City, take Highway 12 west about 8 miles to Cheap Hill, then turn left on Cheatham Dam Road and go about 4 miles. Recreation.gov's number for the Corps at Cheatham Lock and Dam is 615-792-5697.",
     "sources": [
       {
+        "title": "Recreation.gov: Lock A campground page, info tab (dump station with hot showers, a boat launch, a playground and a swimming area; reservable sites only, no walk-ups; no season dates; phone; read Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232627?tab=info"
+      },
+      {
         "title": "Recreation.gov: Lock A campground page (dump station, address, phone, directions; reservable sites only; read Dec 14, Dec 19 and Dec 22, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232627"
       },
       {
-        "title": "Recreation.gov: Cheatham Lock and Dam (managed by the U.S. Army Corps of Engineers; phone)",
+        "title": "Recreation.gov: Cheatham Lock and Dam (managed by the U.S. Army Corps of Engineers; lists Lock A, Harpeth River Bridge and Right Bank; phone; read Dec 30, 2026)",
         "url": "https://recreation.gov/camping/gateways/384"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
+  },
+  {
+    "id": "usace-harpeth-river-bridge",
+    "name": "Harpeth River Bridge Campground dump station (Cheatham Lake)",
+    "state": "tennessee",
+    "region": "middle",
+    "area": "Nashville area",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Harpeth River Bridge Campground, on Highway 49 west of Ashland City, just before the Harpeth River bridge",
+    "address": "2914 Hwy 49W, Ashland City, TN 37015",
+    "highway": "Highway 49",
+    "phone": "615-792-4195",
+    "website": "https://www.recreation.gov/camping/campgrounds/251574",
+    "status": "check",
+    "status_note": "Recreation.gov lists the dump station but no season dates. Call before you go.",
+    "season": "Not stated on Recreation.gov",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "Not listed.",
+    "water": "Not stated for the dump station. Every campsite has water and 50-amp electric hookups.",
+    "notes": "Recreation.gov lists the dump station with hot showers, a new boat ramp, a picnic shelter and a playground. The 14 campsites must be reserved (no walk-ups), and each has water and 50-amp electric hookups. From Ashland City, Recreation.gov's directions follow Highway 49 west for 5 miles; the campground is on the right just before the Harpeth River bridge. Recreation.gov's number for the Corps at Cheatham Lock and Dam is 615-792-5697.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Harpeth River Bridge Campground (TN) campground page (dump station; hot showers; 14 reservable sites with water and 50-amp electric hookups, no walk-ups; address; phone; directions from Ashland City; no season dates; read twice Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/251574"
+      },
+      {
+        "title": "Recreation.gov: Harpeth River Bridge Campground (TN) overview page (dump station; hot showers; read Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/251574"
+      },
+      {
+        "title": "Recreation.gov: Cheatham Lock and Dam (managed by the U.S. Army Corps of Engineers; lists Harpeth River Bridge, Lock A and Right Bank; phone; read Dec 30, 2026)",
+        "url": "https://recreation.gov/camping/gateways/384"
+      }
+    ],
+    "last_checked": "2026-12-30"
   },
   {
     "id": "usace-salt-lick-creek",
@@ -438,9 +479,13 @@
       {
         "title": "Recreation.gov: Cordell Hull Lake (managed by the U.S. Army Corps of Engineers; lake office phone)",
         "url": "https://www.recreation.gov/camping/gateways/385"
+      },
+      {
+        "title": "Recreation.gov: Salt Lick Creek overview page (dump station, drinking water, showers and laundry; read Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232697"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "usace-lillydale",
@@ -467,9 +512,13 @@
       {
         "title": "Recreation.gov: Lillydale Campground and Day Use (dump station, drinking water, gate hours, phones, directions)",
         "url": "https://www.recreation.gov/camping/campgrounds/232623?tab=info"
+      },
+      {
+        "title": "Recreation.gov: Lillydale Campground and Day Use, campsites tab (dump station added 2019; drinking water; gates closed 10 p.m. to 6 a.m.; $5 day-use and visitor vehicle fees; credit cards only at the day-use pay station; phones; read Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232623?tab=campsites"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "usace-obey-river",
@@ -496,9 +545,13 @@
       {
         "title": "Recreation.gov: Obey River Park (dump station, drinking water, gate hours, phones, directions)",
         "url": "https://www.recreation.gov/camping/campgrounds/232654?tab=campsites"
+      },
+      {
+        "title": "Recreation.gov: Obey River Park overview page (dump station, with a photo; drinking water; $5 day-use fee; read Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232654"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "usace-willow-grove",
@@ -552,7 +605,7 @@
     "notes": "A small campground: 15 sites with water and electric hookups, plus hot showers, a boat ramp and a marina. From Clarksville, take Highway 79 south 20 miles to Highway 120, follow it 10 miles to Bumpus Mills, then take Tobaccoport Road, Oak Hill Road and Forest Trail (Recreation.gov has the turns). The Corps' Lake Barkley office, in Kentucky: 270-362-4236.",
     "sources": [
       {
-        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions from Clarksville; read Dec 14, Dec 19 and Dec 22, 2026)",
+        "title": "Recreation.gov: Bumpus Mills campground page (dump station, address, phones, directions from Clarksville; read Dec 14, Dec 19, Dec 22 and Dec 30, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232537"
       },
       {
@@ -560,7 +613,7 @@
         "url": "https://www.recreation.gov/camping/gateways/382"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "rjourney-clarksville-rv-resort",
@@ -622,7 +675,7 @@
     "notes": "Recreation.gov's photo of the dump station says it's before Site 77; the page text doesn't mention it. Most sites have water and electric hookups. From I-40 Exit 273, take Highway 56 south 3.5 miles to Floating Mill Road and follow the signs. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
       {
-        "title": "Recreation.gov: Floating Mill Park campground page (dump station photo, drinking water, address, phone, directions)",
+        "title": "Recreation.gov: Floating Mill Park campground page (dump station photo, drinking water, address, phone, directions; credit cards only; read Dec 22 and Dec 30, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232589"
       },
       {
@@ -630,7 +683,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "usace-long-branch",
@@ -655,7 +708,7 @@
     "notes": "Recreation.gov shows the dump station in a photo but doesn't say where it is in the campground. The 60 sites have water and 50-amp electric hookups. From I-40 Exit 268, take Highway 96 west 5 miles to the end of Center Hill Dam, then turn right on Highway 141. The Corps' Center Hill Lake office: 931-858-3125.",
     "sources": [
       {
-        "title": "Recreation.gov: Long Branch campground page (dump station photo, drinking water, address, phone, directions)",
+        "title": "Recreation.gov: Long Branch campground page (dump station photo, drinking water, address, phone, directions; credit cards only; read Dec 22 and Dec 30, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232630"
       },
       {
@@ -663,7 +716,7 @@
         "url": "https://www.recreation.gov/camping/gateways/383"
       }
     ],
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "loves-white-house-629",
@@ -1138,7 +1191,7 @@
     "notes": "Love's reopened this travel stop in December 2026 after tearing it down and building it again. Its Dec 14, 2026, news release lists an RV dump and six RV hookups. The store page lists RV hookups and RV-friendly parking, but no RV dump, and no notices. Exit 412 is about 5 miles east of Exit 407, the exit for Sevierville, Pigeon Forge and Gatlinburg.",
     "sources": [
       {
-        "title": "Love's: Love's Travel Stop #306, Dandridge, TN (amenities list incl. RV hookup and RV-friendly parking, no RV dump listed; 1058 Deep Springs Rd.; Exit 412 on I-40; phone; store open 24 hours; no notice; read twice Dec 28, 2026)",
+        "title": "Love's: Love's Travel Stop #306, Dandridge, TN (amenities list incl. RV hookup and RV-friendly parking, no RV dump listed; 1058 Deep Springs Rd.; Exit 412 on I-40; phone; store open 24 hours; no notice; read twice Dec 28, 2026, and again Dec 30)",
         "url": "https://www.loves.com/locations/tn/dandridge/loves-travel-stop-dandridge-306"
       },
       {
@@ -1146,7 +1199,7 @@
         "url": "https://www.loves.com/news/2026/december/loves-completes-rebuild-of-travel-stop-in-dandridge-tennessee"
       }
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-30"
   },
   {
     "id": "pilot-white-pine-412",
