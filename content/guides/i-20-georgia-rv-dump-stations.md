@@ -1,18 +1,18 @@
 ---
 title: RV dump stations on I-20 in Georgia, exit by exit
-description: Where to dump your RV tanks on I-20 in Georgia, from Alabama to South Carolina. Seven truck stops list an RV dump, at Exits 9, 19, 114, 138, 172 and 175. We couldn't confirm a truck-stop dump for 95 miles through Atlanta, but Hard Labor Creek State Park, about 6 miles off Exit 105, has one and is open year-round.
+description: Where to dump your RV tanks on I-20 in Georgia, from Alabama to South Carolina. Eight truck stops list an RV dump, at Exits 9, 19, 113, 114, 138, 172 and 175. We couldn't confirm a truck-stop dump for 94 miles through Atlanta, but Hard Labor Creek State Park, about 6 miles off Exit 105, has one and is open year-round.
 path: /guides/i-20-georgia-rv-dump-stations/
 kind: guide
 state: georgia
 eyebrow: Georgia · I-20
-lede: Seven truck stops on I-20 in Georgia list an RV dump. But we couldn't confirm one for 95 miles, from Temple through Atlanta to Madison, so dump before you reach that stretch. The one backup we found in it is a state park off Exit 105.
-summary: Seven truck stops with a dump, a 95-mile gap through Atlanta with one state park in it, and the last dump before South Carolina.
-updated: 2026-12-29
+lede: Eight truck stops on I-20 in Georgia list an RV dump. But we couldn't confirm one for 94 miles, from Temple through Atlanta to Madison, so dump before you reach that stretch. The one backup we found in it is a state park off Exit 105.
+summary: Eight truck stops with a dump, a 94-mile gap through Atlanta with one state park in it, and the last dump before South Carolina.
+updated: 2026-12-31
 order: 2
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Heading east from Alabama, the truck stops that list an RV dump are at **Exits 9** (Waco), **19** (Temple, two of them), **114** (Madison), **138** (Greensboro), **172 and 175** (both in Thomson). Dump at Exit 19 before Atlanta, because the next truck stop we can confirm is at Exit 114, 95 miles later. In between, **Hard Labor Creek State Park**, about 6 miles off Exit 105, has a dump station and is open year-round. Call 706-557-3001 first to ask if you can dump without camping. Heading west, Exit 114 is the last truck stop we can confirm before Atlanta. **Exit 175 is the last one we found before South Carolina.** Near Augusta, the three Corps of Engineers campgrounds on Thurmond Lake that list a dump are closed this winter.
+**Quick answer:** Heading east from Alabama, the truck stops that list an RV dump are at **Exits 9** (Waco), **19** (Temple, two of them), **113 and 114** (both in Madison), **138** (Greensboro), **172 and 175** (both in Thomson). Dump at Exit 19 before Atlanta, because the next truck stop we can confirm is at Exit 113, 94 miles later. In between, **Hard Labor Creek State Park**, about 6 miles off Exit 105, has a dump station and is open year-round. Call 706-557-3001 first to ask if you can dump without camping. Heading west, Exit 113 is the last truck stop we can confirm before Atlanta. **Exit 175 is the last one we found before South Carolina.** Near Augusta, the three Corps of Engineers campgrounds on Thurmond Lake that list a dump are closed this winter.
 </div>
 
 Georgia numbers its interstate exits by mile, so the gap between two exit numbers is about the distance between them. This guide runs west to east, from Alabama to South Carolina. Heading west? Read it from the bottom up.
@@ -22,7 +22,8 @@ Georgia numbers its interstate exits by mile, so the gap between two exit number
 | Exit | Town | Truck stop | Miles to the next one east |
 |---|---|---|---|
 | 9 | Waco | Love's #311 | 10 |
-| 19 | Temple | Pilot #417 and Flying J #634 | **95** |
+| 19 | Temple | Pilot #417 and Flying J #634 | **94** |
+| 113 | Madison | Love's #781 | 1 |
 | 114 | Madison | Pilot #420 | 24 |
 | 138 | Greensboro | Flying J #633 | 34 |
 | 172 | Thomson | Love's #354 | 3 |
@@ -39,17 +40,17 @@ This is the easy stretch: three dumps in the first 19 miles.
 
 {{ stations('loves-waco-ga-311', 'pilot-temple-ga-417', 'flying-j-temple-ga-634') }}
 
-## Temple through Atlanta to Madison: 95 miles without a truck-stop dump
+## Temple through Atlanta to Madison: 94 miles without a truck-stop dump
 
-Between Exits 19 and 114, we couldn't confirm a single truck-stop dump.
+Between Exits 19 and 113, we couldn't confirm a single truck-stop dump.
 
 - **Exit 26, Villa Rica:** Pilot #4559 doesn't list one.
 - **Through Atlanta:** the chains we check (Love's; Pilot, Flying J and ONE9; TA and Petro) list no other store on I-20 before Madison. Their Atlanta stores are on I-285, the bypass, and none of them lists a dump either: Petro Atlanta at I-285 Exit 12, Pilot #331 at I-285 Exit 51 and the ONE9 on Jonesboro Road.
 - **Exit 105, Rutledge:** Hard Labor Creek State Park, about 6 miles off I-20, has a dump station, and Georgia State Parks says the park is open year-round. It doesn't say whether you can dump without camping, and every vehicle needs a ParkPass, so call 706-557-3001 before you exit.
-- **Exit 113, Madison:** Love's #781 may have one. Its page listed RV Dump Service in a copy saved Oct 20, 2026, but we still couldn't load a newer one on Dec 29, so it isn't on our list yet. Ask inside.
+- **Exit 113, Madison:** Love's #781 lists RV Dump Service, and the store is open 24 hours. We confirmed it on Dec 31, 2026. **Coming from Atlanta, it's the first truck-stop dump we found.**
 - **Exit 114, Madison:** Pilot #420 lists an RV Dump Station. TA Madison, at the same exit, doesn't list one.
 
-{{ stations('gsp-hard-labor-creek', 'pilot-madison-ga-420') }}
+{{ stations('gsp-hard-labor-creek', 'loves-madison-ga-781', 'pilot-madison-ga-420') }}
 
 ## Madison to South Carolina
 
@@ -58,7 +59,7 @@ Between Exits 19 and 114, we couldn't confirm a single truck-stop dump.
 - **Exit 148, Crawfordville:** A.H. Stephens State Park, about 2 miles north of I-20, has a dump station, and Georgia State Parks says the park is open year-round. If you aren't camping there, call 706-456-2602 first. Every vehicle needs a ParkPass.
 - **Exit 172, Thomson:** Love's #354 lists RV Dump Service.
 - **Exit 175, Thomson:** TA Express Thomson lists an RV dump. **This is the last truck stop we found before South Carolina.** About 11 miles north of the same exit, Mistletoe State Park has a dump station and is open year-round, but call 706-541-0321 first if you aren't camping there.
-- **North of Exits 175 and 183, Thurmond Lake:** three Corps of Engineers campgrounds on Thurmond Lake, also called Clarks Hill Lake, list dump stations on Recreation.gov, but **none of them is open now**. The Corps' lake status page, updated Dec 25, 2026, shows Winfield (north of Exit 175) and Ridge Road (north of Exit 183) closed for the season, and Petersburg (north of Exit 183) closed. This fall, Recreation.gov said Petersburg would close for a while for paving repairs. None of them has a reopening date posted. Until they reopen, use Mistletoe or the two Thomson truck stops.
+- **North of Exits 175 and 183, Thurmond Lake:** three Corps of Engineers campgrounds on Thurmond Lake, also called Clarks Hill Lake, list dump stations on Recreation.gov, but **none of them is open now**. The Corps' lake status page, updated Dec 29, 2026, shows Winfield (north of Exit 175) and Ridge Road (north of Exit 183) closed for the season, and Petersburg (north of Exit 183) closed. This fall, Recreation.gov said Petersburg would close for a while for paving repairs. None of them has a reopening date posted. Until they reopen, use Mistletoe or the two Thomson truck stops.
 - **Exit 200, Augusta:** Pilot #144 doesn't list one.
 
 {{ stations('flying-j-greensboro-ga-633', 'gsp-a-h-stephens', 'loves-thomson-ga-354', 'ta-express-thomson-ga-435', 'gsp-mistletoe', 'usace-winfield', 'usace-ridge-road', 'usace-petersburg') }}
@@ -76,7 +77,7 @@ Campers have reported dump stations at some Georgia welcome centers. **We can't 
 ## Before you pull off
 
 - **Ask about the fee.** Love's, Pilot and TA don't post dump prices online, so ask inside before you pull up.
-- **Call ahead if you're nearly full.** A dump can be closed for repairs, and the stretch through Atlanta is 95 miles. Phone numbers are on the cards above where the store posts one.
+- **Call ahead if you're nearly full.** A dump can be closed for repairs, and the stretch through Atlanta is 94 miles. Phone numbers are on the cards above where the store posts one.
 - **Crossing Atlanta on I-75 instead?** Our [I-75 in Georgia guide]({{ url('/guides/i-75-georgia-rv-dump-stations/') }}) goes exit by exit. The dumps it lists closest to Atlanta are at Exit 310 (Calhoun) and Exit 201 (Jackson).
 - **Would you rather dump at a park?** See [Georgia state parks with a dump station]({{ url('/guides/georgia-state-park-dump-stations/') }}).
 - **Leaving I-20?** See [every station we've checked in Georgia]({{ url('/georgia/') }}).
@@ -84,7 +85,7 @@ Campers have reported dump stations at some Georgia welcome centers. **We can't 
 
 ## How we checked
 
-On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the store pages of the three on I-20 (Waco, Madison and Thomson), Pilot's directory of its 36 Georgia locations, and the store pages for the Pilot, Flying J, ONE9, TA and Petro truck stops on or near I-20 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. Some pages loaded only as copies saved earlier, and the sources below say which. TA's list of its Georgia stores loaded only as a copy saved Oct 8, 2026. Later the same day we added Hard Labor Creek, A.H. Stephens and Mistletoe from Georgia State Parks' own reservation pages, Lake Sinclair from Recreation.gov and the Forest Service, and the first stops past each state line from Love's pages. On Dec 29, we added Winfield, Ridge Road and Petersburg, the three Corps campgrounds on Thurmond Lake in Georgia whose Recreation.gov pages list a dump, and took their status from the Corps' lake status page (a copy saved Dec 28, updated Dec 25). The same night we tried Love's #781 again, and only the Oct 20 copy loaded. We may have missed a smaller or independent truck stop, and we haven't checked every lake campground along I-20 yet. If you know one, [tell us]({{ url('/suggest/') }}).
+On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the store pages of the three on I-20 (Waco, Madison and Thomson), Pilot's directory of its 36 Georgia locations, and the store pages for the Pilot, Flying J, ONE9, TA and Petro truck stops on or near I-20 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. Some pages loaded only as copies saved earlier, and the sources below say which. TA's list of its Georgia stores loaded only as a copy saved Oct 8, 2026. Later the same day we added Hard Labor Creek, A.H. Stephens and Mistletoe from Georgia State Parks' own reservation pages, Lake Sinclair from Recreation.gov and the Forest Service, and the first stops past each state line from Love's pages. On Dec 29, we added Winfield, Ridge Road and Petersburg, the three Corps campgrounds on Thurmond Lake in Georgia whose Recreation.gov pages list a dump, and took their status from the Corps' lake status page (a copy saved Dec 28, updated Dec 25). On Dec 31, Love's #781 in Madison loaded fresh for the first time (before that, only a copy from Oct 20 would load), so we added it. The same night we re-read the Corps' status page, updated Dec 29, and nothing had changed for Thurmond Lake. We may have missed a smaller or independent truck stop, and we haven't checked every lake campground along I-20 yet. If you know one, [tell us]({{ url('/suggest/') }}).
 
 ## Sources
 
@@ -92,7 +93,7 @@ On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the stor
 - Love's, *All Love's Locations* (24 Georgia entries: 20 travel stops and 4 Speedco truck-service shops; read twice Dec 25, 2026): <https://www.loves.com/location-and-fuel-price-search/all-locations>
 - Love's store pages on I-20:
     - Store #311, Waco, Exit 9 (RV Dump Service; store open 24 hours; read twice Dec 25, 2026): <https://www.loves.com/locations/ga/waco/loves-travel-stop-waco-311>
-    - Store #781, Madison, Exit 113 (RV Dump Service; store open 24 hours; a copy saved Oct 20, 2026, the only version that loaded on Dec 25 and again on Dec 29): <https://www.loves.com/locations/ga/madison/loves-travel-stop-madison-781>
+    - Store #781, Madison, Exit 113 (RV Dump Service; store open 24 hours; no limited-services notice; read twice Dec 31, 2026): <https://www.loves.com/locations/ga/madison/loves-travel-stop-madison-781>
     - Store #354, Thomson, Exit 172 (RV Dump Service; store open 24 hours; read Dec 25, 2026, at both addresses): <https://www.loves.com/locations/ga/thomson/loves-travel-stop-thomson-354> and <https://www.loves.com/locations/354>
 - Pilot Company, *Pilot Flying J Locations in Georgia* (36 locations in 31 cities; read Dec 25, 2026): <https://pilotcompany.com/locations/directory/us/ga>
 - Pilot Company store pages, read Dec 25, 2026, unless noted. Each page's Nearby Locations section lists the full services of three other stores:
@@ -118,7 +119,7 @@ On Dec 25, 2026, we read Love's list of its 20 Georgia travel stops and the stor
 - Georgia State Parks & Historic Sites reservations, *A.H. Stephens State Park* (dump station; open year-round; ParkPass; 2 miles from I-20 Exit 148; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/a-h-stephens-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530145>
 - Georgia State Parks & Historic Sites reservations, *Mistletoe State Park* (dump station; open year-round; ParkPass; directions from I-20 Exit 175; phone; read Dec 25, 2026): <https://gastateparks.reserveamerica.com/camping/mistletoe-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530180>
 - Recreation.gov, *Lake Sinclair Campground* (dump station closed until further notice; directions from I-20 Exit 114; a copy saved Dec 16, 2026): <https://www.recreation.gov/camping/campgrounds/10322686>
-- U.S. Army Corps of Engineers, *Corps Lakes Recreation Operational Status* (J. Strom Thurmond Lake: Winfield and Ridge Road campgrounds under seasonal closure, Petersburg's campground closed; updated Dec 25, 2026; a copy saved Dec 28, 2026): <https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC>
+- U.S. Army Corps of Engineers, *Corps Lakes Recreation Operational Status* (J. Strom Thurmond Lake: Winfield and Ridge Road campgrounds under seasonal closure, Petersburg's campground closed; updated Dec 29, 2026; read Dec 31, 2026): <https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC>
 - Recreation.gov, *Winfield* (a new dump station in the campground; gate hours; address; directions from I-20 Exit 175; phone; read Dec 29, 2026, with its overview page): <https://www.recreation.gov/camping/campgrounds/232749> and <https://www.recreation.gov/camping/poi/232749>
 - Recreation.gov, *Ridge Road* (two dump stations in the campground; gate hours; address; directions from I-20 Exit 183; phone; read Dec 29, 2026, with its overview page): <https://www.recreation.gov/camping/campgrounds/232687> and <https://www.recreation.gov/camping/poi/232687>
 - Recreation.gov, *Petersburg* (two dump stations, on its overview page, read Dec 29, 2026; gate hours, address, directions from I-20 Exit 183, phone and a notice that it would close for a while this fall for paving repairs, on its campground page, a copy saved Dec 4, 2026): <https://www.recreation.gov/camping/poi/232668> and <https://www.recreation.gov/camping/campgrounds/232668>

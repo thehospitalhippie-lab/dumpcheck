@@ -2905,6 +2905,35 @@
     "last_checked": "2026-12-27"
   },
   {
+    "id": "loves-madison-ga-781",
+    "name": "Love's Travel Stop #781 (Madison)",
+    "state": "georgia",
+    "region": "central",
+    "area": "Madison",
+    "operator": "Love's Travel Stops",
+    "kind": "truck-stop",
+    "where": "I-20 Exit 113, Madison",
+    "address": "1500 Monticello Road, Madison, GA 30650",
+    "highway": "I-20 Exit 113",
+    "phone": "706-752-0910",
+    "website": "https://www.loves.com/locations/ga/madison/loves-travel-stop-madison-781",
+    "status": "open",
+    "status_note": "Love's store page lists RV Dump Service, and the store is open 24 hours.",
+    "season": "Year-round",
+    "hours": "Store open 24 hours",
+    "access": "It's a public travel stop. Ask inside before you pull up to the dump.",
+    "fee": "Not posted online. Ask at the register.",
+    "water": "Not stated on Love's page.",
+    "notes": "Coming from Atlanta, it's the first truck-stop dump we've confirmed on I-20. Love's page also lists propane, laundry, a dog park and RV repair and tire service. Pilot #420, 1 mile east at Exit 114, also lists an RV dump.",
+    "sources": [
+      {
+        "title": "Love's: Store #781, Madison, GA (amenities list includes RV Dump Service; I-20 Exit 113; address; phone; store open 24 hours; no limited-services notice; read twice Dec 31, 2026)",
+        "url": "https://www.loves.com/locations/ga/madison/loves-travel-stop-madison-781"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
     "id": "usace-watsadler",
     "name": "Watsadler Campground dump station (Hartwell Lake)",
     "state": "georgia",
@@ -2918,7 +2947,7 @@
     "phone": "888-893-0678",
     "website": "https://www.recreation.gov/camping/campgrounds/232735",
     "status": "open",
-    "status_note": "Recreation.gov says the area is open year-round, and the Corps' lake status page, updated Dec 25, 2026, shows it open.",
+    "status_note": "Recreation.gov says the area is open year-round, and the Corps' lake status page, updated Dec 29, 2026, shows it open.",
     "season": "Open year-round",
     "hours": "Gate open 7 a.m. to 10 p.m.",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
@@ -2931,11 +2960,11 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232735"
       },
       {
-        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Hartwell Lake: Watsadler open; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
-        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Hartwell Lake: Watsadler area and campground open; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
       }
     ],
-    "last_checked": "2026-12-29"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-bolding-mill",
@@ -2957,7 +2986,7 @@
     "access": "Plan on campers only: Recreation.gov says day use is prohibited, and Hall County sells no day passes for the campground.",
     "fee": "No dump fee listed.",
     "water": "Not stated for the dump station.",
-    "notes": "There are two dump stations, one inside the campground and one outside it, and Recreation.gov says they rotate by year, so ask which one is in use. Jackson EMC's electrical work has sites 54 to 97 closed until January 6, 2027. The gate and office also close on Thanksgiving and New Year's Day.",
+    "notes": "The Corps' lake status page, updated Dec 29, 2026, shows the campground open but says restroom services aren't available. There are two dump stations, one inside the campground and one outside it, and Recreation.gov says they rotate by year, so ask which one is in use. Jackson EMC's electrical work has sites 54 to 97 closed until January 6, 2027. The gate and office also close on Thanksgiving and New Year's Day.",
     "sources": [
       {
         "title": "Hall County, Georgia: Camping Reservations FAQ (open year-round; 2026 Christmas closure December 19 to 27; electrical work closing sites 54 to 97 until January 6, 2027; office and gate closed Thanksgiving and New Year's Day; no day passes; read Dec 21, 2026, and twice Dec 28)",
@@ -2966,9 +2995,13 @@
       {
         "title": "Recreation.gov: Bolding Mill (two dump stations that rotate by year; gate hours; day use prohibited; Hall County runs daily operations; no closure notice; read Dec 28, 2026)",
         "url": "https://recreation.gov/camping/campgrounds/232531"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Lake Lanier: Bolding Mill campground open, \"Restroom services not available\"; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
       }
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-old-federal",
@@ -2990,7 +3023,7 @@
     "access": "Plan on campers only: Recreation.gov says day use is prohibited and campers must stay overnight, and Hall County sells no day passes for the campground.",
     "fee": "No dump fee listed.",
     "water": "Not stated for the dump station.",
-    "notes": "The gate and office also close on Thanksgiving and New Year's Day. From I-985 Exit 8, turn left on Highway 347 (Friendship Road), right on McEver Road, then left on Jim Crow Road and follow the signs.",
+    "notes": "The Corps' lake status page, updated Dec 29, 2026, shows the campground partly open and says campsites or loops may be closed. The gate and office also close on Thanksgiving and New Year's Day. From I-985 Exit 8, turn left on Highway 347 (Friendship Road), right on McEver Road, then left on Jim Crow Road and follow the signs.",
     "sources": [
       {
         "title": "Hall County, Georgia: Camping Reservations FAQ (a year-round location; 2026 Christmas closure December 19 to 27; office and gate closed Thanksgiving and New Year's Day; no day passes; read Dec 21, 2026, and twice Dec 28)",
@@ -2999,9 +3032,13 @@
       {
         "title": "Recreation.gov: Old Federal (dump station listed; gate hours; day use prohibited; Hall County runs daily operations; no closure notice; read Dec 28, 2026)",
         "url": "https://www.recreation.gov/camping/campgrounds/232657"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Lake Lanier: Old Federal campground partially open, \"Campsites or loops may be closed\"; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
       }
     ],
-    "last_checked": "2026-12-28"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-winfield",
@@ -3017,8 +3054,8 @@
     "phone": "706-541-0147",
     "website": "https://www.recreation.gov/camping/campgrounds/232749",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 25, 2026, lists Winfield's campground as a seasonal closure and gives no reopening date.",
-    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 25, 2026.",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists Winfield's campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
     "hours": "Gate open 7 a.m. to 10 p.m. in season",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
     "fee": "No dump fee listed.",
@@ -3026,7 +3063,7 @@
     "notes": "Recreation.gov lists a new dump station in the campground. From I-20 Exit 175, take Highway 150 north 7 miles, turn left on Mistletoe Road for 2 miles, then turn left on Winfield Road and follow it to the end. While Winfield is closed, Mistletoe State Park, also reached from Exit 175, has a dump station and is open year-round.",
     "sources": [
       {
-        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Winfield area and campground under seasonal closure; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Winfield area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
         "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
       },
       {
@@ -3038,7 +3075,7 @@
         "url": "https://www.recreation.gov/camping/poi/232749"
       }
     ],
-    "last_checked": "2026-12-29"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-ridge-road",
@@ -3054,8 +3091,8 @@
     "phone": "706-541-0282",
     "website": "https://www.recreation.gov/camping/campgrounds/232687",
     "status": "seasonal-closed",
-    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 25, 2026, lists Ridge Road's campground as a seasonal closure and gives no reopening date.",
-    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 25, 2026.",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists Ridge Road's campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
     "hours": "Gate open 7 a.m. to 10 p.m. in season",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
     "fee": "No dump fee listed.",
@@ -3063,7 +3100,7 @@
     "notes": "Recreation.gov lists two dump stations in the campground. From I-20 Exit 183 (Appling), take Highway 221 north about 6 miles, turn left at the four-way stop onto Highway 47 and go about 5 miles. The campground road is on the right.",
     "sources": [
       {
-        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Ridge Road area and campground under seasonal closure; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Ridge Road area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
         "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
       },
       {
@@ -3075,7 +3112,7 @@
         "url": "https://www.recreation.gov/camping/poi/232687"
       }
     ],
-    "last_checked": "2026-12-29"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-petersburg",
@@ -3091,8 +3128,8 @@
     "phone": "706-541-9464",
     "website": "https://www.recreation.gov/camping/campgrounds/232668",
     "status": "closed",
-    "status_note": "The Corps' lake status page, updated Dec 25, 2026, shows Petersburg's campground closed, with no reopening date. This fall, Recreation.gov said the campground would close for a while for paving repairs.",
-    "season": "Not posted. The Corps showed the campground closed on Dec 25, 2026.",
+    "status_note": "The Corps' lake status page, updated Dec 29, 2026, shows Petersburg's campground closed, with no reopening date. This fall, Recreation.gov said the campground would close for a while for paving repairs.",
+    "season": "Not posted. The Corps showed the campground closed on Dec 29, 2026.",
     "hours": "Gate open 7 a.m. to 10 p.m. when the campground is open",
     "access": "Recreation.gov doesn't say whether non-campers may use it.",
     "fee": "No dump fee listed.",
@@ -3100,7 +3137,7 @@
     "notes": "Recreation.gov lists two dump stations in the campground. From I-20 Exit 183 (Appling), take Highway 221 north about 6 miles, go straight through the four-way stop for 2 more miles, then turn left at the campground road. Until it reopens, use a dump we list as open off I-20, like TA Express Thomson (Exit 175) or Love's in Thomson (Exit 172).",
     "sources": [
       {
-        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Petersburg area, campground and boat ramp closed; updated Dec 25, 2026; a copy saved Dec 28, 2026)",
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (J. Strom Thurmond Lake: Petersburg area, campground and boat ramp closed; updated Dec 29, 2026; read Dec 31, 2026)",
         "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=SC"
       },
       {
@@ -3112,7 +3149,7 @@
         "url": "https://www.recreation.gov/camping/campgrounds/232668"
       }
     ],
-    "last_checked": "2026-12-29"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "usace-paynes-creek",
@@ -3142,6 +3179,515 @@
       }
     ],
     "last_checked": "2026-12-29"
+  },
+  {
+    "id": "usace-r-shaefer-heard",
+    "name": "R. Shaefer Heard Campground dump station (West Point Lake)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Point Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "R. Shaefer Heard Campground, West Point Lake, near West Point",
+    "address": "101 Shaefer Heard Park Road, West Point, GA 31833",
+    "highway": "US-29",
+    "phone": "706-645-2404",
+    "website": "https://www.recreation.gov/camping/campgrounds/232683",
+    "status": "open",
+    "status_note": "The Corps' lake status page, updated Dec 29, 2026, shows the campground open, and Recreation.gov lists a dump station with no closure notice.",
+    "season": "No dates posted. The Corps showed the campground open on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m. Eastern",
+    "access": "The Corps says registered campers can use its West Point Lake dump stations. It doesn't say whether anyone else can, so call first if you aren't camping there.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The 117 campsites have water and electric hookups.",
+    "notes": "Of the Corps' four campgrounds on West Point Lake, it's the only one the status page shows open this winter. From West Point, take US-29 north for 4 miles and turn left at the West Point Project sign. The campground entrance is a short way in, on the right.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (West Point Lake: R. Shaefer Heard area and campground open; the other three campgrounds under seasonal closure; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: R Shaefer Heard (dump station; gate hours; address; phone; directions; 117 sites with water and electricity; no closure notice; read Dec 31, 2026)",
+        "url": "https://recreation.gov/camping/campgrounds/232683"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: West Point Lake Camping (the Corps' four campgrounds there; registered campers may use the dump stations; an undated saved copy, read twice Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/West-Point-Lake/Camping/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-whitetail-ridge",
+    "name": "Whitetail Ridge Campground dump station (West Point Lake)",
+    "state": "georgia",
+    "region": "central",
+    "area": "West Point Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Whitetail Ridge Campground, West Point Lake, near LaGrange",
+    "address": "565 Abbotsford Road, LaGrange, GA 30240",
+    "highway": "GA-109",
+    "phone": "706-884-8972",
+    "website": "https://www.recreation.gov/camping/campgrounds/232742",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists the campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m. Eastern in season",
+    "access": "The Corps says registered campers can use its West Point Lake dump stations. It doesn't say whether anyone else can, so call first if you aren't camping there.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The 58 campsites have water and electric hookups.",
+    "notes": "While it's closed, try R. Shaefer Heard Campground near West Point, on the same lake: it has a dump station, and the Corps showed it open on Dec 29. From LaGrange, take Highway 109 west about 7 miles. After the first bridge over the lake, go about 1 more mile, turn left on Thompson Road and bear left after a mile.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (West Point Lake: Whitetail Ridge area and campground under seasonal closure; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Whitetail Ridge (dump station; gate hours; address; phone; directions; 58 sites with water and electricity; no season dates; read twice Dec 31, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232742"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: West Point Lake Camping (the Corps' four campgrounds there; registered campers may use the dump stations; an undated saved copy, read twice Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/West-Point-Lake/Camping/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-cotton-hill",
+    "name": "Cotton Hill Campground dump station (Walter F. George Lake)",
+    "state": "georgia",
+    "region": "south",
+    "area": "Walter F. George Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Cotton Hill Campground, Walter F. George Lake, near Fort Gaines",
+    "address": "177 Campground Drive, Fort Gaines, GA 39851",
+    "highway": "GA-39",
+    "phone": "229-768-3061",
+    "website": "https://www.recreation.gov/camping/campgrounds/232559",
+    "status": "check",
+    "status_note": "The Corps' lake status page, updated Dec 29, 2026, shows the campground open. But the newest copy we could load of its Recreation.gov page, which lists the dump station, was saved Nov 5, so call first.",
+    "season": "No dates posted. The Corps showed the campground open on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10 p.m.",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The 91 main campsites have water and electric hookups.",
+    "notes": "From Fort Gaines, take Highway 39 north for 7 miles and follow the signs to the left. The Corps' Walter F. George Lake office is at 229-768-2516.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Walter F. George Lake: Cotton Hill area and campground open; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Cotton Hill (dump station; gate hours; address; campground and lake office phones; directions; no closure notice; a copy saved Nov 5, 2026, the only version that loaded Dec 31)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232559"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-eastbank",
+    "name": "Eastbank Campground dump station (Lake Seminole)",
+    "state": "georgia",
+    "region": "south",
+    "area": "Lake Seminole",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Eastbank Campground, Lake Seminole, on the Florida line near Chattahoochee, Florida",
+    "address": "153 Eastbank Road, Bainbridge, GA 39819",
+    "highway": "I-10 Exit 166 (Florida)",
+    "phone": "229-662-9273",
+    "website": "https://www.recreation.gov/camping/campgrounds/232580",
+    "status": "open",
+    "status_note": "Recreation.gov says the campground is open year-round, and the Corps' lake status page, updated Dec 29, 2026, shows it open.",
+    "season": "Open year-round",
+    "hours": "Gate open 7 a.m. to 10 p.m. Eastern",
+    "access": "Recreation.gov doesn't say whether non-campers may use it, so call first if you aren't camping there. It lists a $5 visitor fee.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campground has drinking water.",
+    "notes": "From I-10 in Florida, take Exit 166 (Chattahoochee) to Highway 90 West. Turn left at the traffic light, then right on Bolivar Street, and go 1.5 miles north. The sign is on the right and the entrance is on the left.",
+    "sources": [
+      {
+        "title": "Recreation.gov: Eastbank (dump station; open year-round; gate hours; $5 visitor fee; address; phone; directions from I-10; no closure notice; a copy saved Dec 28, 2026, read twice Dec 31)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232580"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Lake Seminole: Eastbank area and campground open; updated Dec 29, 2026; read twice Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=FL"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-woodring-branch",
+    "name": "Woodring Branch Campground dump station (Carters Lake)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Carters Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Woodring Branch Campground, on the north side of Carters Lake, near Ellijay",
+    "address": "5026 Woodring Branch Road, Ellijay, GA 30540",
+    "highway": "",
+    "phone": "706-276-6050",
+    "website": "https://www.recreation.gov/camping/campgrounds/232751",
+    "status": "check",
+    "status_note": "The Corps' lake status page, updated Dec 29, 2026, shows the campground partly open but doesn't say which part, so call first.",
+    "season": "No dates posted. The Corps showed the campground partly open on Dec 29, 2026.",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it. Campers need a reservation before they go in.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campground has drinking water.",
+    "notes": "The Corps says the separate primitive campground at Woodring Branch is open year-round, but gives no dates for the main one, where it lists the dump. From Ellijay, take Highway 282/76 west about 11 miles to the access road and follow the signs.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Carters Lake: Woodring Branch area open, campground partially open; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Woodring Campground (dump station; drinking water; reservation required; address; phone; directions; no season dates or closure notice; read Dec 31, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232751"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: Carters Lake Camping (a camper dump station at both Doll Mountain and Woodring Branch; phones; the primitive campground at Woodring Branch open year-round; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Carters-Lake/Camping/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-doll-mountain",
+    "name": "Doll Mountain Campground dump station (Carters Lake)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Carters Lake",
+    "operator": "U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Doll Mountain Campground, on the south side of Carters Lake, near Ellijay",
+    "address": "1362 Doll Mountain Road, Ellijay, GA 30540",
+    "highway": "",
+    "phone": "706-276-4413",
+    "website": "https://www.recreation.gov/camping/campgrounds/232575",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists the campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
+    "hours": "",
+    "access": "Recreation.gov doesn't say whether non-campers may use it. Campers need a reservation before they go in.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station.",
+    "notes": "Recreation.gov warns that the access road runs steeply downhill. From I-75 Exit 293, take Highway 411 north to Highway 136 and turn right, then turn left on Highway 382. The access road is across from the volunteer fire station.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Carters Lake: Doll Mountain campground and area under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Doll Mountain Campground (dump station; reservation required; steep access road; address; phone; directions from I-75 Exit 293; no season dates; read Dec 31, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232575"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: Carters Lake Camping (a camper dump station at both Doll Mountain and Woodring Branch; phones; the primitive campground at Woodring Branch open year-round; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Carters-Lake/Camping/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-mckinney",
+    "name": "McKinney Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "Bartow County Parks and Recreation, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "McKinney Campground, Lake Allatoona, in Acworth",
+    "address": "6659 McKinney Campground Road, Acworth, GA",
+    "highway": "",
+    "phone": "770-607-6245",
+    "website": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php",
+    "status": "check",
+    "status_note": "Bartow County says the campground is open year-round, with half of it closed from December 1 to February 28. It doesn't say which half, or whether the dump station is in it, so call first.",
+    "season": "Year-round (Bartow County). Half the campground is closed December 1 to February 28.",
+    "hours": "Gate open 7 a.m. to 10 p.m.",
+    "access": "Not stated. Bartow County's campground rules mention courtesy passes (8 a.m. to dark, none when the park is over 75% full) but don't say what they cover, so ask.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campsites have water and electric hookups.",
+    "notes": "The Corps of Engineers' page and map for the campground list the dump station. Bartow County runs the campground now, and its rules tell campers to empty gray water at the dump station. The phone above is the county's campground office.",
+    "sources": [
+      {
+        "title": "Bartow County, Georgia: Parks and Recreation, 2027 Updated Campground Info (McKinney open year-round, half closed Dec 1 to Feb 28; campground office phone; read twice Dec 31, 2026)",
+        "url": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: McKinney Campground at Allatoona Lake (dump station; address; water and electric hookups; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/McKinney-Campground/"
+      },
+      {
+        "title": "Recreation.gov: McKinney Campground map (dump station in the legend; revised January 2018; read Dec 31, 2026)",
+        "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71289_MCKI.pdf"
+      },
+      {
+        "title": "Bartow County, Georgia: Campground Rules, revised March 1, 2026 (cover all seven county-run lake campgrounds; gray water goes to the dump station; gates locked 10 p.m. to 7 a.m.; courtesy passes; read twice Dec 31, 2026)",
+        "url": "https://cms2.revize.com/revize/bartowcounty/Campground%20Rules%20revised%2003.01.2026.pdf?t=202603031746180&t=202603031746180"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: McKinney area and campground open; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-mckaskey-creek",
+    "name": "McKaskey Creek Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "Bartow County Parks and Recreation, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "McKaskey Creek Campground, Lake Allatoona, near Cartersville",
+    "address": "358 McKaskey Creek Road, Cartersville, GA 30121",
+    "highway": "",
+    "phone": "770-607-6245",
+    "website": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. Bartow County's 2027 season runs March 1 to September 30.",
+    "season": "March 1 – September 30 (Bartow County's 2027 dates)",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season",
+    "access": "Not stated. Bartow County's campground rules mention courtesy passes (8 a.m. to dark, none when the park is over 75% full) but don't say what they cover, so ask.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. Most of the campsites have water and electric hookups.",
+    "notes": "The Corps of Engineers' page for the campground lists the dump station. Bartow County runs the campground now, and its rules tell campers to empty gray water at the dump station. The phone above is the county's campground office. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "Bartow County, Georgia: Parks and Recreation, 2027 Updated Campground Info (McKaskey March 1 to September 30; campground office phone; read twice Dec 31, 2026)",
+        "url": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: McKaskey Creek Campground at Allatoona Lake (dump station; address; hookups; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/McKaskey-Creek-Campground/"
+      },
+      {
+        "title": "Bartow County, Georgia: Campground Rules, revised March 1, 2026 (cover all seven county-run lake campgrounds; gray water goes to the dump station; gates locked 10 p.m. to 7 a.m.; courtesy passes; read twice Dec 31, 2026)",
+        "url": "https://cms2.revize.com/revize/bartowcounty/Campground%20Rules%20revised%2003.01.2026.pdf?t=202603031746180&t=202603031746180"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: McKaskey Creek area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-old-highway-41",
+    "name": "Old Highway 41 #3 Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "Bartow County Parks and Recreation, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Old Highway 41 #3 Campground, Lake Allatoona, in Acworth",
+    "address": "6700 North Main Street, Acworth, GA 30102",
+    "highway": "",
+    "phone": "770-607-6245",
+    "website": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. Bartow County's 2027 season runs May 1 to September 30.",
+    "season": "May 1 – September 30 (Bartow County's 2027 dates)",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season",
+    "access": "Not stated. Bartow County's campground rules mention courtesy passes (8 a.m. to dark, none when the park is over 75% full) but don't say what they cover, so ask.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campsites have water and electric hookups.",
+    "notes": "The Corps of Engineers' page and map for the campground list the dump station. Bartow County runs the campground now, and its rules tell campers to empty gray water at the dump station. The phone above is the county's campground office. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "Bartow County, Georgia: Parks and Recreation, 2027 Updated Campground Info (Old Hwy 41 #3 May 1 to September 30; campground office phone; read twice Dec 31, 2026)",
+        "url": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: Old Highway 41 #3 Campground at Allatoona Lake (dump station; address; hookups; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/Old-Highway-41-3-Campground/"
+      },
+      {
+        "title": "Recreation.gov: Old Highway 41 #3 Campground map (dump station in the legend; revised January 2018; read Dec 31, 2026)",
+        "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71327_OHW3.pdf"
+      },
+      {
+        "title": "Bartow County, Georgia: Campground Rules, revised March 1, 2026 (cover all seven county-run lake campgrounds; gray water goes to the dump station; gates locked 10 p.m. to 7 a.m.; courtesy passes; read twice Dec 31, 2026)",
+        "url": "https://cms2.revize.com/revize/bartowcounty/Campground%20Rules%20revised%2003.01.2026.pdf?t=202603031746180&t=202603031746180"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: Old Highway 41 #3 area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-upper-stamp-creek",
+    "name": "Upper Stamp Creek Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "Bartow County Parks and Recreation, with the U.S. Army Corps of Engineers",
+    "kind": "corps",
+    "where": "Upper Stamp Creek Campground, Lake Allatoona, near White",
+    "address": "80 Chitwood Cove Road, White, GA 30184",
+    "highway": "",
+    "phone": "770-607-6245",
+    "website": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. Bartow County's 2027 season runs May 1 to September 30, Fridays through Mondays only.",
+    "season": "May 1 – September 30, Friday through Monday only (Bartow County's 2027 dates)",
+    "hours": "Gate open 7 a.m. to 10 p.m. in season",
+    "access": "Not stated. Bartow County's campground rules mention courtesy passes (8 a.m. to dark, none when the park is over 75% full) but don't say what they cover, so ask.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. Most of the campsites have water and electric hookups.",
+    "notes": "The Corps of Engineers' page and map for the campground list the dump station. Bartow County runs the campground now, and its rules tell campers to empty gray water at the dump station. The phone above is the county's campground office. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "Bartow County, Georgia: Parks and Recreation, 2027 Updated Campground Info (Upper Stamp Creek May 1 to September 30, Friday to Monday only; campground office phone; read twice Dec 31, 2026)",
+        "url": "https://www.bartowcountyga.gov/departments/parksandrecreation/index.php"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: Upper Stamp Campground at Allatoona Lake (dump station; address; hookups; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/Upper-Stamp-Campground/"
+      },
+      {
+        "title": "Recreation.gov: Upper Stamp Creek Campground map (dump station in the legend; revised January 2018; read Dec 31, 2026)",
+        "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71467_UPSC.pdf"
+      },
+      {
+        "title": "Bartow County, Georgia: Campground Rules, revised March 1, 2026 (cover all seven county-run lake campgrounds; gray water goes to the dump station; gates locked 10 p.m. to 7 a.m.; courtesy passes; read twice Dec 31, 2026)",
+        "url": "https://cms2.revize.com/revize/bartowcounty/Campground%20Rules%20revised%2003.01.2026.pdf?t=202603031746180&t=202603031746180"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: Upper Stamp Creek area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-victoria",
+    "name": "Victoria Campground dump stations (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "U.S. Army Corps of Engineers, then Cherokee County from January 1, 2027",
+    "kind": "corps",
+    "where": "Victoria Campground, Lake Allatoona, near Woodstock",
+    "address": "937 Victoria Landing Drive, Woodstock, GA 30189",
+    "highway": "I-575 Exit 11",
+    "phone": "770-928-8906",
+    "website": "https://www.recreation.gov/camping/campgrounds/232730",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists the campground as a seasonal closure and gives no reopening date. Recreation.gov says reservations stay closed until a partnership agreement is final.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10:30 p.m. in season",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump stations. The campground has drinking water.",
+    "notes": "Recreation.gov's photos show a two-sided dump station near the gatehouse, which you can enter from either end, and another near campsite 58. Cherokee County says it takes over this campground from the Corps on January 1, 2027, in phases, and will keep taking bookings on Recreation.gov. From I-575 Exit 11, go west on Sixes Road for 2.5 miles, turn left on Bells Ferry Road and follow the signs. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: Victoria area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Victoria Campground (photos of dump stations near the gatehouse and near campsite 58; reservations closed until the partnership agreement is final; gate hours; address; phone; directions from I-575 Exit 11; read twice Dec 31, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232730"
+      },
+      {
+        "title": "Cherokee County, Georgia: Highlights from the Oct. 20 Board of Commissioners meeting (the county takes over Sweetwater, Victoria and Payne campgrounds from January 1, 2027, in phases; the Corps keeps the land; bookings stay on Recreation.gov; Oct 22, 2026; read twice Dec 31, 2026)",
+        "url": "https://www.cherokeecountyga.gov/Communications/media.php?storyID=694"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-sweetwater",
+    "name": "Sweetwater Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "U.S. Army Corps of Engineers, then Cherokee County from January 1, 2027",
+    "kind": "corps",
+    "where": "Sweetwater Campground, Lake Allatoona, near Canton",
+    "address": "1400 Fields Chapel Road, Canton, GA 30114",
+    "highway": "",
+    "phone": "770-720-4025",
+    "website": "https://www.recreation.gov/camping/poi/232715",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The Corps' lake status page, updated Dec 29, 2026, lists the campground as a seasonal closure and gives no reopening date.",
+    "season": "Seasonal. No dates posted. The Corps showed it closed for the season on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10:30 p.m. in season",
+    "access": "No official page we've read says non-campers may use it, so plan on campers only.",
+    "fee": "No dump fee listed.",
+    "water": "A Recreation.gov photo shows a fresh-water fill at the dump station.",
+    "notes": "Cherokee County says it takes over this campground from the Corps on January 1, 2027, in phases. The county plans to keep bookings on Recreation.gov, but the site isn't taking any for Sweetwater right now. From I-575 Exit 16, take Highway 20 west and turn left on Fields Chapel Road. From I-75 Exit 290, take Highway 20 east and turn right on Fields Chapel Road. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: Sweetwater area and campground under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Sweetwater Campground overview (photos of the dump station and its fresh-water fill; phone; says it doesn't offer reservations through Recreation.gov; read Dec 31, 2026)",
+        "url": "https://www.recreation.gov/camping/poi/232715"
+      },
+      {
+        "title": "Recreation.gov: Sweetwater Campground (dump station photos; gate hours; address; directions from I-75 Exit 290 and I-575 Exit 16; a copy saved Oct 31, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232715"
+      },
+      {
+        "title": "U.S. Army Corps of Engineers, Mobile District: Sweetwater Campground at Allatoona Lake (dump station; address; campers and visitors register at the gatehouse; an undated saved copy, read Dec 31, 2026)",
+        "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/Sweetwater-Campground/"
+      },
+      {
+        "title": "Cherokee County, Georgia: Highlights from the Oct. 20 Board of Commissioners meeting (the county takes over Sweetwater, Victoria and Payne campgrounds from January 1, 2027, in phases; the Corps keeps the land; bookings stay on Recreation.gov; Oct 22, 2026; read twice Dec 31, 2026)",
+        "url": "https://www.cherokeecountyga.gov/Communications/media.php?storyID=694"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "usace-payne",
+    "name": "Payne Campground dump station (Lake Allatoona)",
+    "state": "georgia",
+    "region": "north",
+    "area": "Lake Allatoona",
+    "operator": "U.S. Army Corps of Engineers, then Cherokee County from January 1, 2027",
+    "kind": "corps",
+    "where": "Payne Campground, Lake Allatoona, near Acworth",
+    "address": "2495 Kellogg Creek Road, Acworth, GA 30102",
+    "highway": "I-75 Exit 277",
+    "phone": "678-721-6700",
+    "website": "https://www.recreation.gov/camping/campgrounds/232665",
+    "status": "closed",
+    "status_note": "The Corps' lake status page, updated Dec 29, 2026, says the campground is closed and gives no reopening date.",
+    "season": "Not posted. The Corps showed the campground closed on Dec 29, 2026.",
+    "hours": "Gate open 7 a.m. to 10:30 p.m. when the campground is open",
+    "access": "Recreation.gov doesn't say whether non-campers may use it.",
+    "fee": "No dump fee listed.",
+    "water": "Not stated for the dump station. The campground has drinking water.",
+    "notes": "Recreation.gov's photos show the dump station. Cherokee County says it takes over this campground from the Corps on January 1, 2027, in phases. From I-75 Exit 277, take Highway 92 east and turn left on Hunt Road, which becomes Kellogg Creek Road. The entrance is on the right after 2 miles. The phone above is the Corps' Allatoona Lake office. Open year-round on the same lake: Red Top Mountain State Park, off I-75 Exit 285, has a dump station.",
+    "sources": [
+      {
+        "title": "U.S. Army Corps of Engineers, Corps Lakes Recreation Operational Status (Allatoona Lake: Payne area and campground closed, with the note \"Campground closed\"; updated Dec 29, 2026; read Dec 31, 2026)",
+        "url": "https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA"
+      },
+      {
+        "title": "Recreation.gov: Payne Campground (dump station photos; gate hours; address; Allatoona Lake office phone; directions from I-75 Exit 277; a copy saved Dec 30, 2026)",
+        "url": "https://www.recreation.gov/camping/campgrounds/232665"
+      },
+      {
+        "title": "Cherokee County, Georgia: Highlights from the Oct. 20 Board of Commissioners meeting (the county takes over Sweetwater, Victoria and Payne campgrounds from January 1, 2027, in phases; the Corps keeps the land; bookings stay on Recreation.gov; Oct 22, 2026; read twice Dec 31, 2026)",
+        "url": "https://www.cherokeecountyga.gov/Communications/media.php?storyID=694"
+      }
+    ],
+    "last_checked": "2026-12-31"
   },
   {
     "id": "pilot-dalton-ga-421",
@@ -3484,7 +4030,7 @@
     "access": "It's a public travel stop. Pilot doesn't post rules for the dump, so ask inside.",
     "fee": "Not posted online. Ask inside.",
     "water": "Not stated on Pilot's page.",
-    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry. TA Madison, at the same exit, doesn't list an RV dump.",
+    "notes": "Pilot's store page shows only part of its amenity list. The RV Dump Station is in this store's full list of services on Pilot's other store pages (under Nearby Locations). The list also has RV fuel lanes, propane and laundry. TA Madison, at the same exit, doesn't list an RV dump, but Love's #781, 1 mile west at Exit 113, does.",
     "sources": [
       {
         "title": "Pilot Company: Pilot Travel Center #420, Madison, GA (address, I-20 Exit 114, phone, open 24 hours; no notices; read Dec 23 and Dec 25, 2026)",
