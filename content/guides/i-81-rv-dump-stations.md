@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-81
 lede: We found two truck stops on I-81 in Tennessee that list an RV dump, a 24-hour Love's at Exit 30 and a Pilot at Exit 4, where store work means you should call first. From Exit 30 to the Virginia line, about 45 miles, we haven't found one.
 summary: A 24-hour Love's at Exit 30, a Pilot at Exit 4 (call first), and no truck-stop dump we could find from Greeneville to Virginia.
-updated: 2026-12-30
+updated: 2027-01-01
 order: 2
 ---
 
@@ -20,8 +20,9 @@ Tennessee numbers its interstate exits by mile, so the gap between two exit numb
 
 - **Exit 4, White Pine:** Pilot #412 lists an RV dump station and is open 24 hours. A banner on its page says store and fuel work is underway and some amenities are temporarily unavailable, without saying which, so call first. Pilot #4596, also at Exit 4, doesn't list a dump.
 - **Exit 12, Morristown:** Panther Creek State Park has a campground dump station. The park's brochure sends you from Exit 12 onto Highway 160. That brochure is from 2021, and the park's current camping page hasn't loaded for us, so call the park before you exit.
+- **Morristown, on Cherokee Lake:** Hamblen County says its Cherokee Park campground, on Floyd Hall Drive, has dump stations near the campsites for its campers to use. The park is open 8 a.m. to 5 p.m. from November through March, but the county doesn't say whether the campground stays open all winter, so call first (423-586-0325).
 
-{{ stations('pilot-white-pine-412', 'tsp-panther-creek') }}
+{{ stations('pilot-white-pine-412', 'tsp-panther-creek', 'hamblen-cherokee-park') }}
 
 ## Morristown to Greeneville
 
@@ -39,7 +40,7 @@ The closest dump station we've verified is at a state park in Kingsport:
 
 - **Warriors' Path State Park:** the park lists a dump station among its amenities, but when we last read its page, on Nov 8, it didn't say where in the park the dump is or when it's open. Its reservation page said then that the main gate opens at 5 a.m. and closes at 10 p.m. Call the park first.
 - **Mile 75.3 southbound, Sullivan County:** TDOT's I-81 Welcome Center, at the Virginia end, has no dump station.
-- **Near Bristol, South Holston Lake:** two Cherokee National Forest campgrounds have dump stations, but neither helps this winter. [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak) is closed for the season with its dump winterized, and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice after Hurricane Helene.
+- **Near Bristol, South Holston Lake:** three campgrounds have dump stations, but none helps this winter. Sullivan County's [Observation Knob Park]({{ url('/tennessee/') }}#sullivan-observation-knob) lists two and is closed until April. In Cherokee National Forest, [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak) is closed for the season with its dump winterized, and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice after Hurricane Helene.
 
 {{ station('tsp-warriors-path') }}
 
@@ -64,7 +65,7 @@ Our [I-40 guide]({{ url('/guides/i-40-rv-dump-stations/') }}) goes exit by exit 
 
 - **Rest areas won't help.** TDOT says none of its Welcome Centers or rest areas has a dump station. On I-81, that includes the rest areas at mile 2 (southbound, Jefferson County), mile 38 (northbound) and mile 41 (southbound) in Greene County, and the Welcome Center at mile 75.3 (southbound) in Sullivan County. TDOT also limits parking at them to two hours, with no overnight parking. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Ask about the fee.** Love's and Pilot don't post dump prices online, so ask inside before you pull up.
-- **Driving in winter?** The Love's and Pilot stops are open 24 hours. Panther Creek's only "year-round" note is in its 2021 brochure, and Warriors' Path posts no season for its dump, so call the parks first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Driving in winter?** The Love's and Pilot stops are open 24 hours. Panther Creek's only "year-round" note is in its 2021 brochure, and Warriors' Path and Cherokee Park post no season for their dumps, so call the parks first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted exit.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
@@ -83,6 +84,8 @@ On Dec 26, 2026, we re-read Love's #787's page and Pilot's pages for #412 and #4
 On Dec 28, 2026, we re-read Love's #796's page and the Petro's Watt Road page, with no changes, and added Love's #306 at I-40 Exit 412. Love's Dec 14 news release about that store's rebuild lists an RV dump, but its store page, read twice, doesn't, so its card says call first.
 
 On Dec 30, 2026, we re-read Love's #306 page. It still lists RV hookups but no RV dump, so its card still says call first.
+
+On Jan 1, 2027, we added two county campgrounds from their own pages: Hamblen County's Cherokee Park in Morristown (a copy of its page saved Dec 31) and Sullivan County's Observation Knob Park near Bristol.
 
 ## Sources
 
@@ -109,4 +112,6 @@ On Dec 30, 2026, we re-read Love's #306 page. It still lists RV hookups but no R
 - TravelCenters of America, *Petro Glade Spring #0372* (Virginia, I-81 Exit 29; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/va/petro-glade-spring/>
 - Recreation.gov, *Little Oak Campground* (closed for the season; dump station winterized; a copy saved Dec 24, 2026): <https://www.recreation.gov/camping/campgrounds/122240>
 - Recreation.gov, *Jacobs Creek Campground (TN)* (closed until further notice; read Dec 25, 2026), and USDA Forest Service, *Jacobs Creek Recreation Area* (trailer dump station; a copy saved Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/10128487> and <https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area>
+- Hamblen County, Tennessee, *Cherokee Park*, Morristown (dump stations near the campsites, for campers; park hours; rates; address; phone; a copy saved Dec 31, 2026, read three times): <https://hamblencountytn.gov/cherokee-park/>
+- Observation Knob Park, run by Sullivan County, near Bristol (two dump stations; open April through October; on TVA land on South Holston Lake; address and phone; read Jan 1, 2027, the first two pages twice): <https://observationknob.com/seasonal-camping-rates-1>, <https://observationknob.com/> and <https://observationknob.com/about-us>
 </div>

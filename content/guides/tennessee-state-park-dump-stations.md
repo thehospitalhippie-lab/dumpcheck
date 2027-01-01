@@ -41,7 +41,7 @@ Our [Memphis and West Tennessee guide]({{ url('/guides/memphis-rv-dump-stations/
 
 ## Closed for renovations or repairs
 
-Standing Stone's campground is still closed, and the park expects the work to last until late 2026. We'll update this listing as soon as the park says the campground has reopened.
+When we last read its page, on Nov 9, Standing Stone's campground was closed, and the park expected the work to last until late 2026. As of Jan 1, 2027, the park's page won't load for us and we haven't found a notice that the campground has reopened, so call the park before you go.
 
 {{ station('tsp-standing-stone') }}
 
@@ -49,7 +49,7 @@ Five more parks have campgrounds closed for renovations or repairs:
 
 - **Pickett CCC Memorial:** the camping page lists a dump station, but the park says the campground is closed for renovations to the bathhouse and campground. No reopening date is posted.
 - **Cove Lake:** the park says a newly renovated campground opens in 2027.
-- **Norris Dam:** the East and West campgrounds are closed for renovation, and the park still says it plans to reopen them in 2026. Its camping page doesn't list a dump station.
+- **Norris Dam:** when we last read its camping page, on Nov 9, the East and West campgrounds were closed for renovation, and the park planned to reopen them in 2026. The page doesn't list a dump station.
 - **Pickwick Landing:** the camping page lists a dump station in the Main Campground, but the park says that campground is still closed after weather damage, with renovations coming. No reopening date is posted. The Bruton Branch Campground is open, but the park doesn't list a dump station there.
 - **Nathan Bedford Forrest:** the camping page lists a dump station at the Happy Hollow Campground, which is closed for structural renovations. The park expects to reopen it in early 2027.
 

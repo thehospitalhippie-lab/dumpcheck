@@ -6,7 +6,7 @@ kind: guide
 eyebrow: How-to
 lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
 summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
-updated: 2026-12-25
+updated: 2027-01-01
 order: 6
 ---
 
@@ -65,7 +65,7 @@ Some do, and many official pages don't post a price. The Park Service lists no f
 
 ### Can I use a campground's dump if I'm not camping there?
 
-Often the official page doesn't say. Hamilton County says Chester Frost Park's dump stations are for campers only. In Big South Fork, the Park Service charges non-campers $5 per vehicle to use a dump station, so you can dump there without a campsite. The Smokies, Corps of Engineers and Tennessee State Parks pages we've read don't say either way. Clarksville RV Resort, a private park off I-24 Exit 1, says the public can dump there for $15 (see our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }})). Call the campground before you pull in.
+Often the official page doesn't say. Hamilton County says Chester Frost Park's dump stations are for campers only, and Hamblen and Decatur counties describe the ones at Cherokee Park and Beech Bend Park as for campers. In Big South Fork, the Park Service charges non-campers $5 per vehicle to use a dump station, so you can dump there without a campsite. The Smokies, Corps of Engineers and Tennessee State Parks pages we've read don't say either way. Clarksville RV Resort, a private park off I-24 Exit 1, says the public can dump there for $15 (see our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }})). Call the campground before you pull in.
 
 ### How full should the black tank be before I empty it?
 
@@ -77,7 +77,7 @@ Not in a state park. Tennessee's state park rules, from the Department of Enviro
 
 ### Are dump stations open in winter?
 
-Some are. Of the Tennessee stations we list, 22 say they're open all winter, mostly 24-hour truck stops. Eleven campground dumps are closed for the season, from Cosby and Look Rock in the Smokies to TVA's campgrounds at Douglas Dam. Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) has the full list.
+Some are. Of the Tennessee stations we list, 22 say they're open all winter, mostly 24-hour truck stops. Twelve campground dumps are closed for the season, from Cosby and Look Rock in the Smokies to TVA's campgrounds at Douglas Dam. Our [winter guide]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}) has the full list.
 
 Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}).
 

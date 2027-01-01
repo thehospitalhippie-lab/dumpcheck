@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Cookeville and the Upper Cumberland
 lede: One truck stop near Cookeville lists an RV dump, the 24-hour Love's in Baxter at I-40 Exit 280. The lake and state park campgrounds around town have dumps too, but most don't say whether they're open this winter, so call first.
 summary: Love's in Baxter around the clock, plus the Corps lake campgrounds and state parks around Cookeville.
-updated: 2026-12-30
+updated: 2027-01-01
 order: 5
 ---
 
@@ -81,11 +81,11 @@ Recreation.gov doesn't say whether the day-use fee covers a stop to dump, so cal
 
 ## State parks: Rock Island and Standing Stone
 
-**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Dec 30, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
+**Rock Island State Park**, southwest of Sparta: when we last read its camping page, on Nov 9, the park said the Main Campground, where the dump station is, is open year-round. Its tent-only area closes Nov 2 to Mar 15. The park's brochure routes you in from I-40 Exit 288 in Cookeville or from I-24 Exit 111. The Tennessee State Parks website hasn't loaded for us on any night since Nov 29, through Jan 1, 2027, so call the park (931-837-4770) before you drive out, especially in a hard freeze.
 
 {{ station('tsp-rock-island') }}
 
-**Standing Stone State Park**, in Hilham near Livingston: the campground, where the dump station is, has been closed for renovations since July 7, 2025. When we last read the park's page, on Nov 9, it expected the work to last until late 2026. Its page returned an error again on Dec 12, and we found no reopening notice. We'll update the card as soon as the park says the campground has reopened.
+**Standing Stone State Park**, in Hilham near Livingston: the campground, where the dump station is, has been closed for renovations since July 7, 2025. When we last read the park's page, on Nov 9, it expected the work to last until late 2026. That date has passed, but its page returned an error again on Jan 1, 2027, and we found no reopening notice. Call the park (931-823-6347) before you go.
 
 {{ station('tsp-standing-stone') }}
 
@@ -110,7 +110,7 @@ Private RV parks and campgrounds around Cookeville are on our list too. We'll ad
 - **Call ahead.** Ask if the campground is open, if the dump is working, whether there's a fee and whether you can use it when you aren't camping there. Each card has the number.
 - **Ask about the fee.** Love's doesn't post dump prices online. The Corps pages list $3 to $5 fees for day use and visitors of campers, but no dump fee. Bring a card: Long Branch and Floating Mill say payments are by credit card only, and the day-use pay stations at Lillydale and Obey River take only credit cards.
 - **Mind the gates at Dale Hollow.** They're closed from 10 p.m. to 6 a.m.
-- **Traveling in winter?** Love's in Baxter is open 24 hours, all year. Of the campgrounds here, only Rock Island's page (as of Nov 9) says the campground with the dump is open year-round. Edgar Evins said on Nov 8 that it keeps about 20 sites open. Call either park first. Farther east, west of Oneida, the Park Service says Big South Fork's Bandy Creek and Station Camp campgrounds are open year-round and have dump stations (Bandy Creek as of Dec 19, Station Camp as of Dec 22), and its fee page charges non-campers $5 per vehicle to dump (Dec 22). See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Traveling in winter?** Love's in Baxter is open 24 hours, all year. Of the campgrounds here, only Rock Island's page (as of Nov 9) says the campground with the dump is open year-round. Edgar Evins said on Nov 8 that it keeps about 20 sites open. Call either park first. Farther east, west of Oneida, the Park Service says Big South Fork's Bandy Creek and Station Camp campgrounds are open year-round and have dump stations (Bandy Creek as of Jan 1, 2027, Station Camp as of Dec 22), and its fee page charges non-campers $5 per vehicle to dump (Dec 22). See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. That includes the Smith County Welcome Center (I-40 mile 267) and the two Cumberland County rest areas near Crossville (miles 324 and 327). More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **More lakes:** our [Corps lakes guide]({{ url('/guides/corps-lake-dump-stations/') }}) has every Corps campground we've checked in Middle Tennessee.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
@@ -134,6 +134,8 @@ On Dec 26, 2026, we re-read Love's Mt. Juliet page; its limited-services notice 
 On Dec 28, 2026, we re-read Love's Baxter page and the Petro's Watt Road page. Both still list an RV dump, with no notices. Rock Island's camping page and its 2026 brochure on the Tennessee State Parks website returned errors again, and Bandy Creek's page came back as the same saved copy from Dec 19.
 
 On Dec 30, 2026, we re-read Recreation.gov's pages for five of the six Corps campgrounds: Long Branch, Floating Mill, Salt Lick Creek, Lillydale and Obey River. Each still lists its dump station and posts no season. Salt Lick Creek and Obey River loaded at their overview pages, and Lillydale at its campsites tab, because their usual addresses came back as saved copies. Willow Grove's two pages came back only as saved copies, from Dec 24 and Dec 22. The Tennessee State Parks website still returned errors, and Big South Fork's Bandy Creek and Station Camp pages came back as saved copies.
+
+On Jan 1, 2027, we re-read the Park Service's Bandy Creek page, which loaded fresh: the campground is still open year-round, with its dump station near the registration kiosk. Standing Stone's and Rock Island's camping pages on the Tennessee State Parks website still returned errors, and a search of the state's own sites turned up no notice that Standing Stone has reopened.
 
 ## Sources
 
@@ -170,7 +172,7 @@ On Dec 30, 2026, we re-read Recreation.gov's pages for five of the six Corps cam
 - Tennessee State Parks, *Cumberland Mountain Camping* (no dump station listed; read Nov 10, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/cumberland-mountain>
 - Tennessee State Parks, *Fall Creek Falls Camping* (no dump station listed; 107 sites with sewer hookups; read Nov 9, 2026 at the park's older camping address, which serves the current page): <https://tnstateparks.com/parks/campground/fall-creek-falls>
 - City of Crossville, *Services*, Meadow Park Lake (campground April 1 to Nov 30; 11 sites, six of them for RVs; no dump station mentioned; read twice Dec 12, 2026): <https://crossvilletn.gov/?p=238>
-- National Park Service, *Bandy Creek Campground*, Big South Fork (dump station near the registration kiosk; open year-round; read Dec 2, 2026, and at www.nps.gov Dec 19): <https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm> and <https://www.nps.gov/biso/planyourvisit/bandycreekcampground.htm>
+- National Park Service, *Bandy Creek Campground*, Big South Fork (dump station near the registration kiosk; open year-round; read Dec 2, 2026, and at www.nps.gov Dec 19 and Jan 1, 2027): <https://home.nps.gov/biso/planyourvisit/bandycreekcampground.htm> and <https://www.nps.gov/biso/planyourvisit/bandycreekcampground.htm>
 - National Park Service, *Station Camp Campground*, Big South Fork (dump station; open year-round; read Dec 2, 2026, and at www.nps.gov Dec 19 and Dec 22): <https://home.nps.gov/biso/planyourvisit/station-camp-campground.htm> and <https://www.nps.gov/biso/planyourvisit/station-camp-campground.htm>
 - National Park Service, *Pay.Gov General Use Fees*, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; last updated Dec 12, 2026; read twice Dec 18, 2026, and again Dec 22 at www.nps.gov): <https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm> and <https://www.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; Smith County Welcome Center at I-40 mile 267; Cumberland County rest areas at miles 324.4 and 326.6; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table twice on Dec 12 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>

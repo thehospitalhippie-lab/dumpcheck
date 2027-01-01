@@ -5,14 +5,14 @@ path: /guides/chattanooga-rv-dump-stations/
 kind: guide
 nav: Chattanooga
 eyebrow: Chattanooga area
-lede: Two 24-hour Love's stops out on the interstates and three campgrounds closer to town, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
+lede: Two 24-hour Love's stops out on the interstates, three campgrounds closer to town and two on Nickajack Lake, all checked against official pages. We haven't found a truck stop in Chattanooga itself that lists a dump.
 summary: Love's at Jasper and Charleston around the clock, plus Chester Frost Park, Camp Jordan and Harrison Bay campgrounds.
-updated: 2026-12-28
+updated: 2027-01-01
 order: 5
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** The closest 24-hour dumps we've verified are two Love's Travel Stops outside town: **#490 in Jasper** (I-24 Exit 158), west on I-24, and **#364 in Charleston** (I-75 Exit 33), northeast on I-75. Both list RV Dump Service. Closer in, three campgrounds have dump stations: Hamilton County's **Chester Frost Park** in Hixson (open year-round, but for campers only), the City of East Ridge's **Camp Jordan Park**, and **Harrison Bay State Park** in Harrison. Camp Jordan and Harrison Bay don't post a season or say whether you can dump if you aren't camping, so call them first.
+**Quick answer:** The closest 24-hour dumps we've verified are two Love's Travel Stops outside town: **#490 in Jasper** (I-24 Exit 158), west on I-24, and **#364 in Charleston** (I-75 Exit 33), northeast on I-75. Both list RV Dump Service. Closer in, three campgrounds have dump stations: Hamilton County's **Chester Frost Park** in Hixson (open year-round, but for campers only), the City of East Ridge's **Camp Jordan Park**, and **Harrison Bay State Park** in Harrison. Camp Jordan and Harrison Bay don't post a season or say whether you can dump if you aren't camping, so call them first. West of town near Jasper, Marion County's tourism site lists dump stations at two Nickajack Lake campgrounds, **Marion County Park** and **Shellmound**. Call them first too.
 </div>
 
 ## Open around the clock: two Love's stops
@@ -46,6 +46,15 @@ Tennessee State Parks says the Main Campground at Harrison Bay, northeast of tow
 
 {{ station('tsp-harrison-bay') }}
 
+## Nickajack Lake, near Jasper: call first
+
+Marion County's tourism site says two campgrounds on Nickajack Lake, west of Chattanooga, have dump stations. It doesn't post a season or a fee for either one, or say whether you can dump if you aren't camping there.
+
+- **Marion County Park**, on US-41 in Jasper, is run by the county. RV sites have water and electric hookups but no sewer, and the site says it takes rigs up to 43 feet. The county's main website describes the campground without mentioning a dump, so ask about it when you call (423-942-6653).
+- **Shellmound Campground** is on TVA land at Nickajack Dam, on TVA Road, the same road as the Jasper Love's. Sites are first come, first served, with a 60-foot limit on rig length. Call 423-942-9857.
+
+{{ stations('marion-county-park', 'shellmound-campground') }}
+
 ## Coming in on I-24 from Nashville
 
 Two truck stops on I-24 between Nashville and Chattanooga list an RV dump, both 24-hour Love's stops: Hillsboro (Exit 117) and Jasper (Exit 158). Tennessee numbers its exits by mile, so it's about 55 miles from Antioch (Exit 62) to Hillsboro, and 41 more to Jasper.
@@ -76,8 +85,8 @@ TDOT calls part of US 27 in Chattanooga I-124. We found no truck-stop dump on it
 
 ## Before you go
 
-- **Ask about the fee.** Love's doesn't post dump prices online. Hamilton County posts no separate dump fee at Chester Frost Park, but you have to be camping there. East Ridge and Tennessee State Parks don't post one for Camp Jordan or Harrison Bay.
-- **Traveling in winter?** The Love's stops are open 24 hours, all year, and Hamilton County says Chester Frost's campground is open year-round. Camp Jordan and Harrison Bay don't post dates, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Ask about the fee.** Love's doesn't post dump prices online. Hamilton County posts no separate dump fee at Chester Frost Park, but you have to be camping there. East Ridge and Tennessee State Parks don't post one for Camp Jordan or Harrison Bay, and Marion County doesn't give one for the Nickajack Lake campgrounds.
+- **Traveling in winter?** The Love's stops are open 24 hours, all year, and Hamilton County says Chester Frost's campground is open year-round. Camp Jordan, Harrison Bay and the two Nickajack Lake campgrounds don't post dates, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
@@ -93,6 +102,8 @@ On Dec 16 we checked I-124. A TDOT release from March 2024 calls the road "I-124
 On Dec 24 we re-read Love's Jasper page, Hamilton County's Chester Frost Park pages and the City of East Ridge's two Camp Jordan pages, with no changes, and the Tennessee State Parks website still didn't load.
 
 On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee State Parks website still didn't load. On Dec 28 we re-read Love's Charleston and Loudon pages: both still list RV Dump Service, with the store open 24 hours and no notice.
+
+On Jan 1, 2027, we added Marion County Park and Shellmound Campground from Marion County's tourism site, whose camping page we read twice. The county's main website, read from saved copies, has Marion County Park's campground and its 2023 rates but no dump station. The Tennessee State Parks website still didn't load.
 
 ## Sources
 
@@ -123,4 +134,6 @@ On Dec 26 we re-read Love's Hillsboro page, with no changes, and the Tennessee S
 - Tennessee State Parks, *Old Stone Fort Camping* (dump station open year-round; read Nov 9, 2026): <https://tnstateparks.com/parks/old-stone-fort/camping>
 - Tennessee Department of Transportation, *Welcome Center & Rest Areas*, on TDOT's new website (no dump stations at any Welcome Center or rest area; table by route and mile; in Hamilton County, Welcome Centers on I-24 and I-75 near the Georgia line; none on I-124; read Dec 20, 2026, and again Dec 21 (a copy saved Dec 18); we read the same table on Dec 16 at its old tn.gov address): <https://mytdot.tn.gov/public/travel/welcome-centers-and-rest-areas/>
 - Tennessee Department of Transportation, *TDOT Awards I-124 (US 27) Landscaping Project in Hamilton County* (March 26, 2024; project on US 27 from 6th Street to Riverfront Parkway; read Dec 16, 2026): <https://tn.gov/tdot/news/2024/3/26/tdot-awards-i-124--us-27--landscaping-project-in-hamilton-county.html>
+- Marion County Tourism, *Camping and RV Parks in Marion County* (dump stations on site at Marion County Park and Shellmound Campground; hookups; addresses; phones; read twice Jan 1, 2027): <https://visitmarioncountytn.com/places-to-stay/camping-rvs/>
+- Marion County, Tennessee, *Outdoors* (Marion County Park's campground; no dump station mentioned) and the county's 2023 post on campground booking (rates for November through April and May through October), both saved copies of unknown date, read Jan 1, 2027: <https://marioncountytn.net/outdoors> and <https://marioncountytn.net/news/2023/1/31/marion-county-park-booking-day-happening-feb-4>
 </div>

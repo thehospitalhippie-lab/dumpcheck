@@ -5,9 +5,9 @@ path: /guides/memphis-rv-dump-stations/
 kind: guide
 nav: Memphis
 eyebrow: Memphis and West Tennessee
-lede: Four 24-hour Love's stops and seven state park campgrounds, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240. We found none on I-55 or I-269.
+lede: Four 24-hour Love's stops, seven state park campgrounds and a county campground on the Tennessee River, all checked against official pages. In Memphis itself, the only truck-stop dump we've found is the Love's on I-240. We found none on I-55 or I-269.
 summary: Love's in Memphis, Jackson, Holladay and Dyersburg around the clock, plus T.O. Fuller, Meeman-Shelby and five more state parks.
-updated: 2026-12-28
+updated: 2027-01-01
 order: 5
 ---
 
@@ -68,6 +68,12 @@ Paris Landing State Park, on Kentucky Lake near Buchanan, has a dump station in 
 
 {{ station('tsp-paris-landing') }}
 
+## Tennessee River: Beech Bend Park, near Parsons
+
+Decatur County's website says its Beech Bend Park campground, on the Tennessee River five miles east of Parsons, has a dump station with water for its motorhome and RV campers. The county doesn't post a season, though the county's chamber of commerce lists the campground as open year-round. If you aren't camping there, call or text first: 731-733-4087.
+
+{{ station('decatur-beech-bend') }}
+
 ## Coming in on I-40 from Nashville
 
 West of Nashville, the first truck-stop dump we've found on I-40 is Love's at Holladay (Exit 126), and the last one before Memphis is Love's at Jackson (Exit 87). In Memphis, the Love's is on I-240.
@@ -114,7 +120,7 @@ We'll add Pickwick Landing's and Nathan Bedford Forrest's dump stations when the
 
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its Welcome Centers or rest areas has a dump station. That includes the two Welcome Centers in Memphis, on I-40 at Riverside Drive and on I-55 northbound near the Mississippi line. TDOT also limits parking there to two hours, with no overnight parking. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Ask about the fee.** Love's doesn't post dump prices online, and Tennessee State Parks didn't post a dump fee for any of these parks when we last read their pages.
-- **Traveling in winter?** The four Love's stops are open 24 hours, all year. The West Tennessee state parks didn't post winter dates for their dumps when we last read their pages, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
+- **Traveling in winter?** The four Love's stops are open 24 hours, all year. The West Tennessee state parks didn't post winter dates for their dumps when we last read their pages, and Decatur County doesn't post any for Beech Bend Park, so call first. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}). For every park we list across the state, see our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}).
 
@@ -124,9 +130,11 @@ We read the Love's store pages for Memphis, Jackson, Holladay and Dyersburg on D
 
 For I-55, I-269 and I-155, we used the chains' own lists on Dec 16. Love's list of its locations (a copy saved Dec 15) still names 19 Tennessee travel stops, with #344 the only one in Memphis and #641 the only one in Dyersburg. Pilot's directory of its Tennessee locations (a copy saved Nov 3) lists 25 Pilot, Flying J and ONE9 stores in 22 cities; the only West Tennessee ones are on I-40, at Mason, Jackson and Holladay. Searches of Pilot's site found no Tennessee store in Arlington, Bartlett, Collierville, Lakeland, Millington, Covington, Ripley, Dyersburg or Newbern, and Pilot's West Memphis, Ark., page (a copy saved Dec 8) still names Mason as its only nearby Tennessee store. TA and Petro's list of 11 Tennessee locations (read Dec 14) has none in Memphis or Dyersburg. TDOT's table of Welcome Centers and rest areas (updated May 28, 2026; read Dec 16) lists one Welcome Center on I-55 and one on I-155, none on I-240 or I-269, and says none has a dump station. TDOT's West Tennessee construction report for Oct 21–28, 2026 (a copy saved Oct 29) puts I-269 work in Fayette County and calls Exit 13 on I-155 the SR-78 exit, and its September 2025 Shelby County paving plan lists I-269 among the county's interstates.
 
-The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27 (most recently Dec 28), so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
+The Tennessee State Parks website didn't load for us on Dec 5, or on any night we've tried since Nov 27 (most recently Jan 1, 2027), so the state park notes come from our last reads of each park's page, from Nov 7 to Nov 10. Each note gives its date. The park system's reservation page for Meeman-Shelby Forest did load on Dec 5. We read TDOT's Welcome Centers and rest areas page on Dec 5 too.
 
 On Dec 25, 2026, we read Pilot's pages for West Memphis, Arkansas, and Olive Branch, Mississippi, the Petro page for West Memphis, and the operator's page for TVA's Pickwick Dam Campground.
+
+On Jan 1, 2027, we added Beech Bend Park from Decatur County's own website (read twice), its booking page and the county chamber of commerce's listing.
 
 ## Sources
 
@@ -167,4 +175,7 @@ On Dec 25, 2026, we read Pilot's pages for West Memphis, Arkansas, and Olive Bra
 - TravelCenters of America, *Petro W. Memphis #0311* (Arkansas, I-40 Exit 280/I-55 Exit 4; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/ar/petro-w-memphis/>
 - Go Camp Tennessee, *Pickwick Dam Campground* (dump station free for campers; season March 15 to Nov 15; read Dec 25, 2026): <https://gocamptennessee.com/pickwick-dam-campground/>
 - Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
+- Decatur County, Tennessee, *Attractions* (Beech Bend Park's dump station with water for motorhome and RV campers; hookups; phone; read twice Jan 1, 2027): <https://decaturcountytn.gov/attractions/>
+- Campspot, *Beech Bend Park* booking page (dump station; address; nightly rates; read Jan 1, 2027): <https://www.campspot.com/park/beech-bend-park-decaturville-tn>
+- Decatur County Chamber of Commerce, *Beech Bend Campground* (open year-round; read twice Jan 1, 2027): <https://decaturcountytennessee.org/beech-bend-campground/>
 </div>

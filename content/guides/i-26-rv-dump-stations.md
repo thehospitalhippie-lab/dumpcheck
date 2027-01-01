@@ -6,7 +6,7 @@ kind: guide
 eyebrow: Tennessee · I-26
 lede: We found no truck stop on I-26 in Tennessee that lists an RV dump, and its two Welcome Centers don't have one. The nearest truck-stop dump is a 24-hour Love's on I-81 at Exit 30, 27 miles from where I-26 meets I-81.
 summary: No truck-stop dump on I-26 itself. A 24-hour Love's 27 miles away on I-81, a forest campground near Erwin, and two state parks to call first.
-updated: 2026-12-26
+updated: 2027-01-01
 order: 2
 ---
 
@@ -54,9 +54,13 @@ Roan Mountain State Park, on Highway 143 in Roan Mountain, has a dump station at
 
 If you take I-81 North from I-26 toward Bristol, we haven't found a truck stop in Tennessee on that stretch that lists an RV dump. The first one we found in Virginia is Flying J #754 at Exit 77 in Wytheville. TDOT's I-81 Welcome Center, at mile 75.3 near the state line, doesn't have one.
 
+## Near Bristol: closed for now
+
+Three campgrounds on South Holston Lake have dump stations, but none is open this winter. Sullivan County's [Observation Knob Park]({{ url('/tennessee/') }}#sullivan-observation-knob) lists two and is open April through October. [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak), in Cherokee National Forest, is closed for the winter, and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice.
+
 ## Not on our list yet
 
-Near Bristol, two national forest campgrounds on South Holston Lake have dump stations, but [Little Oak]({{ url('/tennessee/') }}#usfs-little-oak) is closed for the winter and [Jacobs Creek]({{ url('/tennessee/') }}#usfs-jacobs-creek) is closed until further notice. Crowd-sourced lists also name private RV parks near Kingsport, Bristol, Elizabethton and Erwin. We haven't confirmed any of those on an official page, so they're not here.
+Crowd-sourced lists also name private RV parks near Kingsport, Bristol, Elizabethton and Erwin. We haven't confirmed any of those on an official page, so they're not here.
 
 ## Before you pull off
 
@@ -79,6 +83,8 @@ We checked the chains that post their amenities online. A truck stop that doesn'
 On Dec 25, 2026, we added Rock Creek, Little Oak and Jacobs Creek from Recreation.gov and the Forest Service. Recreation.gov and the Forest Service give different I-26 exit numbers for Rock Creek (34 and 36), so we give the road names instead.
 
 On Dec 26, 2026, we re-read Love's #787's page and Pilot's #412 page, with no changes. #412's store work notice is still up.
+
+On Jan 1, 2027, we added Sullivan County's Observation Knob Park, near Bristol, from the park's own pages.
 
 ## Sources
 
@@ -107,4 +113,5 @@ On Dec 26, 2026, we re-read Love's #787's page and Pilot's #412 page, with no ch
 - Recreation.gov, *Little Oak Campground* (closed for the season; dump station winterized; a copy saved Dec 24, 2026): <https://www.recreation.gov/camping/campgrounds/122240>
 - Recreation.gov, *Jacobs Creek Campground (TN)* (closed until further notice; read Dec 25, 2026), and USDA Forest Service, *Jacobs Creek Recreation Area* (trailer dump station; a copy saved Dec 17, 2026): <https://www.recreation.gov/camping/campgrounds/10128487> and <https://www.fs.usda.gov/r08/cherokee/recreation/jacobs-creek-recreation-area>
 - Pilot Company, Flying J #754 (Wytheville, Virginia, I-81 Exit 77; open 24 hours; phone) and Flying J #750's page in Max Meadows (its Nearby Locations list gives #754's services, including RV Dump Station), both read Dec 25, 2026: <https://pilotcompany.com/locations/us/va/wytheville/3249-chapman-rd> and <https://pilotcompany.com/locations/us/va/max-meadows/139-factory-outlet-dr>
+- Observation Knob Park, run by Sullivan County, near Bristol (two dump stations; open April through October; on TVA land on South Holston Lake; address and phone; read Jan 1, 2027, the first two pages twice): <https://observationknob.com/seasonal-camping-rates-1>, <https://observationknob.com/> and <https://observationknob.com/about-us>
 </div>

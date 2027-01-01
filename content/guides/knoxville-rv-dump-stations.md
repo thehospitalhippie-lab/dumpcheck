@@ -7,7 +7,7 @@ nav: Knoxville
 eyebrow: Knoxville area
 lede: One truck stop in Knoxville lists an RV dump, the Petro at the Watt Road exit. Two 24-hour Love's stops and a Pilot are out on I-75, I-40 and I-81, and a rebuilt Love's at Dandridge may have one. Most campground dumps nearby are closed or call-first this winter. The exceptions are Yarberry, near Lenoir City, and Cades Cove in the Smokies.
 summary: The Petro at Watt Road, 24-hour Love's at Loudon and Newport, a year-round campground dump near Lenoir City, and which lake campgrounds are closed.
-updated: 2026-12-30
+updated: 2027-01-01
 order: 5
 ---
 
@@ -68,6 +68,18 @@ Anderson County's park system lists two dump stations at Anderson County Park, o
 
 {{ station('anderson-county-park') }}
 
+### Cherokee Park, Morristown: call first
+
+Hamblen County says the campground at Cherokee Park, on Cherokee Lake northeast of Knoxville, has dump stations near the campsites for its campers to use. RV sites have water and electric hookups and cost $35 a day, or $45 with lake access. The park is open 8 a.m. to 5 p.m. from November through March, but the county doesn't say whether the campground stays open all winter. Call the campground (423-586-0325) before you go.
+
+{{ station('hamblen-cherokee-park') }}
+
+### Notchy Creek, Tellico Lake: call first
+
+Notchy Creek Campground is in Vonore, southwest of Knoxville. Its website and its booking page both list a dump station, but neither posts a season or says whether you can dump if you aren't camping there. The Tellico Reservoir Development Agency, which manages it, reported winter campers in 2024 at its other two campgrounds (Toqua and Lotterdale Cove) but doesn't mention any here, so call 423-884-6280 first.
+
+{{ station('trda-notchy-creek') }}
+
 ### TVA campgrounds: closed until March 15
 
 TVA says its six dam campgrounds are open March 15 to Nov 15. Their operator's site, Go Camp Tennessee, says these three have dump stations for campers:
@@ -89,7 +101,7 @@ TVA says its six dam campgrounds are open March 15 to Nov 15. Their operator's s
 
 {{ stations('tsp-panther-creek', 'tsp-indian-mountain') }}
 
-The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Dec 30, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
+The Tennessee State Parks website hasn't loaded for us on any night we've tried since Nov 29, through Jan 1, 2027, so these notes come from our last reads of each park's page, with dates. Our [state park guide]({{ url('/guides/tennessee-state-park-dump-stations/') }}) has every park we've checked.
 
 ### Heading to the Smokies?
 
@@ -103,7 +115,7 @@ Private RV parks and KOAs around Knoxville are on our list too. We'll add one on
 
 ## Before you go
 
-- **Ask about the fee.** Love's, Pilot and Petro don't post dump prices online. Anderson County doesn't post a dump fee either.
+- **Ask about the fee.** Love's, Pilot and Petro don't post dump prices online. Anderson and Hamblen counties don't post a dump fee either.
 - **Traveling in winter?** The Love's stops are open 24 hours, all year, and the Petro sells fuel 24/7. Yarberry and Cades Cove are the only campgrounds in this guide whose current pages say they're open all winter; Panther Creek's year-round note is in a 2021 brochure. See [which Tennessee dump stations stay open in winter]({{ url('/guides/winter-rv-dump-stations-tennessee/') }}).
 - **Rest areas won't help.** The Tennessee Department of Transportation says none of its rest areas or Welcome Centers has a dump station. More in our [rest-area guide]({{ url('/guides/tennessee-rest-area-dump-stations/') }}).
 - **Call ahead if you're nearly full.** A dump can be closed for repairs, and a quick call saves a wasted trip.
@@ -126,6 +138,8 @@ On Dec 26, 2026, we re-read Love's Mosheim page and Pilot's two White Pine pages
 On Dec 28, 2026, we added Love's #306 in Dandridge. Love's Dec 14 news release about the store's rebuild lists an RV dump; the store's own page, read twice, lists RV hookups and RV-friendly parking but no RV dump, so its card says call first. Love's list of its locations, in a copy saved late on Dec 27, doesn't include the Dandridge store yet. The same night we re-read the Petro's page, Love's pages for Loudon, Newport and Baxter, Anderson County Park's page and Recreation.gov's Cades Cove page. Nothing on them had changed. The Park Service's Frontcountry Camping page came back as a copy saved Dec 27, with the same dump list, and the Tennessee State Parks website still returned an error.
 
 On Dec 30, 2026, we re-read Love's #306 page in Dandridge. It still lists RV hookups and RV-friendly parking but no RV dump, with the store open 24 hours and no notice, so its card still says call first. The Tennessee State Parks website still returned an error.
+
+On Jan 1, 2027, we added two campgrounds: Hamblen County's Cherokee Park in Morristown, from the county's page (a copy saved Dec 31), and Notchy Creek on Tellico Lake, from its booking page (read twice), its own website (a saved copy of unknown date) and its manager's 2024 report. The Tennessee State Parks website still returned errors.
 
 ## Sources
 
@@ -163,4 +177,7 @@ On Dec 30, 2026, we re-read Love's #306 page in Dandridge. It still lists RV hoo
 - Go Camp Tennessee, *Yarberry Campground* (dump station and honey wagon; open year-round; daily hours; phone; a copy saved Dec 23, 2026): <https://gocamptennessee.com/yarberry-campground/>
 - Go Camp Tennessee campground pages, read Dec 25, 2026: *Melton Hill Dam* (dump station free for campers) <https://gocamptennessee.com/melton-hill-dam-campground/>, *Douglas Headwater* (dump station for campers) <https://gocamptennessee.com/douglas-headwater-campground/>, *Douglas Tailwater* (dump station free for campers) <https://gocamptennessee.com/douglas-tailwater-campground/>, *Loyston Point* (fill and dump station) <https://gocamptennessee.com/loyston-point-campground/> and *Cherokee Dam* (no dump mentioned) <https://gocamptennessee.com/cherokee-dam-campground/>
 - Tennessee Valley Authority, *Camping* (six dam campgrounds, open March 15 to Nov 15; no dump stations mentioned; read Dec 25, 2026): <https://www.tva.com/river/recreation/camping.htm>
+- Hamblen County, Tennessee, *Cherokee Park*, Morristown (dump stations near the campsites, for campers; park hours; rates; address; phone; a copy saved Dec 31, 2026, read three times): <https://hamblencountytn.gov/cherokee-park/>
+- Notchy Creek Campground, Vonore: its Campspot booking page (dump station; address; read twice Jan 1, 2027) and its page on the Tellico Lake Campgrounds site (dump station on site; hookups; phone; a saved copy of unknown date): <https://www.campspot.com/park/notchy-creek-campground> and <https://tellicolakecampgrounds.com/index.php/notchy-creek-campground/>
+- Tellico Reservoir Development Agency, *Annual Report 2024* (the agency manages Notchy Creek, Toqua and Lotterdale Cove; winter camping at Toqua and Lotterdale Cove; read twice Jan 1, 2027): <https://tellico.com/uploads/2024%20Annual%20Report.pdf>
 </div>

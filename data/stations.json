@@ -186,7 +186,7 @@
     "notes": "The phone above is the park's main line; Recreation.gov lists 423-286-7275 for the campground. Recreation.gov warns that the Highway 297 route in has a 13% downhill grade and winding curves, and suggests Highway 154 to Bandy Creek Road instead. NPS doesn't say whether the water stays on in a hard freeze, so call first in a cold snap.",
     "sources": [
       {
-        "title": "National Park Service: Bandy Creek Campground, Big South Fork (dump station near the registration kiosk; open year-round on the reservation system; no sewer hookups; park phone; page updated Nov 21, 2026; read Dec 15 and Dec 19, 2026)",
+        "title": "National Park Service: Bandy Creek Campground, Big South Fork (dump station near the registration kiosk; open year-round on the reservation system; no sewer hookups; park phone; page updated Nov 21, 2026; read Dec 15 and Dec 19, 2026, and again Jan 1, 2027)",
         "url": "https://www.nps.gov/biso/planyourvisit/bandycreekcampground.htm"
       },
       {
@@ -198,7 +198,7 @@
         "url": "https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm"
       }
     ],
-    "last_checked": "2026-12-19"
+    "last_checked": "2027-01-01"
   },
   {
     "id": "biso-station-camp",
@@ -1491,8 +1491,8 @@
     "phone": "931-823-6347",
     "website": "https://tnstateparks.com/parks/standing-stone/camping",
     "status": "closed",
-    "status_note": "The campground, where the dump station is, has been closed for renovations since July 7, 2025. The park expects the work to last until late 2026.",
-    "season": "Closed for renovations. The park expects them to last until late 2026.",
+    "status_note": "The campground, where the dump station is, has been closed for renovations since July 7, 2025. On Nov 9, 2026, the park expected the work to last until late 2026. As of Jan 1, 2027, we haven't found a notice that it's reopened, so call before you go.",
+    "season": "Closed for renovations. No reopening date found as of Jan 1, 2027.",
     "hours": "",
     "access": "Tennessee State Parks doesn't say whether non-campers may use it.",
     "fee": "Not stated by the park.",
@@ -2049,6 +2049,220 @@
       }
     ],
     "last_checked": "2026-12-28"
+  },
+  {
+    "id": "sullivan-observation-knob",
+    "name": "Observation Knob Park campground dump stations",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Bristol area",
+    "operator": "Sullivan County",
+    "kind": "county-park",
+    "where": "Observation Knob Park campground, on South Holston Lake, Bristol",
+    "address": "337 Knob Park Road, Bristol, TN 37620",
+    "highway": "",
+    "phone": "423-878-1881",
+    "website": "https://observationknob.com/",
+    "status": "seasonal-closed",
+    "status_note": "Closed for the season. The park says its campground is open April through October, so expect it back April 1.",
+    "season": "April 1 to October 31",
+    "hours": "",
+    "access": "The park doesn't say whether you can use the dump stations if you aren't camping there. Call first.",
+    "fee": "No dump fee posted. RV sites are $39 to $45 a night.",
+    "water": "Not stated for the dump stations. Campsites have water and electric hookups.",
+    "notes": "The park lists two dump stations but doesn't say where they are. Sullivan County runs the park, which is on TVA land. Bookings for the 2027 season open January 2. In the off-season, the park says to call and leave a message.",
+    "sources": [
+      {
+        "title": "Observation Knob Park: Seasonal Camping Rates (two dump stations; campers from April 1 to October 31; water and 30-amp hookups; read twice Jan 1, 2027)",
+        "url": "https://observationknob.com/seasonal-camping-rates-1"
+      },
+      {
+        "title": "Observation Knob Park: home page (campground open April through October; address; phone; 2027 bookings open January 2; read twice Jan 1, 2027)",
+        "url": "https://observationknob.com/"
+      },
+      {
+        "title": "Observation Knob Park: About Us (run by Sullivan County on TVA land, on South Holston Lake; read Jan 1, 2027)",
+        "url": "https://observationknob.com/about-us"
+      },
+      {
+        "title": "Observation Knob Park: Daily Camping Rates (nightly rates; read Jan 1, 2027)",
+        "url": "https://observationknob.com/daily-camping-rates"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "hamblen-cherokee-park",
+    "name": "Cherokee Park campground dump stations",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Morristown area",
+    "operator": "Hamblen County",
+    "kind": "county-park",
+    "where": "Cherokee Park campground, on Cherokee Lake, Morristown",
+    "address": "3075 Floyd Hall Drive, Morristown, TN 37814",
+    "highway": "",
+    "phone": "423-586-0325",
+    "website": "https://hamblencountytn.gov/cherokee-park/",
+    "status": "check",
+    "status_note": "Hamblen County says the campground has dump stations for its campers. It doesn't say whether the campground stays open all winter, so call first.",
+    "season": "Not stated for the campground",
+    "hours": "Dump hours not stated. The park is open 8 a.m. to 5 p.m. from November 1 to March 31, and 8 a.m. to 10 p.m. from April 1 to October 31.",
+    "access": "Campers. The county says the dump stations are for the use of campers.",
+    "fee": "No dump fee posted. RV sites with hookups are $35 a day, or $45 with lake access.",
+    "water": "Not stated for the dump stations. RV sites have water and electric hookups.",
+    "notes": "The county lists 85 campsites and says the dump stations are near them. The phone above is the campground's information line.",
+    "sources": [
+      {
+        "title": "Hamblen County, Tennessee: Cherokee Park (dump stations near the campsites, for campers; hookups; rates; park hours; address; phone; a copy saved Dec 31, 2026, read three times)",
+        "url": "https://hamblencountytn.gov/cherokee-park/"
+      },
+      {
+        "title": "Morristown Area Chamber of Commerce, Visit Morristown: Cherokee Park Campground (dump stations for self-contained RVs; 85 campsites; address; phone; read Jan 1, 2027)",
+        "url": "https://visitmorristowntn.com/stay/cherokee-park-campground/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "trda-notchy-creek",
+    "name": "Notchy Creek Campground dump station (Tellico Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Tellico Lake",
+    "operator": "Tellico Reservoir Development Agency",
+    "kind": "county-park",
+    "where": "Notchy Creek Campground, Tellico Lake, Vonore (southwest of Knoxville)",
+    "address": "1235 Corntassel Road, Vonore, TN 37885",
+    "highway": "",
+    "phone": "423-884-6280",
+    "website": "https://tellicolakecampgrounds.com/index.php/notchy-creek-campground/",
+    "status": "check",
+    "status_note": "The campground's website and its booking page both list a dump station. Neither posts a season, so call first, especially in winter.",
+    "season": "Not posted",
+    "hours": "",
+    "access": "Not stated. If you aren't camping there, call and ask first.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station. RV sites have water and electric hookups.",
+    "notes": "The Tellico Reservoir Development Agency manages the campground. Its 2024 report describes winter camping at its Toqua and Lotterdale Cove campgrounds but doesn't mention any here.",
+    "sources": [
+      {
+        "title": "Campspot: Notchy Creek Campground's booking page (dump station; address; read twice Jan 1, 2027)",
+        "url": "https://www.campspot.com/park/notchy-creek-campground"
+      },
+      {
+        "title": "Tellico Lake Campgrounds: Notchy Creek Campground (dump station on site; RV sites with water and electric; address; phone; a saved copy of unknown date, read Jan 1, 2027)",
+        "url": "https://tellicolakecampgrounds.com/index.php/notchy-creek-campground/"
+      },
+      {
+        "title": "Tellico Reservoir Development Agency: 2024 Annual Report (the agency manages Notchy Creek, Toqua and Lotterdale Cove; winter camping at the last two; read twice Jan 1, 2027)",
+        "url": "https://tellico.com/uploads/2024%20Annual%20Report.pdf"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "marion-county-park",
+    "name": "Marion County Park campground dump station (Nickajack Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Chattanooga area",
+    "operator": "Marion County",
+    "kind": "county-park",
+    "where": "Marion County Park, on Nickajack Lake, Jasper",
+    "address": "9696 US-41, Jasper, TN 37347",
+    "highway": "US-41",
+    "phone": "423-942-6653",
+    "website": "https://visitmarioncountytn.com/places-to-stay/camping-rvs/",
+    "status": "check",
+    "status_note": "Marion County's tourism site says this county-run campground has a dump station. The county's main website doesn't mention one, and neither posts a current season, so call first.",
+    "season": "No current season posted. The county's 2023 rates covered all year, with November through April as the off-peak season.",
+    "hours": "",
+    "access": "The county doesn't say whether you can use it if you aren't camping there.",
+    "fee": "Not stated by the county.",
+    "water": "Not stated for the dump station. RV sites have water and electric hookups, but no sewer.",
+    "notes": "The tourism site says the campground has pull-through sites, takes rigs up to 43 feet and books by phone.",
+    "sources": [
+      {
+        "title": "Marion County Tourism: Camping and RV Parks in Marion County (county-run campground; dump station on site; hookups; rig length; address; phone; read twice Jan 1, 2027)",
+        "url": "https://visitmarioncountytn.com/places-to-stay/camping-rvs/"
+      },
+      {
+        "title": "Marion County, Tennessee: Outdoors (Marion County Park's tent and RV sites; no dump station mentioned; address; phone; a saved copy of unknown date, read Jan 1, 2027)",
+        "url": "https://marioncountytn.net/outdoors"
+      },
+      {
+        "title": "Marion County, Tennessee: Marion County Park booking day (2023 rates, November through April off-peak and May through October peak; a saved copy of unknown date, read Jan 1, 2027)",
+        "url": "https://marioncountytn.net/news/2023/1/31/marion-county-park-booking-day-happening-feb-4"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "shellmound-campground",
+    "name": "Shellmound Campground dump station (Nickajack Lake)",
+    "state": "tennessee",
+    "region": "east",
+    "area": "Chattanooga area",
+    "operator": "Not named by the county (on TVA land)",
+    "kind": "tva",
+    "where": "Shellmound Campground, on TVA land at Nickajack Dam, Jasper",
+    "address": "2735 TVA Road, Jasper, TN 37347",
+    "highway": "",
+    "phone": "423-942-9857",
+    "website": "https://visitmarioncountytn.com/places-to-stay/camping-rvs/",
+    "status": "check",
+    "status_note": "Marion County's tourism site says this campground has a dump station. It doesn't post a season or say who can use the dump, so call first.",
+    "season": "Not posted",
+    "hours": "",
+    "access": "Not stated. If you aren't camping there, call and ask first.",
+    "fee": "Not stated.",
+    "water": "Not stated for the dump station. Sites have water and electric hookups, but no sewer.",
+    "notes": "The county's site says campsites are first come, first served, with no reservations, a 14-day limit and a 60-foot limit on rig length. It's on TVA Road, the same road as the Love's at I-24 Exit 158.",
+    "sources": [
+      {
+        "title": "Marion County Tourism: Camping and RV Parks in Marion County (dump station on site; on TVA land at Nickajack Dam; hookups; no reservations; address; phone; read twice Jan 1, 2027)",
+        "url": "https://visitmarioncountytn.com/places-to-stay/camping-rvs/"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "decatur-beech-bend",
+    "name": "Beech Bend Park campground dump station",
+    "state": "tennessee",
+    "region": "west",
+    "area": "Tennessee River area",
+    "operator": "Decatur County",
+    "kind": "county-park",
+    "where": "Beech Bend Park campground, on the Tennessee River, five miles east of Parsons",
+    "address": "22 Beech Bend Park Road, Decaturville, TN 38329",
+    "highway": "",
+    "phone": "731-733-4087",
+    "website": "https://decaturcountytn.gov/attractions/",
+    "status": "check",
+    "status_note": "Decatur County's website says the campground has a dump station with water for its motorhome and RV campers. It doesn't post a season, so call first.",
+    "season": "Not posted by the county. The Decatur County Chamber of Commerce lists the campground as open year-round.",
+    "hours": "",
+    "access": "Campers. The county says the dump station is for its motorhome and RV campers.",
+    "fee": "No dump fee posted. RV sites start at $25 a night on the park's booking page.",
+    "water": "The county says the dump station has water. It doesn't say whether it's drinking water.",
+    "notes": "Many sites have water and electric hookups, the county says. You can call or text the number above.",
+    "sources": [
+      {
+        "title": "Decatur County, Tennessee: Attractions, Beech Bend Park (dump station with water for motorhome and RV campers; hookups; phone; read twice Jan 1, 2027)",
+        "url": "https://decaturcountytn.gov/attractions/"
+      },
+      {
+        "title": "Campspot: Beech Bend Park's booking page (dump station; address; nightly rates; read Jan 1, 2027)",
+        "url": "https://www.campspot.com/park/beech-bend-park-decaturville-tn"
+      },
+      {
+        "title": "Decatur County Chamber of Commerce: Beech Bend Campground (open year-round; five miles east of Parsons; phone; read twice Jan 1, 2027)",
+        "url": "https://decaturcountytennessee.org/beech-bend-campground/"
+      }
+    ],
+    "last_checked": "2027-01-01"
   },
   {
     "id": "tva-yarberry",
