@@ -14,7 +14,7 @@
     {
       "slug": "georgia",
       "name": "Georgia",
-      "next_up": "Georgia is new here. I-85 truck stops, the rest of Lake Lanier and a guide to Georgia's Corps of Engineers lakes are next on our list."
+      "next_up": "Georgia is new here. An exit-by-exit guide to I-85 and more county-run campgrounds are next on our list."
     }
   ],
   "owner_line": "Made in Nashville, Tennessee.",
@@ -61,6 +61,10 @@
     "/guides/georgia-state-park-dump-stations/": {
       "title": "Georgia State Park RV Dump Stations: Open Now | DumpCheck",
       "description": "38 Georgia state parks with an RV dump station, checked on official pages: 26 open year-round, 12 to call first. See the ones closest to I-75 and I-20."
+    },
+    "/guides/georgia-corps-lake-dump-stations/": {
+      "title": "Georgia Lake RV Dump Stations: Open Now? | DumpCheck",
+      "description": "Georgia lake RV dump stations, checked: 29 on Lanier, Allatoona, Clarks Hill, Hartwell and four more. Seven are open now and two post a price. See which."
     },
     "/guides/savannah-rv-dump-stations/": {
       "title": "RV Dump Stations Near Savannah, GA | DumpCheck",

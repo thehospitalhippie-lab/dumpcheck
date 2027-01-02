@@ -99,7 +99,8 @@ Georgia State Parks says "all campgrounds have dump stations." We still list a p
 - **Call the park office.** Ask if the dump is open, if you can use it without camping, and what it costs.
 - **Buy your ParkPass.** Every vehicle needs one, even for a short stop.
 - **Watch the gates.** Okefenokee State Park locks its gates from 10 p.m. to 7 a.m. Ask about hours at any park if you'll arrive late.
-- **Looking beyond state parks?** See [every station we've checked in Georgia]({{ url('/georgia/') }}).
+- **Staying on a lake?** Our [guide to Georgia's Corps lakes]({{ url('/guides/georgia-corps-lake-dump-stations/') }}) covers campground dumps on Lanier, Allatoona, Hartwell, Clarks Hill and four more.
+- **Looking beyond parks?** See [every station we've checked in Georgia]({{ url('/georgia/') }}).
 - **Heading to Tennessee?** Here are [Tennessee's state park dump stations]({{ url('/guides/tennessee-state-park-dump-stations/') }}).
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 

@@ -6,7 +6,7 @@ kind: guide
 eyebrow: How-to
 lede: About ten minutes, gloves on, black tank first. Here's the whole routine, plus answers to the questions people ask most.
 summary: Step by step: gloves on, black tank first, rinse, done. Plus fees, gas stations and gray water.
-updated: 2027-01-01
+updated: 2027-01-02
 order: 6
 ---
 
@@ -61,11 +61,11 @@ Don't plan on it. On Dec 17 we read the pages for five Camping World stores in T
 
 ### Do dump stations charge a fee?
 
-Some do, and many official pages don't post a price. The Park Service lists no fee for its dumps in the Smokies, but Big South Fork's fee page charges non-campers $5 per vehicle, paid online through Pay.gov. Love's, Pilot and Petro don't post dump prices online, so ask at the register. Corps of Engineers pages list no dump fee, but some charge visitors $3 to $5 per vehicle and don't say whether that applies if you only stop to dump. One private RV park we list posts a price: Clarksville RV Resort charges the public $15, and its guests dump free.
+Some do, and many official pages don't post a price. The Park Service lists no fee for its dumps in the Smokies, but Big South Fork's fee page charges non-campers $5 per vehicle, paid online through Pay.gov. Love's, Pilot and Petro don't post dump prices online, so ask at the register. Corps of Engineers pages list no dump fee, but some charge visitors $3 to $5 per vehicle and don't say whether that applies if you only stop to dump. A few places do post a dump price. Clarksville RV Resort in Tennessee charges the public $15, and its guests dump free. In Georgia, Columbia County lists $5 at Wildwood Park, near Augusta, and Hall County lists $17 at River Forks Park on Lake Lanier, which is closed through March 31, 2027.
 
 ### Can I use a campground's dump if I'm not camping there?
 
-Often the official page doesn't say. Hamilton County says Chester Frost Park's dump stations are for campers only, and Hamblen and Decatur counties describe the ones at Cherokee Park and Beech Bend Park as for campers. In Big South Fork, the Park Service charges non-campers $5 per vehicle to use a dump station, so you can dump there without a campsite. The Smokies, Corps of Engineers and Tennessee State Parks pages we've read don't say either way. Clarksville RV Resort, a private park off I-24 Exit 1, says the public can dump there for $15 (see our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }})). Call the campground before you pull in.
+Often the official page doesn't say. Hamilton County says Chester Frost Park's dump stations are for campers only, and Hamblen and Decatur counties describe the ones at Cherokee Park and Beech Bend Park as for campers. In Big South Fork, the Park Service charges non-campers $5 per vehicle to use a dump station, so you can dump there without a campsite. The Smokies, Corps of Engineers and Tennessee State Parks pages we've read don't say either way, and the Corps' national fee rules let it charge for a dump station without saying who may use one. Clarksville RV Resort, a private park off I-24 Exit 1, says the public can dump there for $15 (see our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }})). Call the campground before you pull in.
 
 ### How full should the black tank be before I empty it?
 
@@ -94,6 +94,9 @@ Need a place to dump? [See every station we've checked]({{ url('/tennessee/') }}
 - National Park Service, *Pay.Gov General Use Fees*, Big South Fork (non-camper dump station use, $5 per vehicle, paid online through Pay.gov; last updated Dec 12, 2026; read twice Dec 18, 2026, and again Dec 22 at www.nps.gov): <https://home.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm> and <https://www.nps.gov/biso/planyourvisit/pay-gov-general-use-fees.htm>
 - RJourney, *Clarksville RV Resort* park page (dump station open to guests and to the public for a $15 fee; read twice Dec 14, twice Dec 19 and again Dec 24, 2026): <https://rjourney.com/park/tn/clarksville/>
 - RJourney, *Long-Term RV Parks Near Clarksville* (dump station free for registered guests, $15 for the public; read Dec 14, Dec 19 and Dec 24, 2026): <https://rjourney.com/explore/year-round-rv-parks-near-clarksville-tn/>
+- Columbia County, Georgia, *Wildwood Park* (dumping, $5; read Jan 2, 2027): <https://www.columbiacountyga.gov/Facilities/Facility/Details/Wildwood-Park-22>
+- Hall County, Georgia, *River Forks Park and Campground* (dump station, $17, under day-use fees; read twice Jan 2, 2027) and *Camping Reservations FAQ* (closed through March 31, 2027; read Jan 2, 2027): <https://www.hallcounty.org/facilities/facility/details/River-Forks-Park-Campground-11> and <https://www.hallcounty.org/m/faq?cat=80>
+- U.S. Army Corps of Engineers, *ER 1130-2-555, Recreation Use Fees* (dump stations are one of the services districts may charge for; no price set; nothing on who may use one; a copy saved Dec 28, 2026, read twice): <https://publibrary.sec.usace.army.mil/api/download?id=de3ca817-7869-42eb-d6ca-0259686034c2&filename=ER+1130-2-555_Recreation+Use+Fees_FINAL_2Oct2025.pdf&token=&preview=true>
 - Camping World store pages in Tennessee (each lists the store's services, including propane; none lists a dump station; read Dec 17, 2026):
     - Chattanooga, 6728 Ringgold Road: <https://rv.campingworld.com/dealer/chattanooga-tennessee>
     - Jackson, 1523 Vann Drive: <https://rv.campingworld.com/dealer/jackson-tennessee>

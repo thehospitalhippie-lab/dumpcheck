@@ -85,6 +85,7 @@ Old Hickory Lake's campgrounds, Cages Bend and Cedar Creek. Their Recreation.gov
 - **Near Murfreesboro or Smyrna?** Poole Knobs is off I-24 Exit 66, and our [Murfreesboro and Smyrna guide]({{ url('/guides/murfreesboro-rv-dump-stations/') }}) adds the 24-hour Love's stops at Mt. Juliet (I-840 Exit 67) and Hillsboro (I-24 Exit 117).
 - **Near Clarksville?** Our [Clarksville guide]({{ url('/guides/clarksville-rv-dump-stations/') }}) pairs Bumpus Mills and the two Cheatham Lake campgrounds with an RV park off I-24 Exit 1 that lets the public dump for $15.
 - **Near Cookeville?** Our [Cookeville guide]({{ url('/guides/cookeville-rv-dump-stations/') }}) pairs the Center Hill, Cordell Hull and Dale Hollow campgrounds with the 24-hour Love's in Baxter (I-40 Exit 280) and the state parks nearby.
+- **Heading to Georgia?** Here are [the dump stations on Georgia's Corps lakes]({{ url('/guides/georgia-corps-lake-dump-stations/') }}), from Lanier and Allatoona to Seminole.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
 ## Sources

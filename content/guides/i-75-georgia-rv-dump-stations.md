@@ -7,7 +7,7 @@ state: georgia
 eyebrow: Georgia · I-75
 lede: Nine truck stops on I-75 in Georgia list an RV dump, all open 24 hours. But there are two gaps of about 100 miles, one through Atlanta and one through Macon, so dump before you reach them. Two state parks, each about 2 miles off the highway, are backups.
 summary: Nine truck stops with a dump, two gaps of about 100 miles (Atlanta and Macon), and the last dump before Florida.
-updated: 2026-12-31
+updated: 2027-01-02
 order: 2
 ---
 
@@ -50,7 +50,7 @@ None of the truck stops we checked between Exits 310 and 201 lists an RV dump.
 - **Exit 296, Cartersville:** TA Cartersville doesn't list one. Pilot #67's page shows only its first eight amenities, and an RV dump isn't one of them. We couldn't find its full list, so ask inside.
 - **Exit 285, Acworth:** Red Top Mountain State Park, about 2 miles east of I-75, has a dump station, and Georgia State Parks says the park is open year-round. It doesn't say whether you can dump without camping, and every vehicle needs a ParkPass, so call 770-975-0055 before you exit.
 - **Exit 283, Emerson:** Love's #359 has RV-friendly parking, but no RV dump listed.
-- **Lake Allatoona, in Acworth:** the Corps of Engineers lists a dump station at McKinney Campground, 6659 McKinney Campground Road. Bartow County, which runs it now, says it's open year-round, with half of it closed from December 1 to February 28. The county doesn't say which half has the dump, so call 770-607-6245 first. We found no official page that gives its exit, so map it. The other six Corps campgrounds we list on the lake are closed right now. [Our Georgia list]({{ url('/georgia/') }}) shows when each reopens, if a date is posted.
+- **Lake Allatoona, in Acworth:** the Corps of Engineers lists a dump station at McKinney Campground, 6659 McKinney Campground Road. Bartow County, which runs it now, says it's open year-round, with half of it closed from December 1 to February 28. The county doesn't say which half has the dump, so call 770-607-6245 first. We found no official page that gives its exit, so map it. The other six campgrounds we list on the lake are closed right now. [Our guide to Georgia's Corps lakes]({{ url('/guides/georgia-corps-lake-dump-stations/') }}) shows when each reopens, if a date is posted.
 - **Exit 201, Jackson:** four big truck stops share this exit, and only **Flying J #630**, on Bucksnort Road, lists an RV dump. Pilot #4560, TA Atlanta South and Love's #307 don't.
 
 {{ stations('gsp-red-top-mountain', 'usace-mckinney', 'flying-j-jackson-ga-630') }}
@@ -90,7 +90,7 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 - **Coming from Tennessee?** Our [I-75 in Tennessee guide]({{ url('/guides/i-75-rv-dump-stations/') }}) covers the road from Kentucky to Chattanooga.
 - **Crossing Atlanta on I-20?** Our [I-20 in Georgia guide]({{ url('/guides/i-20-georgia-rv-dump-stations/') }}) goes exit by exit from Alabama to South Carolina.
 - **Heading to Savannah on I-16?** Our [Savannah guide]({{ url('/guides/savannah-rv-dump-stations/') }}) covers I-16 too: Love's at Exit 49 (Dublin) and Exit 143 (Ellabell) list a dump.
-- **Would you rather dump at a park?** See [Georgia state parks with a dump station]({{ url('/guides/georgia-state-park-dump-stations/') }}).
+- **Would you rather dump at a park?** See [Georgia state parks with a dump station]({{ url('/guides/georgia-state-park-dump-stations/') }}) and [campground dumps on Georgia's Corps lakes]({{ url('/guides/georgia-corps-lake-dump-stations/') }}), including Lanier and Allatoona.
 - **Leaving I-75?** See [every station we've checked in Georgia]({{ url('/georgia/') }}), including stops on I-85, I-20, I-16 and I-95.
 - **New to this?** Here's [how to use an RV dump station]({{ url('/guides/how-to-use-an-rv-dump-station/') }}).
 
@@ -98,7 +98,7 @@ Campers have reported free dump stations at some I-75 rest areas in Georgia, inc
 
 On Dec 21, 2026, we read the store pages for Love's, Pilot, Flying J, ONE9, TA and Petro truck stops on I-75 in Georgia. Pilot's store pages show only the first eight amenities, so for Pilot, Flying J and ONE9 stores we used the full list of services Pilot gives under "Nearby Locations" on a neighbor's page. That worked for every one except Pilot #67 in Cartersville. We may have missed a smaller or independent truck stop. If you know one, [tell us]({{ url('/suggest/') }}).
 
-On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA's page for Lake City. The same day we added Red Top Mountain, High Falls and Reed Bingham from Georgia State Parks' own pages. On Dec 31, we added McKinney Campground from Bartow County's and the Corps of Engineers' pages.
+On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA's page for Lake City. The same day we added Red Top Mountain, High Falls and Reed Bingham from Georgia State Parks' own pages. On Dec 31, we added McKinney Campground from Bartow County's and the Corps of Engineers' pages. On Jan 2, 2027, we re-read the county's page and the Corps' lake status page, and nothing had changed at Lake Allatoona.
 
 ## Sources
 
@@ -137,9 +137,9 @@ On Dec 25, 2026, we read Love's pages for Jasper and Lake City, Florida, and TA'
 - Georgia State Parks: High Falls State Park (no campground closure posted; address; phone; a copy saved Dec 25, 2026): <https://gastateparks.org/HighFalls>
 - Georgia State Parks reservations: Reed Bingham State Park (dump station; open year-round; ParkPass; phone; a copy saved Sep 29, 2026): <https://gastateparks.reserveamerica.com/camping/reed-bingham-state-park/r/campgroundDetails.do?contractCode=GA&parkId=530186>
 - Georgia State Parks: Reed Bingham State Park (no campground closure posted; address; phone; a copy saved Dec 23, 2026): <https://gastateparks.org/ReedBingham>
-- Bartow County, *Parks and Recreation*, "2027 Updated Campground Info" (McKinney open year-round, half closed Dec 1 to Feb 28; campground office phone; read twice Dec 31, 2026): <https://www.bartowcountyga.gov/departments/parksandrecreation/index.php>
+- Bartow County, *Parks and Recreation*, "2027 Updated Campground Info" (McKinney open year-round, half closed Dec 1 to Feb 28; campground office phone; read twice Dec 31, 2026, and again Jan 2, 2027): <https://www.bartowcountyga.gov/departments/parksandrecreation/index.php>
 - U.S. Army Corps of Engineers, *McKinney Campground at Allatoona Lake* (dump station; address; an undated saved copy, read Dec 31, 2026): <https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Allatoona-Lake/Camping/McKinney-Campground/>
-- U.S. Army Corps of Engineers, *Corps Lakes Recreation Operational Status* (Allatoona Lake: McKinney open; Payne closed; McKaskey Creek, Old Highway 41 #3, Sweetwater, Upper Stamp Creek and Victoria under seasonal closure; updated Dec 29, 2026; read Dec 31, 2026): <https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA>
+- U.S. Army Corps of Engineers, *Corps Lakes Recreation Operational Status* (Allatoona Lake: McKinney open; Payne closed; McKaskey Creek, Old Highway 41 #3, Sweetwater, Upper Stamp Creek and Victoria under seasonal closure; updated Jan 1, 2027; read Jan 2, 2027): <https://corpslakes.erdc.dren.mil/visitors/status.cfm?state=GA>
 - Love's, store #724 (Lake City, Florida, I-75 Exit 414; RV Dump Service; store open 24 hours; limited-services notice; phone; read Dec 25, 2026): <https://www.loves.com/locations/724>
 - Love's, store #470 (Jasper, Florida, I-75 Exit 451; no RV Dump Service listed; read Dec 25, 2026): <https://www.loves.com/locations/470>
 - TravelCenters of America, *TA Lake City #0288* (Florida, I-75 Exit 414; no RV dump listed; read Dec 25, 2026): <https://www.ta-petro.com/location/fl/ta-lake-city/>
